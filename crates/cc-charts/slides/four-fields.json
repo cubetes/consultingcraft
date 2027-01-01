@@ -1,0 +1,13 @@
+{
+  "id": "four-fields",
+  "name": "Four Fields",
+  "group": "Compare",
+  "words": "strengths weaknesses opportunities threats swot",
+  "title": "We are trusted at home and weak online",
+  "pieces": [
+    {"piece": "card", "at": [44, 140, 430, 167], "text": "Strengths\rA name people trust\rService that answers in a day\rShops in every large town"},
+    {"piece": "card", "at": [486, 140, 430, 167], "text": "Weaknesses\rFew sales online\rAn old order system\rNo delivery dates"},
+    {"piece": "card", "at": [44, 319, 430, 167], "text": "Opportunities\rBuyers move online\rA new region opens\rPartners ask to sell for us"},
+    {"piece": "card", "at": [486, 319, 430, 167], "text": "Threats\rCheaper rivals arrive\rSkilled staff are scarce\rEnergy costs rise"}
+  ]
+}

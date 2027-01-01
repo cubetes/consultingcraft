@@ -1,0 +1,187 @@
+{
+  "house": {
+    "make": {
+      "name": "Rising Dots",
+      "help": "Navy that turns to teal, with one row of dots that grows.",
+      "corner": 5,
+      "gap": 2,
+      "roles": {
+        "back": {"fill": "now"},
+        "empty": {"fill": "now"},
+        "part": {"fill": {"run": "figure", "angle": 315, "stops": [[0, "own", 0], [30, "own>s7@8", 0], [100, "own>s7@35", 0]]}},
+        "heading": {"fill": "own"},
+        "body": {"fill": "card", "line": ["ground>ink@12", 0.75, 0]},
+        "ring": {"fill": "own>ink@34"},
+        "layer": {"fill": {"run": "figure", "angle": 90, "stops": [[0, "s1", 0], [40, "s7", 0], [72, "s2>p0@45", 0], [100, "p0>ground@45", 0]]}},
+        "tile": {"fill": "card", "line": ["ground>ink@12", 0.75, 0]},
+        "measure": {"fill": "card", "line": ["ground>ink@12", 0.75, 0]},
+        "core": {"fill": "card", "line": ["ground", 0, 0]},
+        "flow": {"fill": {"run": "part", "angle": 0, "stops": [[0, "ground>p0@16", 0], [48, "ground>s7@48", 0], [100, "own>s7@38", 0]]}},
+        "area": {"fill": "now"},
+        "fold": {"fill": "own>black@45"},
+        "road": {"fill": {"run": "part", "angle": 0, "stops": [[0, "own", 0], [100, "own>s7@80", 0]]}},
+        "line": {"line": ["ground>ink@38", 0.75, 0]},
+        "mark": {"fill": "accent"}
+      }
+    },
+    "steps": {"fill": {"run": "figure", "angle": 0, "stops": [[0, "own", 0], [100, "own>s7@70", 0]]}},
+    "lead": {"fill": {"run": "part", "angle": 315, "stops": [[0, "own", 0], [100, "own>s7@45", 0]]}},
+    "sign": {"of": "dots", "look": {"fill": "p0"}},
+    "number": "white"
+  },
+  "slate": {
+    "make": {
+      "name": "Woven Light",
+      "help": "Dark parts with a fine bright edge and woven lines.",
+      "corner": 4,
+      "gap": 2.5,
+      "roles": {
+        "marked": {"fill": {"run": "part", "angle": 90, "stops": [[0, "own>white@22", 0], [40, "own", 0], [100, "own", 0]]}, "line": ["own>white@70", 1.25, 0]},
+        "back": {"fill": {"run": "part", "angle": 90, "stops": [[0, "now>white@4", 0], [100, "now>ground@12", 0]]}, "line": ["now>white@22", 0.75, 0]},
+        "empty": {"fill": {"run": "part", "angle": 90, "stops": [[0, "now>white@4", 0], [100, "now>ground@12", 0]]}, "line": ["now>white@22", 0.75, 0]},
+        "part": {"fill": {"run": "center", "angle": 270, "stops": [[0, "own>ground@40", 0], [60, "own>ground@28", 0], [100, "own>ground@8", 0]]}, "line": ["own>white@35", 0.75, 15]},
+        "heading": {"fill": {"run": "part", "angle": 90, "stops": [[0, "own>ground@36", 0], [100, "own>ground@66", 0]]}, "line": ["own", 0.75, 10]},
+        "body": {"fill": {"run": "part", "angle": 90, "stops": [[0, "card", 0], [100, "ground", 0]]}, "line": ["own", 0.75, 70]},
+        "ring": {"fill": {"run": "part", "angle": 90, "stops": [[0, "own>white@24", 0], [100, "own>white@5", 0]]}, "line": ["own>white@55", 0.75, 15]},
+        "layer": {"fill": {"run": "part", "angle": 90, "stops": [[0, "now>white@6", 0], [100, "now>ground@8", 0]]}, "line": ["now>white@40", 0.75, 20]},
+        "tile": {"fill": {"run": "part", "angle": 0, "stops": [[0, "ground", 12]]}, "line": ["p1", 0.75, 70]},
+        "measure": {"fill": {"run": "part", "angle": 0, "stops": [[0, "ground", 12]]}, "line": ["p1", 0.75, 70]},
+        "core": {"fill": {"run": "part", "angle": 90, "stops": [[0, "ground>p2@75", 0], [100, "ground", 0]]}, "line": ["p0", 1, 30]},
+        "flow": {"fill": {"run": "part", "angle": 0, "stops": [[0, "ground>p2@25", 0], [100, "p2>p1@26", 0]]}},
+        "area": {"fill": {"run": "part", "angle": 90, "stops": [[0, "now>white@5", 0], [100, "now", 0]]}, "line": ["now>white@40", 0.75, 10]},
+        "fold": {"fill": "own>ground@74"},
+        "road": {"fill": {"run": "part", "angle": 0, "stops": [[0, "p2", 0], [50, "p1", 0], [100, "p0", 0]]}},
+        "line": {"line": ["p1>p0@40", 0.75, 25]},
+        "mark": {"fill": "p0"}
+      }
+    },
+    "steps": {"fill": {"run": "figure", "angle": 0, "stops": [[0, "p2>p1@70", 0], [45, "p1", 0], [100, "p0", 0]]}},
+    "lead": {"fill": {"run": "part", "angle": 90, "stops": [[0, "own>p0@45", 0], [12, "own>p0@8", 0], [100, "own>ground@34", 0]]}, "line": ["p0", 1.25, 0]},
+    "sign": {"of": "threads", "look": {"line": ["p1>p0@50", 0.4, 38]}},
+    "number": "p0"
+  },
+  "garnet": {
+    "make": {
+      "name": "Rooms of Light",
+      "help": "Dark red rooms, lit warmly from the inside.",
+      "corner": 5,
+      "gap": 2,
+      "roles": {
+        "back": {"fill": "now"},
+        "empty": {"fill": "now"},
+        "part": {"fill": {"run": "center", "angle": 270, "stops": [[0, "own>p1@54>p0@12", 0], [46, "own>p1@15", 0], [100, "own", 0]]}},
+        "heading": {"fill": {"run": "part", "angle": 270, "stops": [[0, "own>p1@54>p0@12", 0], [46, "own>p1@15", 0], [100, "own", 0]]}},
+        "body": {"fill": {"run": "part", "angle": 90, "stops": [[0, "card", 0], [100, "card>p0@30", 0]]}},
+        "ring": {"fill": {"run": "part", "angle": 90, "stops": [[0, "own>ink@30", 0], [100, "own>ink@18", 0]]}},
+        "layer": {"fill": {"run": "figure", "angle": 90, "stops": [[0, "s1>ink@24", 0], [28, "p2", 0], [66, "p1", 0], [100, "p0", 0]]}},
+        "tile": {"fill": {"run": "part", "angle": 90, "stops": [[0, "card", 0], [100, "card>p0@24", 0]]}},
+        "measure": {"fill": {"run": "part", "angle": 90, "stops": [[0, "card", 0], [100, "card>p0@24", 0]]}, "line": ["ground", 0, 0]},
+        "core": {"fill": {"run": "part", "angle": 90, "stops": [[0, "card>p0@40", 0], [100, "card>p0@8", 0]]}, "line": ["ground", 0, 0]},
+        "flow": {"fill": {"run": "part", "angle": 0, "stops": [[0, "ground>p1@16", 0], [52, "ground>p1@30", 0], [100, "p0>ground@12", 0]]}},
+        "area": {"fill": {"run": "center", "angle": 90, "stops": [[0, "now>ground@30", 0], [45, "now", 0], [100, "now", 0]]}},
+        "fold": {"fill": "own>black@45"},
+        "road": {"fill": {"run": "part", "angle": 0, "stops": [[0, "s1", 0], [36, "p2", 0], [72, "p1", 0], [100, "p0", 0]]}},
+        "line": {"line": ["ground>own@45", 0.75, 0]},
+        "mark": {"fill": "p1"}
+      }
+    },
+    "end": {"fill": {"run": "part", "angle": 0, "stops": [[0, "own", 0], [40, "own", 0], [40, "own>p2@75", 0], [64, "p2", 0], [64, "p2>p1@55", 0], [82, "p1", 0], [82, "p1>p0@60", 0], [100, "p0", 0]]}},
+    "steps": {"fill": {"run": "figure", "angle": 0, "stops": [[0, "s1", 0], [36, "p2", 0], [72, "p1", 0], [100, "p0", 0]]}},
+    "lead": {"fill": {"run": "part", "angle": 0, "stops": [[0, "p1", 0], [28, "p2", 0], [70, "s1", 0], [100, "s1", 0]]}},
+    "heart": {"fill": {"run": "part", "angle": 90, "stops": [[0, "p0>ground@6", 0], [100, "p0>ground@58", 0]]}},
+    "number": "p0>white@40"
+  },
+  "deep_blue": {
+    "make": {
+      "name": "Columns of Light",
+      "help": "Blue columns of light that fade downwards.",
+      "corner": 6,
+      "gap": 2,
+      "roles": {
+        "back": {"fill": {"run": "part", "angle": 90, "stops": [[0, "now", 0], [100, "now>ground@40", 0]]}},
+        "empty": {"fill": {"run": "part", "angle": 90, "stops": [[0, "now", 0], [100, "now>ground@40", 0]]}},
+        "part": {"fill": {"run": "part", "angle": 90, "stops": [[0, "own>p1@10", 0], [55, "own>p1@24", 0], [100, "own>p1@60", 0]]}},
+        "heading": {"fill": {"run": "part", "angle": 90, "stops": [[0, "own>p1@10", 0], [55, "own>p1@24", 0], [100, "own>p1@60", 0]]}},
+        "body": {"fill": {"run": "part", "angle": 90, "stops": [[0, "ground>accent@20", 0], [100, "ground", 0]]}},
+        "ring": {"fill": {"run": "part", "angle": 90, "stops": [[0, "own>s1@50", 0], [100, "own>s1@28", 0]]}},
+        "layer": {"fill": {"run": "figure", "angle": 90, "stops": [[0, "s1", 0], [34, "accent", 0], [70, "p2", 0], [100, "p2>ground@50", 0]]}},
+        "tile": {"fill": {"run": "part", "angle": 90, "stops": [[0, "ground", 0], [100, "card", 0]]}, "line": ["p2>ground@55", 0.75, 0]},
+        "measure": {"fill": {"run": "part", "angle": 90, "stops": [[0, "ground", 0], [100, "card", 0]]}, "line": ["p2>ground@55", 0.75, 0]},
+        "core": {"fill": {"run": "part", "angle": 90, "stops": [[0, "ground", 0], [100, "ground>p2@20", 0]]}, "line": ["ground", 0, 0]},
+        "flow": {"fill": {"run": "part", "angle": 0, "stops": [[0, "ground>p2@18", 0], [100, "ground>p2@75", 0]]}},
+        "area": {"fill": {"run": "part", "angle": 90, "stops": [[0, "now", 0], [55, "now", 0], [100, "now>ground@30", 0]]}},
+        "fold": {"fill": "own>black@45"},
+        "road": {"fill": {"run": "part", "angle": 0, "stops": [[0, "s1", 0], [60, "accent", 0], [100, "p1", 0]]}},
+        "line": {"line": ["p2", 0.75, 0]},
+        "mark": {"fill": "accent"}
+      }
+    },
+    "end": {"fill": {"run": "part", "angle": 0, "stops": [[0, "own", 0], [36, "own", 0], [36, "own>accent@55", 0], [60, "own>accent@55", 0], [60, "accent", 0], [82, "accent", 0], [82, "p1>p2@20", 0], [100, "p1>p2@20", 0]]}},
+    "steps": {"fill": {"run": "figure", "angle": 0, "stops": [[0, "s1", 0], [55, "accent", 0], [100, "p1", 0]]}},
+    "lead": {"fill": {"run": "part", "angle": 90, "stops": [[0, "s1", 0], [100, "accent", 0]]}},
+    "number": "white"
+  },
+  "forest": {
+    "make": {
+      "name": "Growth Rings",
+      "help": "Rings of green around a lime heart.",
+      "corner": 6,
+      "gap": 2,
+      "roles": {
+        "back": {"fill": "now"},
+        "empty": {"fill": "now"},
+        "part": {"fill": {"run": "center", "angle": 45, "stops": [[0, "own>p1@48>p0@7", 0], [32, "own>p1@35>p0@2", 0], [32, "own>p1@23", 0], [64, "own>p1@14>s1@3", 0], [64, "own>p1@6>s1@9", 0], [100, "own>s1@16", 0]]}},
+        "heading": {"fill": "own"},
+        "body": {"fill": "card", "line": ["ground>ink@12", 0.75, 0]},
+        "ring": {"fill": {"run": "part", "angle": 45, "stops": [[0, "own>ink@36", 0], [100, "own>ink@42", 0]]}},
+        "layer": {"fill": {"run": "figure", "angle": 90, "stops": [[0, "s1", 0], [34, "p2>p1@50", 0], [68, "p1>s3@25", 0], [100, "s3>ground@40", 0]]}},
+        "tile": {"fill": "card", "line": ["ground>ink@12", 0.75, 0]},
+        "measure": {"fill": "card", "line": ["ground>ink@12", 0.75, 0]},
+        "core": {"fill": {"run": "part", "angle": 45, "stops": [[0, "p0>white@24", 0], [100, "p0>s3@24", 0]]}, "line": ["ground", 0, 0]},
+        "flow": {"fill": {"run": "part", "angle": 0, "stops": [[0, "ground>p1@14", 0], [100, "ground>p1@46", 0]]}},
+        "area": {"fill": "now"},
+        "fold": {"fill": "own>black@45"},
+        "road": {"fill": {"run": "part", "angle": 0, "stops": [[0, "s1", 0], [60, "p1", 0], [100, "s3", 0]]}},
+        "line": {"line": ["ground>own@45", 0.75, 0]},
+        "mark": {"fill": "p1"}
+      }
+    },
+    "steps": {"fill": {"run": "figure", "angle": 0, "stops": [[0, "s1", 0], [70, "p1", 0], [100, "s3", 0]]}},
+    "lead": {"fill": {"run": "part", "angle": 45, "stops": [[0, "own>p1@75", 0], [100, "own", 0]]}},
+    "heart": {"fill": {"run": "part", "angle": 45, "stops": [[0, "p0>white@24", 0], [100, "p0>s3@24", 0]]}},
+    "sign": {"of": "arcs", "look": {"fill": {"run": "part", "angle": 45, "stops": [[0, "p1", 88], [55, "p1", 45], [100, "p1>p0@35", 0]]}}},
+    "number": "p0"
+  },
+  "crimson": {
+    "make": {
+      "name": "Pleats",
+      "help": "Crisp folds in red and charcoal.",
+      "corner": 0,
+      "gap": 2.5,
+      "roles": {
+        "back": {"fill": {"run": "part", "angle": 10, "stops": [[0, "now>ink@12", 0], [26, "now", 0], [100, "now>white@12", 0]]}},
+        "empty": {"fill": {"run": "part", "angle": 10, "stops": [[0, "now>ink@12", 0], [26, "now", 0], [100, "now>white@12", 0]]}},
+        "part": {"fill": {"run": "part", "angle": 10, "stops": [[0, "own>ink@44", 0], [16, "own>ink@8", 0], [30, "own", 0], [100, "own>ink@6", 0]]}},
+        "heading": {"fill": {"run": "part", "angle": 10, "stops": [[0, "own>ink@44", 0], [16, "own>ink@8", 0], [30, "own", 0], [100, "own>ink@6", 0]]}},
+        "body": {"fill": {"run": "part", "angle": 10, "stops": [[0, "ground>s7@16", 0], [10, "ground>ink@4", 0], [24, "ground", 0], [100, "card", 0]]}},
+        "ring": {"fill": {"run": "part", "angle": 10, "stops": [[0, "own>ink@62", 0], [30, "own>ink@38", 0], [100, "own>ink@56", 0]]}},
+        "layer": {"fill": {"run": "figure", "angle": 90, "stops": [[0, "ink", 0], [32, "s7", 0], [60, "s1", 0], [100, "s1>ground@62", 0]]}},
+        "tile": {"fill": {"run": "part", "angle": 10, "stops": [[0, "ground>ink@15", 0], [9, "card", 0], [100, "card", 0]]}},
+        "measure": {"fill": {"run": "part", "angle": 10, "stops": [[0, "ground>ink@15", 0], [9, "card", 0], [100, "card", 0]]}, "line": ["ground", 0, 0]},
+        "core": {"fill": {"run": "part", "angle": 10, "stops": [[0, "ground>ink@13", 0], [12, "card", 0], [100, "ground", 0]]}, "line": ["ground", 0, 0]},
+        "flow": {"fill": {"run": "part", "angle": 10, "stops": [[0, "ground>own@7", 0], [66, "own>ground@42", 0], [86, "own", 0], [100, "s7", 0]]}},
+        "area": {"fill": {"run": "part", "angle": 10, "stops": [[0, "now>ink@14", 0], [20, "now", 0], [100, "now", 0]]}},
+        "fold": {"fill": "own>black@45"},
+        "road": {"fill": {"run": "part", "angle": 0, "stops": [[0, "ink", 0], [14, "s7", 0], [34, "s1", 0], [100, "s1", 0]]}},
+        "line": {"line": ["ground>ink@42", 0.75, 0]},
+        "mark": {"fill": "s1"}
+      }
+    },
+    "end": {"fill": {"run": "part", "angle": 10, "stops": [[0, "own", 0], [30, "own", 0], [30, "own>s7@88", 0], [54, "own>s7@8", 0], [54, "own>s7@95", 0], [78, "own>s7@20", 0], [78, "s7", 0], [100, "own>s7@42", 0]]}},
+    "steps": {"fill": {"run": "figure", "angle": 0, "stops": [[0, "own>ink@50", 0], [35, "own", 0], [100, "own>ink@8", 0]]}},
+    "lead": {"fill": {"run": "part", "angle": 10, "stops": [[0, "ink", 0], [68, "ink", 0], [100, "s7", 0]]}},
+    "heart": {"fill": {"run": "part", "angle": 10, "stops": [[0, "own>s7@95", 0], [34, "own>s7@58", 0], [100, "own>s7@20", 0]]}},
+    "number": "white",
+    "second": "s5"
+  }
+}

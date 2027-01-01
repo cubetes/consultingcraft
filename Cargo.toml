@@ -1,0 +1,36 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/cc-core",
+  "crates/cc-charts",
+  "crates/cc-office-com",
+  "crates/cc-ooxml",
+  "crates/cc-datasheet",
+  "crates/cc-mac-host",
+  "tools/ovba-packager",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+# Its tests draw every figure in every theme and style. Without this they take more than ten times as long.
+[profile.dev.package.cc-charts]
+opt-level = 2
+
+# Its tests give a heavy sheet 10 seconds, which a slow machine needs without this. What we ship is optimized, too.
+[profile.dev.package.cc-datasheet]
+opt-level = 2
+
+# NEVER set panic = "abort": cc-mac-host relies on catch_unwind across 37 FFI guards so a Rust panic never crashes PowerPoint.
+[profile.release]
+panic = "unwind"
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

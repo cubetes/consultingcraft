@@ -1,0 +1,10 @@
+{
+  "id": "shares-over-time",
+  "name": "Shares over Time",
+  "group": "Numbers",
+  "words": "chart 100 percent stacked",
+  "title": "Europe wins share every year",
+  "pieces": [
+    {"piece": "chart", "chart": "stacked100_column", "at": [44, 140, 872, 346], "heading": "Share of revenue, %", "data": [["$M", "FY24", "FY25", "FY26E", "FY27E"], ["Europe", "185", "250", "330", "440"], ["US", "290", "320", "350", "390"], ["Japan", "70", "75", "80", "85"], ["Rest", "55", "55", "60", "60"]]}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "six-key-figures",
+  "name": "Six Key Figures",
+  "group": "Numbers",
+  "words": "numbers kpi big dashboard",
+  "title": "All six measures are better than a year ago",
+  "pieces": [
+    {"piece": "key_figure", "at": [44, 140, 274.6666666666667, 167], "text": "$64M\rrevenue, up from $54M"},
+    {"piece": "key_figure", "at": [342.6666666666667, 140, 274.6666666666667, 167], "text": "23%\rprofit margin, up from 20%"},
+    {"piece": "key_figure", "at": [641.3333333333334, 140, 274.6666666666667, 167], "text": "94%\ron time, up from 88%"},
+    {"piece": "key_figure", "at": [44, 319, 274.6666666666667, 167], "text": "72\rcustomer score, up from 64"},
+    {"piece": "key_figure", "at": [342.6666666666667, 319, 274.6666666666667, 167], "text": "980\rnew customers, up from 750"},
+    {"piece": "key_figure", "at": [641.3333333333334, 319, 274.6666666666667, 167], "text": "11%\rstaff left, down from 14%"}
+  ]
+}

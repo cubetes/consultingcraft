@@ -1,0 +1,11 @@
+{
+  "id": "benchmark",
+  "name": "Benchmark",
+  "group": "Compare",
+  "words": "compare bars best in class gap",
+  "title": "We are furthest behind on online orders",
+  "pieces": [
+    {"piece": "chart", "at": [44, 140, 573.3333333333334, 346], "chart": "clustered_bar", "heading": "Us and the best in our field, %", "data": [["", "On time", "Right first time", "Online orders", "Repeat buyers"], ["Us", "94", "89", "34", "61"], ["Best", "97", "96", "71", "68"]]},
+    {"piece": "takeaway_column", "at": [641.3333333333334, 140, 274.6666666666667, 346], "text": "37\rpoints behind the best on online orders\rRepeat buyers\t−7\rRight first time\t−7\rOn time\t−3"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "feature-check",
+  "name": "Feature Check",
+  "group": "Compare",
+  "words": "ticks table offers packages",
+  "title": "Plus has what most customers ask for",
+  "pieces": [
+    {"piece": "table", "at": [44, 140, 872, 310], "columns": [2.2, 1, 1, 1], "texts": ["What you get", "Basic", "Plus", "Pro", "Order online", "✓", "✓", "✓", "Delivery date", "–", "✓", "✓", "Live tracking", "–", "✓", "✓", "Named contact", "–", "–", "✓"]},
+    {"piece": "heading", "at": [44, 458, 872, 24], "text": "✓ included  ·  – not included  ·  a month: Basic $20, Plus $35, Pro $80"}
+  ]
+}

@@ -1,0 +1,919 @@
+{
+  "relativeLuminance": [
+    {
+      "hex": "#FFFFFF",
+      "output": 1
+    },
+    {
+      "hex": "#000000",
+      "output": 0
+    },
+    {
+      "hex": "#1B365D",
+      "output": 0.03661658643083936
+    },
+    {
+      "hex": "#E2E8F0",
+      "output": 0.801732470385169
+    },
+    {
+      "hex": "#0072B2",
+      "output": 0.15248980125973846
+    }
+  ],
+  "contrastRatio": [
+    {
+      "fg": "#000000",
+      "bg": "#FFFFFF",
+      "output": 21
+    },
+    {
+      "fg": "#1B365D",
+      "bg": "#FFFFFF",
+      "output": 12.122389524532837
+    },
+    {
+      "fg": "#E2E8F0",
+      "bg": "#0F172A",
+      "output": 14.481508292066573
+    },
+    {
+      "fg": "#0072B2",
+      "bg": "#FFFFFF",
+      "output": 5.185446345779855
+    }
+  ],
+  "chooseContrastingTextColor": [
+    {
+      "bg": "#1B365D",
+      "output": "#FFFFFF"
+    },
+    {
+      "bg": "#E2E8F0",
+      "output": "#0F172A"
+    },
+    {
+      "bg": "#0072B2",
+      "dark": "#111111",
+      "light": "#FFFFFF",
+      "output": "#FFFFFF"
+    }
+  ],
+  "resolveScatterLabels": [
+    {
+      "name": "clustered_10_with_2_obstacles",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 500,
+        "height": 320
+      },
+      "obstacles": [
+        {
+          "id": "obs1",
+          "x": 180,
+          "y": 120,
+          "width": 60,
+          "height": 40
+        },
+        {
+          "id": "obs2",
+          "x": 260,
+          "y": 140,
+          "width": 50,
+          "height": 50
+        }
+      ],
+      "candidates": [
+        {
+          "id": "lbl_0",
+          "anchorX": 210,
+          "anchorY": 140,
+          "text": "Series 1",
+          "width": 52,
+          "height": 16,
+          "priority": 10
+        },
+        {
+          "id": "lbl_1",
+          "anchorX": 224,
+          "anchorY": 140,
+          "text": "Series 2",
+          "width": 52,
+          "height": 16,
+          "priority": 9
+        },
+        {
+          "id": "lbl_2",
+          "anchorX": 238,
+          "anchorY": 140,
+          "text": "Series 3",
+          "width": 52,
+          "height": 16,
+          "priority": 8
+        },
+        {
+          "id": "lbl_3",
+          "anchorX": 210,
+          "anchorY": 152,
+          "text": "Series 4",
+          "width": 52,
+          "height": 16,
+          "priority": 7
+        },
+        {
+          "id": "lbl_4",
+          "anchorX": 224,
+          "anchorY": 152,
+          "text": "Series 5",
+          "width": 52,
+          "height": 16,
+          "priority": 6
+        },
+        {
+          "id": "lbl_5",
+          "anchorX": 238,
+          "anchorY": 152,
+          "text": "Series 6",
+          "width": 52,
+          "height": 16,
+          "priority": 5
+        },
+        {
+          "id": "lbl_6",
+          "anchorX": 210,
+          "anchorY": 164,
+          "text": "Series 7",
+          "width": 52,
+          "height": 16,
+          "priority": 4
+        },
+        {
+          "id": "lbl_7",
+          "anchorX": 224,
+          "anchorY": 164,
+          "text": "Series 8",
+          "width": 52,
+          "height": 16,
+          "priority": 3
+        },
+        {
+          "id": "lbl_8",
+          "anchorX": 238,
+          "anchorY": 164,
+          "text": "Series 9",
+          "width": 52,
+          "height": 16,
+          "priority": 2
+        },
+        {
+          "id": "lbl_9",
+          "anchorX": 210,
+          "anchorY": 176,
+          "text": "Series 10",
+          "width": 52,
+          "height": 16,
+          "priority": 1
+        }
+      ],
+      "output": [
+        {
+          "id": "lbl_0",
+          "text": "Series 1",
+          "x": 184,
+          "y": 164,
+          "width": 52,
+          "height": 16,
+          "anchorX": 210,
+          "anchorY": 140,
+          "needsLeaderLine": false,
+          "collides": false
+        },
+        {
+          "id": "lbl_1",
+          "text": "Series 2",
+          "x": 198,
+          "y": 100,
+          "width": 52,
+          "height": 16,
+          "anchorX": 224,
+          "anchorY": 140,
+          "needsLeaderLine": false,
+          "collides": false
+        },
+        {
+          "id": "lbl_2",
+          "text": "Series 3",
+          "x": 255.3012701892219,
+          "y": 115.99999999999999,
+          "width": 52,
+          "height": 16,
+          "anchorX": 238,
+          "anchorY": 140,
+          "needsLeaderLine": false,
+          "collides": false
+        },
+        {
+          "id": "lbl_3",
+          "text": "Series 4",
+          "x": 184,
+          "y": 190,
+          "width": 52,
+          "height": 16,
+          "anchorX": 210,
+          "anchorY": 152,
+          "needsLeaderLine": false,
+          "collides": false
+        },
+        {
+          "id": "lbl_4",
+          "text": "Series 5",
+          "x": 128.7179676972449,
+          "y": 175,
+          "width": 52,
+          "height": 16,
+          "anchorX": 224,
+          "anchorY": 152,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 224,
+            "y": 152
+          },
+          "leaderTo": {
+            "x": 180.7179676972449,
+            "y": 175
+          },
+          "collides": false
+        },
+        {
+          "id": "lbl_5",
+          "text": "Series 6",
+          "x": 252,
+          "y": 197.6935750346352,
+          "width": 52,
+          "height": 16,
+          "anchorX": 238,
+          "anchorY": 152,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 238,
+            "y": 152
+          },
+          "leaderTo": {
+            "x": 252,
+            "y": 197.6935750346352
+          },
+          "collides": false
+        },
+        {
+          "id": "lbl_6",
+          "text": "Series 7",
+          "x": 120,
+          "y": 156,
+          "width": 52,
+          "height": 16,
+          "anchorX": 210,
+          "anchorY": 164,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 210,
+            "y": 164
+          },
+          "leaderTo": {
+            "x": 172,
+            "y": 164
+          },
+          "collides": false
+        },
+        {
+          "id": "lbl_7",
+          "text": "Series 8",
+          "x": 198,
+          "y": 218,
+          "width": 52,
+          "height": 16,
+          "anchorX": 224,
+          "anchorY": 164,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 224,
+            "y": 164
+          },
+          "leaderTo": {
+            "x": 224,
+            "y": 218
+          },
+          "collides": false
+        },
+        {
+          "id": "lbl_8",
+          "text": "Series 9",
+          "x": 262,
+          "y": 227.01408311032395,
+          "width": 52,
+          "height": 16,
+          "anchorX": 238,
+          "anchorY": 164,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 238,
+            "y": 164
+          },
+          "leaderTo": {
+            "x": 262,
+            "y": 227.01408311032395
+          },
+          "collides": false
+        },
+        {
+          "id": "lbl_9",
+          "text": "Series 10",
+          "x": 114.71796769724489,
+          "y": 199,
+          "width": 52,
+          "height": 16,
+          "anchorX": 210,
+          "anchorY": 176,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 210,
+            "y": 176
+          },
+          "leaderTo": {
+            "x": 166.7179676972449,
+            "y": 199
+          },
+          "collides": false
+        }
+      ]
+    },
+    {
+      "name": "dense_20_with_3_obstacles",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 380
+      },
+      "obstacles": [
+        {
+          "id": "obs_a",
+          "x": 220,
+          "y": 130,
+          "width": 70,
+          "height": 45
+        },
+        {
+          "id": "obs_b",
+          "x": 310,
+          "y": 160,
+          "width": 60,
+          "height": 55
+        },
+        {
+          "id": "obs_c",
+          "x": 150,
+          "y": 200,
+          "width": 50,
+          "height": 40
+        }
+      ],
+      "candidates": [
+        {
+          "id": "pt_0",
+          "anchorX": 190,
+          "anchorY": 110,
+          "text": "Asset 1",
+          "width": 54,
+          "height": 16,
+          "priority": 20
+        },
+        {
+          "id": "pt_1",
+          "anchorX": 218,
+          "anchorY": 110,
+          "text": "Asset 2",
+          "width": 54,
+          "height": 16,
+          "priority": 19
+        },
+        {
+          "id": "pt_2",
+          "anchorX": 246,
+          "anchorY": 110,
+          "text": "Asset 3",
+          "width": 54,
+          "height": 16,
+          "priority": 18
+        },
+        {
+          "id": "pt_3",
+          "anchorX": 274,
+          "anchorY": 110,
+          "text": "Asset 4",
+          "width": 54,
+          "height": 16,
+          "priority": 17
+        },
+        {
+          "id": "pt_4",
+          "anchorX": 302,
+          "anchorY": 110,
+          "text": "Asset 5",
+          "width": 54,
+          "height": 16,
+          "priority": 16
+        },
+        {
+          "id": "pt_5",
+          "anchorX": 190,
+          "anchorY": 136,
+          "text": "Asset 6",
+          "width": 54,
+          "height": 16,
+          "priority": 15
+        },
+        {
+          "id": "pt_6",
+          "anchorX": 218,
+          "anchorY": 136,
+          "text": "Asset 7",
+          "width": 54,
+          "height": 16,
+          "priority": 14
+        },
+        {
+          "id": "pt_7",
+          "anchorX": 246,
+          "anchorY": 136,
+          "text": "Asset 8",
+          "width": 54,
+          "height": 16,
+          "priority": 13
+        },
+        {
+          "id": "pt_8",
+          "anchorX": 274,
+          "anchorY": 136,
+          "text": "Asset 9",
+          "width": 54,
+          "height": 16,
+          "priority": 12
+        },
+        {
+          "id": "pt_9",
+          "anchorX": 302,
+          "anchorY": 136,
+          "text": "Asset 10",
+          "width": 54,
+          "height": 16,
+          "priority": 11
+        },
+        {
+          "id": "pt_10",
+          "anchorX": 190,
+          "anchorY": 162,
+          "text": "Asset 11",
+          "width": 54,
+          "height": 16,
+          "priority": 10
+        },
+        {
+          "id": "pt_11",
+          "anchorX": 218,
+          "anchorY": 162,
+          "text": "Asset 12",
+          "width": 54,
+          "height": 16,
+          "priority": 9
+        },
+        {
+          "id": "pt_12",
+          "anchorX": 246,
+          "anchorY": 162,
+          "text": "Asset 13",
+          "width": 54,
+          "height": 16,
+          "priority": 8
+        },
+        {
+          "id": "pt_13",
+          "anchorX": 274,
+          "anchorY": 162,
+          "text": "Asset 14",
+          "width": 54,
+          "height": 16,
+          "priority": 7
+        },
+        {
+          "id": "pt_14",
+          "anchorX": 302,
+          "anchorY": 162,
+          "text": "Asset 15",
+          "width": 54,
+          "height": 16,
+          "priority": 6
+        },
+        {
+          "id": "pt_15",
+          "anchorX": 190,
+          "anchorY": 188,
+          "text": "Asset 16",
+          "width": 54,
+          "height": 16,
+          "priority": 5
+        },
+        {
+          "id": "pt_16",
+          "anchorX": 218,
+          "anchorY": 188,
+          "text": "Asset 17",
+          "width": 54,
+          "height": 16,
+          "priority": 4
+        },
+        {
+          "id": "pt_17",
+          "anchorX": 246,
+          "anchorY": 188,
+          "text": "Asset 18",
+          "width": 54,
+          "height": 16,
+          "priority": 3
+        },
+        {
+          "id": "pt_18",
+          "anchorX": 274,
+          "anchorY": 188,
+          "text": "Asset 19",
+          "width": 54,
+          "height": 16,
+          "priority": 2
+        },
+        {
+          "id": "pt_19",
+          "anchorX": 302,
+          "anchorY": 188,
+          "text": "Asset 20",
+          "width": 54,
+          "height": 16,
+          "priority": 1
+        }
+      ],
+      "output": [
+        {
+          "id": "pt_0",
+          "text": "Asset 1",
+          "x": 194,
+          "y": 102,
+          "width": 54,
+          "height": 16,
+          "anchorX": 190,
+          "anchorY": 110,
+          "needsLeaderLine": false,
+          "collides": false
+        },
+        {
+          "id": "pt_1",
+          "text": "Asset 2",
+          "x": 191,
+          "y": 82,
+          "width": 54,
+          "height": 16,
+          "anchorX": 218,
+          "anchorY": 110,
+          "needsLeaderLine": false,
+          "collides": false
+        },
+        {
+          "id": "pt_2",
+          "text": "Asset 3",
+          "x": 258,
+          "y": 102,
+          "width": 54,
+          "height": 16,
+          "anchorX": 246,
+          "anchorY": 110,
+          "needsLeaderLine": false,
+          "collides": false
+        },
+        {
+          "id": "pt_3",
+          "text": "Asset 4",
+          "x": 272.5,
+          "y": 74.28718707889797,
+          "width": 54,
+          "height": 16,
+          "anchorX": 274,
+          "anchorY": 110,
+          "needsLeaderLine": false,
+          "collides": false
+        },
+        {
+          "id": "pt_4",
+          "text": "Asset 5",
+          "x": 326,
+          "y": 102,
+          "width": 54,
+          "height": 16,
+          "anchorX": 302,
+          "anchorY": 110,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 302,
+            "y": 110
+          },
+          "leaderTo": {
+            "x": 326,
+            "y": 110
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_5",
+          "text": "Asset 6",
+          "x": 132,
+          "y": 128,
+          "width": 54,
+          "height": 16,
+          "anchorX": 190,
+          "anchorY": 136,
+          "needsLeaderLine": false,
+          "collides": false
+        },
+        {
+          "id": "pt_6",
+          "text": "Asset 7",
+          "x": 158.5,
+          "y": 167.8371685740842,
+          "width": 54,
+          "height": 16,
+          "anchorX": 218,
+          "anchorY": 136,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 218,
+            "y": 136
+          },
+          "leaderTo": {
+            "x": 212.5,
+            "y": 167.8371685740842
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_7",
+          "text": "Asset 8",
+          "x": 300,
+          "y": 128,
+          "width": 54,
+          "height": 16,
+          "anchorX": 246,
+          "anchorY": 136,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 246,
+            "y": 136
+          },
+          "leaderTo": {
+            "x": 300,
+            "y": 136
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_8",
+          "text": "Asset 9",
+          "x": 247,
+          "y": 190,
+          "width": 54,
+          "height": 16,
+          "anchorX": 274,
+          "anchorY": 136,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 274,
+            "y": 136
+          },
+          "leaderTo": {
+            "x": 274,
+            "y": 190
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_9",
+          "text": "Asset 10",
+          "x": 376,
+          "y": 128,
+          "width": 54,
+          "height": 16,
+          "anchorX": 302,
+          "anchorY": 136,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 302,
+            "y": 136
+          },
+          "leaderTo": {
+            "x": 376,
+            "y": 136
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_10",
+          "text": "Asset 11",
+          "x": 98,
+          "y": 154,
+          "width": 54,
+          "height": 16,
+          "anchorX": 190,
+          "anchorY": 162,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 190,
+            "y": 162
+          },
+          "leaderTo": {
+            "x": 152,
+            "y": 162
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_11",
+          "text": "Asset 12",
+          "x": 241.5,
+          "y": 225.01408311032395,
+          "width": 54,
+          "height": 16,
+          "anchorX": 218,
+          "anchorY": 162,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 218,
+            "y": 162
+          },
+          "leaderTo": {
+            "x": 241.5,
+            "y": 225.01408311032395
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_12",
+          "text": "Asset 13",
+          "x": 281.5,
+          "y": 245.79869280115048,
+          "width": 54,
+          "height": 16,
+          "anchorX": 246,
+          "anchorY": 162,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 246,
+            "y": 162
+          },
+          "leaderTo": {
+            "x": 281.5,
+            "y": 245.79869280115048
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_13",
+          "text": "Asset 14",
+          "x": 184.50000000000003,
+          "y": 245.7986928011505,
+          "width": 54,
+          "height": 16,
+          "anchorX": 274,
+          "anchorY": 162,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 274,
+            "y": 162
+          },
+          "leaderTo": {
+            "x": 238.50000000000003,
+            "y": 245.7986928011505
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_14",
+          "text": "Asset 15",
+          "x": 376,
+          "y": 154,
+          "width": 54,
+          "height": 16,
+          "anchorX": 302,
+          "anchorY": 162,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 302,
+            "y": 162
+          },
+          "leaderTo": {
+            "x": 376,
+            "y": 162
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_15",
+          "text": "Asset 16",
+          "x": 163,
+          "y": 148,
+          "width": 54,
+          "height": 16,
+          "anchorX": 190,
+          "anchorY": 188,
+          "needsLeaderLine": false,
+          "collides": false
+        },
+        {
+          "id": "pt_16",
+          "text": "Asset 17",
+          "x": 90,
+          "y": 180,
+          "width": 54,
+          "height": 16,
+          "anchorX": 218,
+          "anchorY": 188,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 218,
+            "y": 188
+          },
+          "leaderTo": {
+            "x": 144,
+            "y": 188
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_17",
+          "text": "Asset 18",
+          "x": 306.4685657822283,
+          "y": 221,
+          "width": 54,
+          "height": 16,
+          "anchorX": 246,
+          "anchorY": 188,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 246,
+            "y": 188
+          },
+          "leaderTo": {
+            "x": 306.4685657822283,
+            "y": 221
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_18",
+          "text": "Asset 19",
+          "x": 309.5,
+          "y": 271.7986928011505,
+          "width": 54,
+          "height": 16,
+          "anchorX": 274,
+          "anchorY": 188,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 274,
+            "y": 188
+          },
+          "leaderTo": {
+            "x": 309.5,
+            "y": 271.7986928011505
+          },
+          "collides": false
+        },
+        {
+          "id": "pt_19",
+          "text": "Asset 20",
+          "x": 376,
+          "y": 180,
+          "width": 54,
+          "height": 16,
+          "anchorX": 302,
+          "anchorY": 188,
+          "needsLeaderLine": true,
+          "leaderFrom": {
+            "x": 302,
+            "y": 188
+          },
+          "leaderTo": {
+            "x": 376,
+            "y": 188
+          },
+          "collides": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "stacked-columns",
+  "name": "Stacked Columns",
+  "group": "Numbers",
+  "words": "chart years",
+  "title": "The title says the conclusion in one sentence",
+  "pieces": [
+    {"piece": "chart", "chart": "stacked_column", "at": [44, 140, 872, 346], "heading": "What is shown, $M"}
+  ]
+}

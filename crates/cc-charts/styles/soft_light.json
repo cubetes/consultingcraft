@@ -1,0 +1,23 @@
+{
+  "name": "Soft Light",
+  "help": "Solid shapes in one light from the upper left. What you mark gets the lamp.",
+  "corner": 8,
+  "gap": 3,
+  "roles": {
+    "marked": { "fill": { "run": "part", "angle": 52, "stops": [[0, "now>lamp@36", 0], [50, "now", 0], [100, "now-7", 0]] }, "line": ["ground", 0, 0] },
+    "back": { "fill": { "run": "figure", "angle": 52, "fold": 75, "stops": [[0, "now+5", 0], [50, "now", 0], [100, "now-5", 0]] }, "line": ["ground", 0, 0] },
+    "empty": { "fill": "now", "line": ["ground", 0, 0] },
+    "part": { "fill": { "run": "figure", "angle": 52, "fold": 25, "stops": [[0, "now+8>own@30>accent@40", 0], [100, "now-5>own@20", 0]] }, "line": ["ground", 0, 0] },
+    "ring": { "fill": { "run": "figure", "angle": 52, "fold": 75, "stops": [[0, "now+7", 0], [50, "now", 0], [100, "now-7", 0]] }, "line": ["ground", 0, 0] },
+    "core": { "fill": { "run": "part", "angle": 52, "stops": [[0, "now+7", 0], [50, "now", 0], [100, "now-7", 0]] }, "line": ["ground", 0, 0] },
+    "fold": { "fill": "now" },
+    "area": { "fill": { "run": "part", "angle": 52, "stops": [[0, "now+5", 0], [50, "now", 0], [100, "now-5", 0]] }, "line": ["ground", 3, 0] },
+    "layer": { "fill": { "run": "figure", "angle": 70, "stops": [[0, "now", 0], [30, "now>accent@6", 0], [100, "now>accent@22>lamp@20", 0]] } },
+    "tile": { "fill": "now" },
+    "body": { "fill": { "run": "part", "angle": 52, "stops": [[0, "now-1>lamp@2", 0], [100, "now-1>lamp@9", 0]] } },
+    "measure": { "fill": "now" },
+    "flow": { "fill": { "run": "part", "angle": 0, "stops": [[0, "now+2>accent@10>lamp@28", 0], [100, "now-4>accent@22>lamp@15", 0]] } },
+    "line": { "line": ["own", 0.75, 0] },
+    "mark": { "fill": "now", "line": ["ground", 1.5, 0] }
+  }
+}

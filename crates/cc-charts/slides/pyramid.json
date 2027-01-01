@@ -1,0 +1,10 @@
+{
+  "id": "pyramid",
+  "name": "Pyramid",
+  "group": "Diagrams",
+  "words": "levels triangle",
+  "title": "Daily work carries the vision",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 346], "family": "layers", "rows": [{"level": 1, "cells": ["Vision", ""]}, {"cells": ["Where we want to be in five years", ""]}, {"level": 1, "cells": ["Goals", ""]}, {"cells": ["The results that show we are there", ""]}, {"level": 1, "cells": ["Plans", ""]}, {"cells": ["What each team does this year", ""]}, {"level": 1, "cells": ["Daily work", ""]}, {"cells": ["What everybody does each week", ""]}]}
+  ]
+}

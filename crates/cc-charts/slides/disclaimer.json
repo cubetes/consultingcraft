@@ -1,0 +1,13 @@
+{
+  "id": "disclaimer",
+  "name": "Disclaimer",
+  "group": "Start & End",
+  "words": "legal small print confidential",
+  "title": "Please read this before you use the numbers",
+  "pieces": [
+    {"piece": "row", "at": [44, 140, 872, 77], "text": "What this is\rA working paper to support a discussion. It is not an offer and not a binding plan."},
+    {"piece": "row", "at": [44, 229, 872, 77], "text": "Where the numbers come from\rOur own records and public sources. We have not audited them."},
+    {"piece": "row", "at": [44, 318, 872, 77], "text": "Looking ahead\rForecasts rest on assumptions that can turn out wrong. Actual results will differ."},
+    {"piece": "row", "at": [44, 407, 872, 77], "text": "Who may see it\rConfidential. Please do not pass it on without asking us first."}
+  ]
+}

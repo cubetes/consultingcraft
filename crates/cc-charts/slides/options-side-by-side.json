@@ -1,0 +1,13 @@
+{
+  "id": "options-side-by-side",
+  "name": "Options Side by Side",
+  "group": "Compare",
+  "words": "choice alternatives",
+  "title": "Three ways into the market",
+  "pieces": [
+    {"piece": "card", "at": [44, 140, 274.6666666666667, 274], "text": "Build it ourselves\rWhat it takes in money and time, what it brings, and where it can fail.\r\rSpeed: slow\rCost: high\rControl: full"},
+    {"piece": "card", "at": [342.6666666666667, 140, 274.6666666666667, 274], "text": "Buy a company\rThe price, how fast it works, and what could go wrong after the deal.\r\rSpeed: fast\rCost: high\rControl: full"},
+    {"piece": "card", "at": [641.3333333333334, 140, 274.6666666666667, 274], "text": "Work with a partner\rWho it could be, what each side gives, and what we would not control.\r\rSpeed: fast\rCost: low\rControl: shared"},
+    {"piece": "takeaway_box", "at": [44, 436, 872, 50], "text": "We recommend the partner: in the market within a year"}
+  ]
+}

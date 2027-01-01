@@ -1,0 +1,13 @@
+{
+  "id": "four-charts",
+  "name": "Four Charts",
+  "group": "Numbers",
+  "words": "chart dashboard",
+  "title": "The title says the conclusion in one sentence",
+  "pieces": [
+    {"piece": "chart", "chart": "stacked_column", "at": [44, 140, 424, 168], "heading": "First measure, $M"},
+    {"piece": "chart", "chart": "stacked_column", "at": [492, 140, 424, 168], "heading": "Second measure, $M"},
+    {"piece": "chart", "chart": "stacked_column", "at": [44, 318, 424, 168], "heading": "Third measure, $M"},
+    {"piece": "chart", "chart": "stacked_column", "at": [492, 318, 424, 168], "heading": "Fourth measure, $M"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "two-columns",
+  "name": "Two Columns",
+  "group": "Text",
+  "words": "text side by side",
+  "title": "The title says the conclusion in one sentence",
+  "pieces": [
+    {"piece": "card", "at": [44, 140, 424, 346], "text": "First option\rSay what the reader needs to know about it, in two or three short sentences."},
+    {"piece": "card", "at": [492, 140, 424, 346], "text": "Second option\rSay how it differs from the first one, and what speaks for it."}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "summary-with-numbers",
+  "name": "Summary with Numbers",
+  "group": "Structure",
+  "words": "executive main points key figures",
+  "title": "Three numbers tell the story",
+  "pieces": [
+    {"piece": "key_figure", "at": [44, 140, 282.67, 192], "text": "1.9×\rrevenue in three years"},
+    {"piece": "card", "at": [44, 344, 282.67, 142], "text": "$473M to $918M\rIf the plan holds, with the team we have."},
+    {"piece": "key_figure", "at": [338.67, 140, 282.67, 192], "text": "49%\rof the growth from the US"},
+    {"piece": "card", "at": [338.67, 344, 282.67, 142], "text": "US: +$220M\rThe rest comes from Europe, Japan and new markets."},
+    {"piece": "key_figure", "at": [633.33, 140, 282.67, 192], "text": "2.1×\rrevenue in the EU5"},
+    {"piece": "card", "at": [633.33, 344, 282.67, 142], "text": "$120M to $255M\rOur fastest large market. It needs a second team."}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "pros-and-cons",
+  "name": "Pros and Cons",
+  "group": "Decide",
+  "words": "for against",
+  "title": "More speaks for it than against it",
+  "pieces": [
+    {"piece": "heading", "at": [44, 140, 424, 26], "text": "For"},
+    {"piece": "heading", "at": [492, 140, 424, 26], "text": "Against"},
+    {"piece": "row", "at": [44, 174, 424, 98.66666666666667], "text": "The strongest reason for it\rThe fact that backs it"},
+    {"piece": "row", "at": [44, 278.6666666666667, 424, 98.66666666666667], "text": "The second reason for it\rThe fact that backs it"},
+    {"piece": "row", "at": [44, 383.33333333333337, 424, 98.66666666666667], "text": "The third reason for it\rThe fact that backs it"},
+    {"piece": "row", "at": [492, 174, 424, 98.66666666666667], "text": "The biggest risk\rHow likely it is, and what limits it"},
+    {"piece": "row", "at": [492, 278.6666666666667, 424, 98.66666666666667], "text": "The second risk\rHow likely it is, and what limits it"},
+    {"piece": "row", "at": [492, 383.33333333333337, 424, 98.66666666666667], "text": "What we would give up\rThe price of saying yes"}
+  ]
+}

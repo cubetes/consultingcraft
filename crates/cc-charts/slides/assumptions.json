@@ -1,0 +1,11 @@
+{
+  "id": "assumptions",
+  "name": "Assumptions",
+  "group": "Structure",
+  "words": "basis method sources sure",
+  "title": "The plan rests on four assumptions, one unsure",
+  "pieces": [
+    {"piece": "table", "at": [44, 140, 872, 310], "columns": [1.7, 1, 1.7, 0.9], "texts": ["We assume", "Value", "Taken from", "How sure", "Market growth", "8% a year", "The last five years", "Fairly", "Our price", "$96", "Price list for FY26", "Sure", "Share we win", "12%", "Two pilot regions", "Unsure", "Cost to serve", "$18", "Finance, per order", "Sure"]},
+    {"piece": "heading", "at": [44, 458, 872, 24], "text": "With a share of 8% instead of 12%, the money is back a year later"}
+  ]
+}

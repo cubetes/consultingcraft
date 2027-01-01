@@ -1,0 +1,10 @@
+{
+  "id": "three-circles",
+  "name": "Three Circles",
+  "group": "Diagrams",
+  "words": "venn overlap sweet spot",
+  "title": "The best idea is where all three meet",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 346], "family": "overlaps", "words": {"o12": "Test the price", "o13": "Build the skill", "o23": "Test demand", "o123": "Invest here"}, "rows": [{"cells": ["Wanted", "Customers ask for it"]}, {"cells": ["Doable", "We can deliver it"]}, {"cells": ["Worth it", "It pays for itself"]}]}
+  ]
+}

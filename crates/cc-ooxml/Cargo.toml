@@ -1,0 +1,11 @@
+[package]
+name = "cc-ooxml"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Clean-room 4-part slide-traveling OOXML persistence, standard .xlsx codec, and 3-way edit reconciler."
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+zip = { workspace = true }

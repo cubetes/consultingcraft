@@ -1,0 +1,15 @@
+{
+  "id": "two-by-two",
+  "name": "Two by Two",
+  "group": "Compare",
+  "words": "matrix portfolio",
+  "title": "Start with what is easy and worth it",
+  "pieces": [
+    {"piece": "heading", "at": [44, 256, 94, 60], "text": "↑\rMore value"},
+    {"piece": "takeaway_box", "at": [150, 140, 377, 152], "text": "Quick wins: start now\r\rMuch value, little effort\rSuch as a clearer price list"},
+    {"piece": "card", "at": [539, 140, 377, 152], "text": "Big bets: plan them\rMuch value, much effort\rSuch as a new region"},
+    {"piece": "card", "at": [150, 304, 377, 152], "text": "Small things: if time allows\rLittle value, little effort\rSuch as a new report layout"},
+    {"piece": "card", "at": [539, 304, 377, 152], "text": "Money pits: leave them\rLittle value, much effort\rSuch as a tool of our own"},
+    {"piece": "heading", "at": [150, 464, 766, 22], "text": "More effort  →"}
+  ]
+}

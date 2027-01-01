@@ -1,0 +1,10 @@
+{
+  "id": "steps-with-details",
+  "name": "Steps with Details",
+  "group": "Process",
+  "words": "process order onboarding arrows",
+  "title": "Five steps from the first call to going live",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 346], "family": "ribbons", "rows": [{"cells": ["First call", "We listen and agree what has to be better. One week."]}, {"cells": ["Visit", "We watch the work where it happens. Two weeks."]}, {"cells": ["Proposal", "You get the plan, the price and the people. One week."]}, {"cells": ["Pilot", "One team tries it and we fix what does not work. Six weeks."]}, {"cells": ["Go live", "All teams start, with help on site. Four weeks."]}]}
+  ]
+}

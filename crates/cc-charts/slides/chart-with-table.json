@@ -1,0 +1,11 @@
+{
+  "id": "chart-with-table",
+  "name": "Chart with Table",
+  "group": "Numbers",
+  "words": "numbers columns",
+  "title": "The numbers behind the growth",
+  "pieces": [
+    {"piece": "chart", "chart": "stacked_column", "at": [44, 140, 472, 346], "heading": "Revenue, $M", "data": [["$M", "FY24", "FY25", "FY26E", "FY27E"], ["US", "290", "360", "430", "510"], ["Europe", "185", "210", "250", "310"], ["Japan", "70", "85", "95", "120"], ["Rest", "55", "60", "66", "74"]]},
+    {"piece": "table", "at": [540, 140, 376, 346], "columns": [1.4, 1, 1], "texts": ["Region", "FY27E", "A year", "US", "510", "+21%", "Europe", "310", "+19%", "Japan", "120", "+20%", "Rest", "74", "+10%"]}
+  ]
+}

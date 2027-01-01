@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  mac:
+    name: Build & verify on macOS (arm64)
+    # ConsultingCraft links AppKit and targets Apple Silicon macOS 15+.
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Cache SwiftPM build
+        uses: actions/cache@v4
+        with:
+          path: macos/OverlayUI/.build
+          key: swiftpm-${{ runner.os }}-${{ hashFiles('macos/OverlayUI/Package.swift') }}
+          restore-keys: |
+            swiftpm-${{ runner.os }}-
+
+      - name: Rust workspace tests
+        run: cargo test --workspace --locked
+
+      - name: Release build & Mach-O symbol check
+        run: |
+          cargo build --release -p cc-mac-host -p ovba-packager --locked
+          symbols="$(nm -gU target/release/libcc_host.dylib)"
+          for sym in cc_ppt_auto_open cc_ppt_ribbon_action cc_xl_tcround; do
+            echo "$symbols" | grep -qE " _${sym}\$" || { echo "Missing exported symbol: ${sym}"; exit 1; }
+          done
+
+      - name: Swift overlay & CCOverlayGallery build
+        working-directory: macos/OverlayUI
+        run: swift build -c release
+
+      - name: Deterministic CCOverlayGallery checks
+        working-directory: macos/OverlayUI
+        run: |
+          gallery_out="$(mktemp -d)"
+          for part in glass questions column kinds sheet card toolbar; do
+            .build/release/CCOverlayGallery "$gallery_out" "$part"
+          done
+          rm -rf "$gallery_out"
+
+      - name: Zero-network binary invariant check
+        run: cargo test --locked -p cc-mac-host --test no_network

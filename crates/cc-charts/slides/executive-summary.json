@@ -1,0 +1,12 @@
+{
+  "id": "executive-summary",
+  "name": "Executive Summary",
+  "group": "Structure",
+  "words": "main points conclusion",
+  "title": "The title says the conclusion in one sentence",
+  "pieces": [
+    {"piece": "row", "at": [44, 140, 872, 108.66666666666667], "text": "The first conclusion, in one bold sentence\rOne line with the fact or number that proves it"},
+    {"piece": "row", "at": [44, 258.6666666666667, 872, 108.66666666666667], "text": "The second conclusion, in one bold sentence\rOne line with the fact or number that proves it"},
+    {"piece": "row", "at": [44, 377.33333333333337, 872, 108.66666666666667], "text": "What should be decided now, in one bold sentence\rOne line on who does what, and by when"}
+  ]
+}

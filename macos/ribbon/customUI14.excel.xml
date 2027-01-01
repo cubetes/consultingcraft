@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon startFromScratch="false">
+    <tabs>
+      <tab idMso="TabInsert">
+        <group id="ccXlGrpInsert" label="ConsultingCraft">
+          <button id="ccXlBtnCreateChart"
+                  label="Create Chart in PowerPoint"
+                  size="large"
+                  image="ccIconXlCreateChart"
+                  onAction="CC_XlOnRibbonAction"
+                  screentip="Create Chart in PowerPoint"
+                  supertip="Puts a chart of the selected cells on the slide in view. The chart stays linked to these cells."/>
+          <button id="ccXlBtnUpdateChart"
+                  label="Update Linked Chart"
+                  size="large"
+                  image="ccIconXlUpdateChart"
+                  onAction="CC_XlOnRibbonAction"
+                  screentip="Update Linked Chart"
+                  supertip="Gives the charts made from the selected cells their new numbers. With a chart selected in PowerPoint and several cells selected here, that chart takes these cells."/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

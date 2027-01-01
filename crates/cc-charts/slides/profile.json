@@ -1,0 +1,14 @@
+{
+  "id": "profile",
+  "name": "Profile",
+  "group": "People",
+  "words": "cv expert person experience",
+  "title": "Alex Berger leads the project",
+  "pieces": [
+    {"piece": "card", "at": [44, 140, 274.6666666666667, 346], "text": "Alex Berger\rProject lead\r\rHas run supply and service projects for fifteen years, most of them from the first idea to the day they went live."},
+    {"piece": "row", "at": [330.6666666666667, 140, 585.3333333333333, 79], "text": "Experience\rTen years in retail, five in manufacturing"},
+    {"piece": "row", "at": [330.6666666666667, 229, 585.3333333333333, 79], "text": "Strong at\rDelivery planning, order systems, leading mixed teams"},
+    {"piece": "row", "at": [330.6666666666667, 318, 585.3333333333333, 79], "text": "Recent work\rCut late deliveries by half for a retail chain"},
+    {"piece": "row", "at": [330.6666666666667, 407, 585.3333333333333, 79], "text": "Education and languages\rMSc in Engineering  ·  English, German, Spanish"}
+  ]
+}

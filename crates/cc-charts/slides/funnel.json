@@ -1,0 +1,11 @@
+{
+  "id": "funnel",
+  "name": "Funnel",
+  "group": "Process",
+  "words": "sales stages",
+  "title": "One in thirteen leads becomes a contract",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 572, 346], "family": "layers", "choices": {"form": 1}, "rows": [{"level": 1, "cells": ["1,200 leads", ""]}, {"level": 1, "cells": ["640 contacts", ""]}, {"level": 1, "cells": ["310 offers", ""]}, {"level": 1, "cells": ["95 contracts", ""]}]},
+    {"piece": "takeaway_column", "at": [628, 140, 288, 346], "text": "1 in 13\rleads becomes a contract\rLead to contact\t53%\rContact to offer\t48%\rOffer to contract\t31%"}
+  ]
+}

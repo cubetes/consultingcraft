@@ -1,0 +1,23 @@
+{
+  "name": "Colored Glass",
+  "help": "Clear panes in your theme's colors. Where two panes meet, one shows through the other.",
+  "corner": 3,
+  "gap": -7,
+  "roles": {
+    "marked": { "fill": "now", "line": ["white", 0.75, 45] },
+    "back": { "fill": { "run": "part", "angle": 90, "stops": [[0, "now", 60]] }, "line": ["white", 0.75, 45] },
+    "empty": { "fill": { "run": "part", "angle": 90, "stops": [[0, "now", 60]] }, "line": ["white", 0.75, 45] },
+    "part": { "fill": { "run": "part", "angle": 90, "stops": [[0, "glass", 24], [100, "glass>ground@16", 32]] }, "line": ["white", 0.75, 45] },
+    "ring": { "fill": { "run": "part", "angle": 90, "stops": [[0, "now", 22], [100, "now>ground@4", 24]] }, "line": ["white", 0.75, 45] },
+    "layer": { "fill": { "run": "part", "angle": 90, "stops": [[0, "glass", 22], [100, "glass>ground@10", 24]] }, "line": ["white", 0.75, 45] },
+    "core": { "fill": "now" },
+    "flow": { "fill": { "run": "part", "angle": 0, "stops": [[0, "glass>ground@50", 60], [100, "glass>own@25", 45]] }, "line": ["white", 0.75, 45] },
+    "body": { "fill": { "run": "part", "angle": 90, "stops": [[0, "glass", 62]] }, "line": ["white", 0.75, 45] },
+    "measure": { "fill": { "run": "part", "angle": 90, "stops": [[0, "glass", 62]] } },
+    "tile": { "fill": { "run": "part", "angle": 90, "stops": [[0, "now", 8]] } },
+    "area": { "fill": "now", "line": ["white", 0.75, 45] },
+    "line": { "line": ["own", 0.9, 0] },
+    "road": { "line": ["own", 6, 40] },
+    "mark": { "fill": "now", "line": ["ground", 1.25, 0] }
+  }
+}

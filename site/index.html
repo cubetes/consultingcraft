@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ConsultingCraft — Native PowerPoint &amp; Excel Add-in for macOS</title>
+<meta name="description" content="Local-first, zero-cloud native add-in for Microsoft PowerPoint and Excel on Apple Silicon Macs: charts, maps, diagrams, live Excel links, Deck Checks, Private PDF export, and Clean Up.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ConsultingCraft">
+<meta property="og:description" content="Local-first consulting slides inside PowerPoint and Excel for Mac. No cloud, no telemetry — your slides never leave your Mac.">
+<meta property="og:url" content="https://cubetes.github.io/consultingcraft/">
+<meta property="og:image" content="https://cubetes.github.io/consultingcraft/social.png">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <strong>ConsultingCraft</strong>
+  <nav aria-label="Main">
+    <a href="#features">Features</a>
+    <a href="#status">Status</a>
+    <a href="#install">Install</a>
+    <a href="#support">Support</a>
+    <a href="https://github.com/cubetes/consultingcraft">GitHub</a>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="hero wrap">
+    <h1>Consulting-style slides, built inside PowerPoint for the Mac.</h1>
+    <p class="lead">Charts, maps, diagrams, live Excel links, Deck Checks, and private export in their own ribbon tab. No cloud, no telemetry — your slides stay standard PowerPoint files on your Mac.</p>
+    <ul class="actions">
+      <li><a class="button primary" href="#install">Install v0.1.0</a></li>
+      <li><a class="button" href="#features">See what it does</a></li>
+    </ul>
+    <div class="note"><p><strong>Early release (v0.1.0).</strong> Built for Apple Silicon Macs running macOS 15+ and Microsoft 365 PowerPoint &amp; Excel. Intel Macs and Windows are not supported yet.</p></div>
+  </div>
+
+  <div class="wrap">
+    <figure class="shot">
+      <picture>
+        <source media="(max-width: 640px)" srcset="img/waterfall-close.webp" width="1033" height="582">
+        <img src="img/waterfall.webp" width="1456" height="819" fetchpriority="high" alt="A waterfall chart on a slide in PowerPoint, with its embedded formula datasheet open beside it.">
+      </picture>
+    </figure>
+  </div>
+
+  <div id="features">
+    <section class="row wrap" aria-labelledby="h-charts">
+      <div>
+        <h2 id="h-charts">Charts that stay editable</h2>
+        <p class="lead">Stacked, 100%, clustered columns and bars, line, area, combo, waterfall/bridge, Marimekko, pie, doughnut, scatter, bubble, Gantt, and clinical Forest &amp; Kaplan-Meier plots — with CAGR arrows, difference arrows, value lines, and axis breaks. Double-click any chart to open its embedded <code>.xlsx</code> formula datasheet.</p>
+      </div>
+      <figure class="shot">
+        <img src="img/chart-toolbar.webp" width="660" height="400" loading="lazy" alt="A stacked column chart with growth arrows and a target line, with the floating toolbar above it.">
+      </figure>
+    </section>
+
+    <section class="row flip wrap" aria-labelledby="h-maps">
+      <div>
+        <h2 id="h-maps">Data-driven maps</h2>
+        <p class="lead">Choropleth, tile, and proportional maps for the World, Europe, Spain, Germany, and the United States built from public-domain Natural Earth borders — editable right from the slide datasheet.</p>
+      </div>
+      <figure class="shot">
+        <img src="img/map-spain.png" width="1100" height="524" loading="lazy" alt="A choropleth map of Spain's regions with synthetic sales data and the floating map toolbar.">
+      </figure>
+    </section>
+
+    <section class="row wrap" aria-labelledby="h-excel">
+      <div>
+        <h2 id="h-excel">Live Excel links &amp; TCROUND</h2>
+        <p class="lead">Pair PowerPoint with the included <code>ConsultingCraft.xlam</code> Excel add-in to create charts directly from Excel ranges, detect workbook changes on the slide, refresh in one click, and round tables cleanly with <code>=TCROUND()</code>.</p>
+      </div>
+      <figure class="shot">
+        <img src="img/excel-link.png" width="1355" height="705" loading="lazy" alt="A stacked column chart linked to an Excel workbook range, with the confirmation banner at the bottom.">
+      </figure>
+    </section>
+
+    <section class="row flip wrap" aria-labelledby="h-checks">
+      <div>
+        <h2 id="h-checks">Deck Checks &amp; citations</h2>
+        <p class="lead">Run 19 local Consulting and Pharma MLR rules across the whole deck — catching off-theme fonts and colors, misaligned boxes, missing source lines, and formatting slips — with one-click safe fixes and local Zotero citation lookup.</p>
+      </div>
+      <figure class="shot">
+        <img src="img/deck-checks.png" width="1456" height="819" loading="lazy" alt="The ConsultingCraft Checks side panel listing findings across slides with a Fix Safe Ones action.">
+      </figure>
+    </section>
+
+    <section class="row wrap" aria-labelledby="h-cleanup">
+      <div>
+        <h2 id="h-cleanup">Clean Up &amp; Private PDF export</h2>
+        <p class="lead">Before sharing a deck, strip speaker notes, comments, author and company metadata, sticky notes, linked file paths, <code>file://</code> links, and unused themes — or export selected slides as a sanitized private PDF or mail draft.</p>
+      </div>
+      <figure class="shot">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="img/private-export-dark.png" width="1190" height="120">
+          <img src="img/private-export-light.png" width="1189" height="119" loading="lazy" alt="Send Slides bar with Clean Up option enabled to strip notes, comments, author metadata, and embedded data before creating a draft.">
+        </picture>
+      </figure>
+    </section>
+
+    <section class="row flip wrap" aria-labelledby="h-diagrams">
+      <div>
+        <h2 id="h-diagrams">Diagrams &amp; auto-synced agendas</h2>
+        <p class="lead">Fourteen dynamic diagrams (wheels, routes, layers, boards, honeycombs, meters) that redraw as you edit their items, plus section agendas and page numbers that stay in sync when slides move.</p>
+      </div>
+      <figure>
+        <div class="shot">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="img/diagrams-dark.webp" width="648" height="290">
+            <img src="img/diagrams-light.webp" width="648" height="290" loading="lazy" alt="Four diagrams: a wheel, a honeycomb, a pyramid of layers and streams that join into one arrow.">
+          </picture>
+        </div>
+        <figcaption>Drawn natively as standard PowerPoint shapes.</figcaption>
+      </figure>
+    </section>
+
+    <section class="band" aria-labelledby="h-looks">
+      <div class="wrap">
+        <h2 id="h-looks">One look for the whole deck</h2>
+        <p class="lead">Six built-in slide themes plus your own custom themes, a 70-slide Library with automatic theme recoloring, Storyline outlines, Smart Grid, snap guides, and Smart Painter.</p>
+        <div class="looks">
+          <img src="img/look-house.webp" width="260" height="350" loading="lazy" alt="House theme: dots rising to the right">
+          <img src="img/look-slate.webp" width="260" height="350" loading="lazy" alt="Slate theme: fine lines of light">
+          <img src="img/look-deep-blue.webp" width="260" height="350" loading="lazy" alt="Deep Blue theme: rising columns">
+          <img src="img/look-forest.webp" width="260" height="350" loading="lazy" alt="Forest theme: rings">
+          <img src="img/look-crimson.webp" width="260" height="350" loading="lazy" alt="Crimson theme: folds">
+          <img src="img/look-garnet.webp" width="260" height="350" loading="lazy" alt="Garnet theme: arches">
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="status" class="cols wrap">
+    <section aria-labelledby="h-works">
+      <h2 id="h-works">Works today</h2>
+      <ul>
+        <li>Editable charts with embedded <code>.xlsx</code> formula datasheets</li>
+        <li>World, Europe, Spain, Germany, and US data maps</li>
+        <li>Live Excel range links &amp; <code>=TCROUND()</code> add-in</li>
+        <li>19-rule Deck Checks &amp; local Zotero citations</li>
+        <li>Clean Up, Private PDF export, themes, Library &amp; agendas</li>
+      </ul>
+    </section>
+    <section aria-labelledby="h-notyet">
+      <h2 id="h-notyet">Known limits</h2>
+      <ul>
+        <li>Apple Silicon Macs only (no Intel Mac or Windows build yet)</li>
+        <li>English UI only</li>
+        <li>Full keyboard-only and VoiceOver coverage still in progress</li>
+        <li>Some managed corporate Macs restrict unsigned or third-party Office add-ins</li>
+        <li>Editing chart numbers without the add-in is not supported yet</li>
+      </ul>
+    </section>
+    <section aria-labelledby="h-planned">
+      <h2 id="h-planned">Next up</h2>
+      <ul>
+        <li>Apple Developer ID notarized release installers</li>
+        <li>Expanded keyboard &amp; VoiceOver accessibility</li>
+        <li>Broader think-cell chart conversion coverage</li>
+        <li>Windows desktop host sharing the same Rust core</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="band">
+    <div class="cols two wrap">
+      <section id="install" aria-labelledby="h-install">
+        <h2 id="h-install">Install</h2>
+        <p>Requires an Apple Silicon Mac, macOS 15+, and Microsoft 365 PowerPoint (and optionally Excel). Download a release installer from <a href="https://github.com/cubetes/consultingcraft/releases">GitHub Releases</a>, or build from source with Xcode Command Line Tools, Rust, and Node.js:</p>
+<pre><code>git clone https://github.com/cubetes/consultingcraft.git
+cd consultingcraft
+./macos/installer/install-dev.sh</code></pre>
+        <p class="small">Save open work first. The installer backs up Office’s local settings database before registering the add-in and includes an uninstaller. <a href="https://github.com/cubetes/consultingcraft#install">Read full install notes</a>.</p>
+      </section>
+      <div>
+        <section aria-labelledby="h-privacy">
+          <h2 id="h-privacy">Your files stay yours</h2>
+          <p>The core plugin libraries link zero networking APIs — enforced in CI on every build. No cloud, no telemetry, no analytics. The optional Zotero helper only talks to <code>127.0.0.1:23119</code> on your Mac.</p>
+        </section>
+        <section id="support" aria-labelledby="h-support">
+          <h2 id="h-support">Support the project</h2>
+          <p>ConsultingCraft is free and open source under <a href="https://github.com/cubetes/consultingcraft/blob/main/LICENSE">GPL-3.0</a> (with <a href="https://github.com/cubetes/consultingcraft/blob/main/LICENSE-EXCEPTIONS.md">exceptions</a> so your slides stay entirely yours). If it saves you time, you can support ongoing development.</p>
+          <ul class="actions">
+            <li><a class="button" href="https://github.com/sponsors/cubetes">GitHub Sponsors</a></li>
+            <li><a class="button" href="https://ko-fi.com/cubetes">Ko-fi</a></li>
+            <li><a class="button" href="https://buymeacoffee.com/cubetes">Buy Me a Coffee</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="https://github.com/cubetes/consultingcraft">Source on GitHub</a> · <a href="https://github.com/cubetes/consultingcraft/blob/main/LICENSE">GPL-3.0</a> · <a href="https://github.com/cubetes/consultingcraft/blob/main/LICENSE-EXCEPTIONS.md">Exceptions</a> · <a href="https://github.com/cubetes/consultingcraft/blob/main/SECURITY.md">Security</a> · <a href="https://github.com/cubetes/consultingcraft/blob/main/THIRD-PARTY-NOTICES.md">Notices</a> · <a href="https://github.com/cubetes/consultingcraft/issues">Report a problem</a></p>
+    <p>An independent open-source project, not made or endorsed by Microsoft. PowerPoint, Excel, and Microsoft 365 are trademarks of Microsoft Corporation. Map boundaries from Natural Earth (Public Domain); diagram icons from Fluent UI System Icons (MIT). Screenshots use synthetic demo data. This page uses no cookies and no tracking.</p>
+  </div>
+</footer>
+</body>
+</html>

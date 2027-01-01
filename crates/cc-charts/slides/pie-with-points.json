@@ -1,0 +1,13 @@
+{
+  "id": "pie-with-points",
+  "name": "Pie with Points",
+  "group": "Numbers",
+  "words": "chart share",
+  "title": "Nearly half comes from the US",
+  "pieces": [
+    {"piece": "chart", "chart": "pie", "at": [44, 140, 396, 346], "heading": "Revenue by country", "data": [["$M", "Revenue"], ["US", "460"], ["Europe", "270"], ["Japan", "170"], ["Rest", "100"]]},
+    {"piece": "row", "at": [464, 140, 452, 107.33333333333333], "text": "Why the largest share is so large\rThe one reason, with a number that shows it"},
+    {"piece": "row", "at": [464, 259.3333333333333, 452, 107.33333333333333], "text": "Which share grows next\rWhere the next part of the growth comes from"},
+    {"piece": "row", "at": [464, 378.66666666666663, 452, 107.33333333333333], "text": "What follows for us\rThe decision or the next step this leads to"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "from-to",
+  "name": "From – To",
+  "group": "Compare",
+  "words": "change today tomorrow",
+  "title": "The title says the conclusion in one sentence",
+  "pieces": [
+    {"piece": "heading", "at": [44, 140, 424, 28], "text": "From: how it works today"},
+    {"piece": "heading", "at": [492, 140, 424, 28], "text": "To: how it should work"},
+    {"piece": "row", "at": [44, 178, 424, 96], "text": "First topic\rHow it is done today"},
+    {"piece": "arrow", "at": [472, 218, 16, 16]},
+    {"piece": "row", "at": [492, 178, 424, 96], "text": "First change\rHow it will be done"},
+    {"piece": "row", "at": [44, 284, 424, 96], "text": "Second topic\rWhat gets in the way today"},
+    {"piece": "arrow", "at": [472, 324, 16, 16]},
+    {"piece": "row", "at": [492, 284, 424, 96], "text": "Second change\rWhat takes that away"},
+    {"piece": "row", "at": [44, 390, 424, 96], "text": "Third topic\rWhat it costs today"},
+    {"piece": "arrow", "at": [472, 430, 16, 16]},
+    {"piece": "row", "at": [492, 390, 424, 96], "text": "Third change\rWhat it will bring"}
+  ]
+}

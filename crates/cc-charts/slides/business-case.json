@@ -1,0 +1,12 @@
+{
+  "id": "business-case",
+  "name": "Business Case",
+  "group": "Decide",
+  "words": "investment return finance",
+  "title": "The money is back after 30 months",
+  "pieces": [
+    {"piece": "key_figure", "at": [44, 140, 288, 167], "text": "30\rmonths until $10M is back"},
+    {"piece": "key_figure", "at": [44, 319, 288, 167], "text": "+$4M\rgained after three years"},
+    {"piece": "chart", "at": [344, 140, 572, 346], "chart": "waterfall", "heading": "Cash, $M", "data": [["$M", "Invest", "Year 1", "Year 2", "Year 3", "After 3 years"], ["Cash", "-10", "2", "4", "8", "="]]}
+  ]
+}

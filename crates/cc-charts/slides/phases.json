@@ -1,0 +1,13 @@
+{
+  "id": "phases",
+  "name": "Phases",
+  "group": "Plan",
+  "words": "steps plan",
+  "title": "Four phases until the end of 2027",
+  "pieces": [
+    {"piece": "row", "at": [44, 140, 500, 80], "text": "1 · Diagnose: January to March\rWhat is true today, and what it costs us"},
+    {"piece": "row", "at": [168, 228.67, 500, 80], "text": "2 · Design: April and May\rWhat we change, and who owns each part"},
+    {"piece": "row", "at": [292, 317.33, 500, 80], "text": "3 · Pilot: June to September\rTry it in one region and measure it"},
+    {"piece": "row", "at": [416, 406, 500, 80], "text": "4 · Roll out: October to December\rEverywhere, once the numbers of the pilot hold"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "loop",
+  "name": "Loop",
+  "group": "Diagrams",
+  "words": "cycle circle",
+  "title": "Every round makes us better",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 346], "family": "loop", "choices": {"ways_in": 0, "ways_out": 0}, "words": {"middle": "Every month"}, "rows": [{"cells": ["Listen", "Ask customers what gets in their way"]}, {"cells": ["Choose", "Pick one thing to change"]}, {"cells": ["Try", "Change it for a few of them first"]}, {"cells": ["Measure", "Compare with how it was before"]}, {"cells": ["Share", "Tell the other teams what worked"]}]}
+  ]
+}

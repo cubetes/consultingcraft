@@ -1,0 +1,13 @@
+{
+  "id": "four-columns",
+  "name": "Four Columns",
+  "group": "Text",
+  "words": "text",
+  "title": "Four topics for the next months",
+  "pieces": [
+    {"piece": "card", "at": [44, 140, 200, 346], "text": "First topic\rWhat it is about, in one or two lines.\rWhy it matters now.\r\rWhat we do next, and who starts it."},
+    {"piece": "card", "at": [268, 140, 200, 346], "text": "Second topic\rWhat it is about, in one or two lines.\rWhy it matters now.\r\rWhat we do next, and who starts it."},
+    {"piece": "card", "at": [492, 140, 200, 346], "text": "Third topic\rWhat it is about, in one or two lines.\rWhy it matters now.\r\rWhat we do next, and who starts it."},
+    {"piece": "card", "at": [716, 140, 200, 346], "text": "Fourth topic\rWhat it is about, in one or two lines.\rWhy it matters now.\r\rWhat we do next, and who starts it."}
+  ]
+}

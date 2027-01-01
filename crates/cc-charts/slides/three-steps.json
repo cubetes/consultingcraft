@@ -1,0 +1,13 @@
+{
+  "id": "three-steps",
+  "name": "Three Steps",
+  "group": "Process",
+  "words": "process arrows",
+  "title": "Three steps to the first order",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 64], "family": "board", "choices": {"rows": 0, "heads": 1, "numbers": 1, "top": 0, "labels": 0}, "rows": [{"cells": ["Find", "", ""]}, {"cells": ["Offer", "", ""]}, {"cells": ["Deliver", "", ""]}]},
+    {"piece": "card", "at": [44.0, 212, 284.2074074074074, 274], "text": "Know who could buy\rWho they are, and why they would.\rHow we reach them.\r\rDone when: a list of ten names."},
+    {"piece": "card", "at": [337.89629629629627, 212, 284.2074074074074, 274], "text": "Make the offer\rWhat we offer, and at what price.\rWhat makes it easy to say yes.\r\rDone when: three offers sent."},
+    {"piece": "card", "at": [631.7925925925925, 212, 284.2074074074074, 274], "text": "Deliver the first order\rWhat we deliver, and by when.\rWhat has to work on day one.\r\rDone when: the first order in."}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "case-example",
+  "name": "Case Example",
+  "group": "Text",
+  "words": "story reference project success",
+  "title": "A retailer halved late deliveries in six months",
+  "pieces": [
+    {"piece": "card", "at": [44, 140, 274.6666666666667, 152], "text": "Where they started\rOne parcel in four was late, and nobody could say why."},
+    {"piece": "card", "at": [342.6666666666667, 140, 274.6666666666667, 152], "text": "What we did\rWe traced 2,000 orders and fixed the three steps that lost most time."},
+    {"piece": "card", "at": [641.3333333333334, 140, 274.6666666666667, 152], "text": "What changed\rTeams now see late orders the same day and act on them."},
+    {"piece": "key_figure", "at": [44, 304, 274.6666666666667, 182], "text": "12%\rof parcels late, down from 25%"},
+    {"piece": "key_figure", "at": [342.6666666666667, 304, 274.6666666666667, 182], "text": "$1.8M\rsaved a year on returns and calls"},
+    {"piece": "key_figure", "at": [641.3333333333334, 304, 274.6666666666667, 182], "text": "6\rmonths from the first talk to the result"}
+  ]
+}

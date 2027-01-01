@@ -1,0 +1,179 @@
+{
+  "computeCagr": [
+    {
+      "start": 100,
+      "end": 146.41,
+      "years": 4,
+      "output": 0.10000000000000009
+    },
+    {
+      "start": 0,
+      "end": 100,
+      "years": 3,
+      "output": null
+    },
+    {
+      "start": -10,
+      "end": 100,
+      "years": 3,
+      "output": null
+    },
+    {
+      "start": 100,
+      "end": -5,
+      "years": 3,
+      "output": null
+    },
+    {
+      "start": 100,
+      "end": 120,
+      "years": 0,
+      "output": null
+    },
+    {
+      "start": 100,
+      "end": 120,
+      "years": -2,
+      "output": null
+    }
+  ],
+  "computePctDelta": [
+    {
+      "base": 200,
+      "target": 250,
+      "output": 0.25
+    },
+    {
+      "base": 200,
+      "target": 150,
+      "output": -0.25
+    },
+    {
+      "base": 0,
+      "target": 50,
+      "output": null
+    }
+  ],
+  "computePpDelta": [
+    {
+      "base": 38.5,
+      "target": 43,
+      "output": 4.5
+    },
+    {
+      "base": 50,
+      "target": 42,
+      "output": -8
+    }
+  ],
+  "computePercentOfBase": [
+    {
+      "value": 657.6,
+      "base": 1200,
+      "output": 54.800000000000004
+    },
+    {
+      "value": 10,
+      "base": 0,
+      "output": null
+    }
+  ],
+  "computeAnalogQuartiles": [
+    {
+      "input": [
+        [
+          10,
+          20,
+          30
+        ],
+        [
+          20,
+          40,
+          60
+        ],
+        [
+          30,
+          60,
+          90
+        ],
+        [
+          40,
+          80,
+          120
+        ]
+      ],
+      "output": {
+        "p25": [
+          17.5,
+          35,
+          52.5
+        ],
+        "median": [
+          25,
+          50,
+          75
+        ],
+        "p75": [
+          32.5,
+          65,
+          97.5
+        ]
+      }
+    },
+    {
+      "input": [],
+      "output": {
+        "p25": [],
+        "median": [],
+        "p75": []
+      }
+    }
+  ],
+  "formatMetric": [
+    {
+      "input": 1234.56,
+      "isNaN": false,
+      "options": {
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 1
+      },
+      "output": "$1,234.6M"
+    },
+    {
+      "input": -45.2,
+      "isNaN": false,
+      "options": {
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 1
+      },
+      "output": "-$45.2M"
+    },
+    {
+      "input": 4.5,
+      "isNaN": false,
+      "options": {
+        "suffix": " pp",
+        "decimals": 1,
+        "showSign": true
+      },
+      "output": "+4.5 pp"
+    },
+    {
+      "input": -0.0001,
+      "isNaN": false,
+      "options": {
+        "decimals": 1,
+        "showSign": true
+      },
+      "output": "0.0"
+    },
+    {
+      "input": null,
+      "isNaN": true,
+      "options": {},
+      "output": "N/A"
+    }
+  ]
+}

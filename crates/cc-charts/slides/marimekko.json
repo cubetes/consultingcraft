@@ -1,0 +1,10 @@
+{
+  "id": "marimekko",
+  "name": "Marimekko",
+  "group": "Numbers",
+  "words": "chart market share map",
+  "title": "Half of the market is in two regions",
+  "pieces": [
+    {"piece": "chart", "chart": "mekko", "at": [44, 140, 872, 346], "heading": "Market, $M", "data": [["Segment", "US", "Europe", "China", "Rest", "Japan"], ["Large", "120", "80", "60", "50", "45"], ["Mid-size", "60", "55", "50", "50", "35"], ["Small", "40", "35", "40", "40", "20"], ["Total", "=SUM(B2:B4)", "=SUM(C2:C4)", "=SUM(D2:D4)", "=SUM(E2:E4)", "=SUM(F2:F4)"]]}
+  ]
+}

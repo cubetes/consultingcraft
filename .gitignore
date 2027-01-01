@@ -1,0 +1,33 @@
+# Build outputs
+/target/
+**/target/
+.build/
+macos/OverlayUI/.build/
+bin/
+obj/
+dist/
+release/
+node_modules/
+
+# Local artifacts, screenshots, and scratch work
+artifacts/
+*.log
+.DS_Store
+
+# Local agent/editor state and private working notes (never commit)
+.claude/
+.agents/
+GEMINI.md
+CLAUDE.md
+docs/SESSION-LOG.md
+docs/SLIDE-HABITS.md
+docs/THINKCELL-DISSECTION.md
+docs/superpowers/
+
+# Signing keys, certificates, and environment secrets
+.env*
+*.p12
+*.pem
+*.cer
+*.mobileprovision
+*.provisionprofile

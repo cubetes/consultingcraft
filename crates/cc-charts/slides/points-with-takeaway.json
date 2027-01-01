@@ -1,0 +1,14 @@
+{
+  "id": "points-with-takeaway",
+  "name": "Points with Takeaway",
+  "group": "Text",
+  "words": "bullets message",
+  "title": "New customers drive most of our growth",
+  "pieces": [
+    {"piece": "row", "at": [44, 140, 580, 80], "text": "+14 points from new customers\rWon with the faster delivery we started this spring"},
+    {"piece": "row", "at": [44, 228.67, 580, 80], "text": "+8 points from higher prices\rCustomers who stay for the service accept them"},
+    {"piece": "row", "at": [44, 317.33, 580, 80], "text": "+3 points from new regions\rTwo of the five planned ones are open so far"},
+    {"piece": "row", "at": [44, 406, 580, 80], "text": "Nothing from the customers we had\rThey buy as much as last year: the next thing to change"},
+    {"piece": "takeaway_column", "at": [636, 140, 280, 346], "text": "+25%\rrevenue growth this year\rNew customers\t+14\rHigher prices\t+8\rNew regions\t+3"}
+  ]
+}

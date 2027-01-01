@@ -1,0 +1,10 @@
+{
+  "id": "organization",
+  "name": "Organization",
+  "group": "People",
+  "words": "org chart structure teams steering",
+  "title": "Four teams do the work, and one group decides",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 346], "family": "board", "choices": {"top": 1, "base": 1, "rows": 2}, "words": {"objective": "Steering group, chaired by Noor Haddad, meets every two weeks", "label1": "Decides", "label2": "Team", "label3": "Led by", "label4": "Owns", "base": "Project office: plan, money and reporting, led by Kim Larsen"}, "rows": [{"cells": ["Market", "Sam Okoro\nteam of 3", "Offer and prices\nFirst customers"]}, {"cells": ["Supply", "Maya Chen\nteam of 4", "Partners\nDelivery times"]}, {"cells": ["Systems", "Leo Novak\nteam of 2", "Order system\nData"]}, {"cells": ["People", "Ines Duarte\nteam of 2", "Hiring\nTraining"]}]}
+  ]
+}

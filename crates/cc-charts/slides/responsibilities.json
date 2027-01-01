@@ -1,0 +1,11 @@
+{
+  "id": "responsibilities",
+  "name": "Responsibilities",
+  "group": "People",
+  "words": "raci who does what",
+  "title": "Everybody knows their part",
+  "pieces": [
+    {"piece": "table", "at": [44, 140, 872, 318], "columns": [2.4, 1, 1, 1, 1], "texts": ["Task", "Sales", "Product", "Finance", "HR", "Choose partner", "R", "C", "A", "I", "Set the price", "C", "R", "A", "I", "Run the pilot", "A", "R", "I", "C", "Train the team", "C", "A", "I", "R"]},
+    {"piece": "heading", "at": [44, 464, 872, 22], "text": "R does the work  ·  A answers for it  ·  C is asked  ·  I is told"}
+  ]
+}

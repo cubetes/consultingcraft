@@ -1,0 +1,10 @@
+{
+  "id": "layers",
+  "name": "Layers",
+  "group": "Diagrams",
+  "words": "stack levels foundation",
+  "title": "Every service rests on the same data",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 346], "family": "layers", "choices": {"form": 2}, "rows": [{"level": 1, "cells": ["Customers", ""]}, {"cells": ["Shops", "Order at the counter"]}, {"cells": ["Online", "Order at any hour"]}, {"cells": ["Partners", "Order by system"]}, {"level": 1, "cells": ["Services", ""]}, {"cells": ["Sales", "One offer"]}, {"cells": ["Delivery", "A firm date"]}, {"cells": ["Support", "Answers in a day"]}, {"level": 1, "cells": ["Platform", ""]}, {"cells": ["Orders", "One order book"]}, {"cells": ["Stock", "Seen live"]}, {"level": 1, "cells": ["Data", ""]}, {"cells": ["One source", "Every number comes from the same place"]}]}
+  ]
+}

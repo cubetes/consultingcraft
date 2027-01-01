@@ -1,0 +1,17 @@
+[package]
+name = "cc-charts"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Sequence chart layout, TCROUND rounding, OneDSolve label stacking, and hybrid OOXML specs for ConsultingCraft."
+
+[dependencies]
+cc-core = { path = "../cc-core" }
+cc-datasheet = { path = "../cc-datasheet" }
+cc-ooxml = { path = "../cc-ooxml" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde"] }
+
+[dev-dependencies]
+zip = { workspace = true }

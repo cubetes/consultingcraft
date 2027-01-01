@@ -1,0 +1,11 @@
+{
+  "id": "recommendation",
+  "name": "Recommendation",
+  "group": "Decide",
+  "words": "advice message",
+  "title": "Our advice: start with a partner",
+  "pieces": [
+    {"piece": "takeaway_box", "at": [44, 140, 872, 64], "text": "A partner is the fastest way in and costs the least to start. We give up some margin for it."},
+    {"piece": "table", "at": [44, 216, 872, 270], "columns": [2.2, 1, 1, 1], "texts": ["Way in", "Months to start", "Cost to start", "Margin we keep", "Work with a partner", "3", "$2M", "60%", "Build our own", "14", "$9M", "90%", "Buy a company", "9", "$25M", "80%"]}
+  ]
+}

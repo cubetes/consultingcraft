@@ -1,0 +1,10 @@
+{
+  "id": "honeycomb",
+  "name": "Honeycomb",
+  "group": "Diagrams",
+  "words": "cells topics hexagons clusters",
+  "title": "The change touches front and back office alike",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 346], "family": "cluster", "rows": [{"level": 1, "cells": ["Front office", ""]}, {"cells": ["Sales", "Fewer, larger accounts"]}, {"cells": ["Service", "Answers in a day"]}, {"cells": ["Brand", "One clear promise"]}, {"cells": ["Online", "Open all hours"]}, {"level": 1, "cells": ["Back office", ""]}, {"cells": ["Finance", "Cash seen weekly"]}, {"cells": ["People", "A path for all"]}, {"cells": ["Data", "One source only"]}, {"cells": ["Supply", "Two partners"]}]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "three-quotes",
+  "name": "Three Quotes",
+  "group": "Text",
+  "words": "voice of the customer interviews said",
+  "title": "Customers want to see where their order is",
+  "pieces": [
+    {"piece": "key_figure", "at": [44, 140, 274.6666666666667, 262], "text": "“\rI order on Monday and hear nothing until the parcel arrives.\r\rHead of purchasing, retail chain"},
+    {"piece": "key_figure", "at": [342.6666666666667, 140, 274.6666666666667, 262], "text": "“\rIf I knew the date, I would not call your team twice a week.\r\rOwner, family business"},
+    {"piece": "key_figure", "at": [641.3333333333334, 140, 274.6666666666667, 262], "text": "“\rGreat product. Waiting without any news wears us out.\r\rPlant manager, manufacturer"},
+    {"piece": "takeaway_box", "at": [44, 414, 872, 72], "text": "In common: none of them asked for faster delivery, all asked for news on the way"}
+  ]
+}

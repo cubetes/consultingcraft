@@ -1,0 +1,11 @@
+{
+  "id": "competitors",
+  "name": "Competitors",
+  "group": "Compare",
+  "words": "rivals market position price quality bubble",
+  "title": "We cost less than the two leaders and score higher",
+  "pieces": [
+    {"piece": "chart", "chart": "bubble", "at": [44, 140, 573.3333333333334, 346], "heading": "Price and quality, size by revenue", "data": [["Company", "Price, index", "Quality, 0 to 10", "Revenue, $M", "Group"], ["Us", "96", "8.4", "210", "Us"], ["Northfield", "112", "7.9", "480", "Others"], ["Bluepeak", "108", "7.6", "390", "Others"], ["Corvo", "88", "6.4", "150", "Others"], ["Halden", "80", "5.9", "90", "Others"], ["Merit", "101", "7.0", "120", "Others"]]},
+    {"piece": "takeaway_column", "at": [641.3333333333334, 140, 274.6666666666667, 346], "text": "+0.5\rquality points above the largest rival\rUs, price\t96\rNorthfield\t112\rBluepeak\t108"}
+  ]
+}

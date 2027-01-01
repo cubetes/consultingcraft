@@ -1,0 +1,10 @@
+{
+  "id": "customer-journey",
+  "name": "Customer Journey",
+  "group": "Process",
+  "words": "experience steps touchpoints pain points",
+  "title": "Most customers give up while they order",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 346], "family": "board", "choices": {"heads": 1, "top": 0, "base": 1, "rows": 2, "numbers": 0}, "words": {"label2": "Step", "label3": "They do", "label4": "In the way", "base": "Fix first: an order in three fields, without an account"}, "rows": [{"cells": ["Hear", "Read a review\nAsk a colleague", "Few know us\nHardly any reviews"]}, {"cells": ["Compare", "Look at prices\nCheck delivery", "Prices are hidden\nNo delivery dates"]}, {"cells": ["Order", "Fill in the form\nPay", "Seven pages\nAn account is a must"]}, {"cells": ["Receive", "Wait for the parcel\nUnpack it", "No news on the way\nOften two days late"]}, {"cells": ["Stay", "Order again\nOr leave", "Nobody asks\nNo reason to return"]}]}
+  ]
+}

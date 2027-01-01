@@ -1,0 +1,12 @@
+{
+  "id": "three-columns",
+  "name": "Three Columns",
+  "group": "Text",
+  "words": "text",
+  "title": "The title says the conclusion in one sentence",
+  "pieces": [
+    {"piece": "card", "at": [44, 140, 274.6666666666667, 346], "text": "First point\rSay what the reader needs to know about it, in two or three short sentences."},
+    {"piece": "card", "at": [342.6666666666667, 140, 274.6666666666667, 346], "text": "Second point\rKeep the same order in every column, so that they are easy to compare."},
+    {"piece": "card", "at": [641.3333333333334, 140, 274.6666666666667, 346], "text": "Third point\rEnd with what follows from it."}
+  ]
+}

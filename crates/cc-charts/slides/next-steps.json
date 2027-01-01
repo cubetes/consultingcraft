@@ -1,0 +1,10 @@
+{
+  "id": "next-steps",
+  "name": "Next Steps",
+  "group": "Plan",
+  "words": "actions who when",
+  "title": "What happens next, and who does it",
+  "pieces": [
+    {"piece": "table", "at": [44, 140, 872, 346], "columns": [2.4, 1, 1], "texts": ["Step", "Who", "By when", "Agree on the partner", "Sales lead", "12 March", "Hire the first team", "HR", "2 April", "Start the pilot", "Project lead", "1 June", "Report what we learned", "Project lead", "30 June"]}
+  ]
+}

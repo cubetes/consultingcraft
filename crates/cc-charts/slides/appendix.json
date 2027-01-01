@@ -1,0 +1,10 @@
+{
+  "id": "appendix",
+  "name": "Appendix",
+  "group": "Start & End",
+  "words": "back up detail annex list divider",
+  "title": "The detail behind each number is in the appendix",
+  "pieces": [
+    {"piece": "table", "at": [44, 140, 872, 346], "columns": [0.7, 4, 0.8], "texts": ["No.", "What is in it", "Slide", "A1", "Market sizes, and how we count them", "21", "A2", "Prices in five countries", "24", "A3", "The money plan, year by year", "27", "A4", "Who we talked to, and what they said", "30"]}
+  ]
+}

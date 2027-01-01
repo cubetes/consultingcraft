@@ -1,0 +1,10 @@
+{
+  "id": "columns-with-numbers",
+  "name": "Columns with Numbers",
+  "group": "Text",
+  "words": "text order",
+  "title": "Four things to do, in this order",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 346], "family": "cards", "rows": [{"cells": ["Know the need", "Talk to twenty customers\nWrite down what costs them time and money\nAgree on the one problem to solve"]}, {"cells": ["Test the offer", "Build the smallest version\nTry it with five customers\nMeasure what they use and what they pay"]}, {"cells": ["Sell it", "Set the price\nTrain the sales team\nWin the first ten contracts"]}, {"cells": ["Grow it", "Add the next region\nHire before the demand is there\nReview the results every month"]}]}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "roadmap",
+  "name": "Roadmap",
+  "group": "Plan",
+  "words": "quarters workstreams lanes year",
+  "title": "Four workstreams build up to a launch in October",
+  "pieces": [
+    {"piece": "chart", "at": [44, 140, 872, 346], "chart": "gantt", "heading": "Roadmap 2027", "data": [["Workstream", "Type", "Start", "End", "Label"], ["Market", "Chevron", "2027-01-01", "2027-03-31", "Interview customers"], ["", "Chevron", "2027-04-01", "2027-06-30", "Pilot one region"], ["", "Chevron", "2027-07-01", "2027-09-30", "Adjust the offer"], ["", "Chevron", "2027-10-01", "2027-12-31", "Launch widely"], ["Supply", "Chevron", "2027-01-01", "2027-03-31", "Pick two partners"], ["", "Chevron", "2027-04-01", "2027-06-30", "Sign contracts"], ["", "Chevron", "2027-07-01", "2027-09-30", "Test delivery"], ["", "Chevron", "2027-10-01", "2027-12-31", "Raise volume"], ["Systems", "Chevron", "2027-01-01", "2027-03-31", "Set up orders"], ["", "Chevron", "2027-04-01", "2027-06-30", "Link partners"], ["", "Chevron", "2027-07-01", "2027-09-30", "Fix what fails"], ["", "Chevron", "2027-10-01", "2027-12-31", "Hand over"], ["Team", "Chevron", "2027-01-01", "2027-03-31", "Hire the lead"], ["", "Chevron", "2027-04-01", "2027-06-30", "Hire sales staff"], ["", "Chevron", "2027-07-01", "2027-09-30", "Train everyone"], ["", "Chevron", "2027-10-01", "2027-12-31", "Set new roles"], ["Milestone", "Diamond", "2027-10-01", "", "Launch, 1 October"]]}
+  ]
+}

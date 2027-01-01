@@ -1,0 +1,13 @@
+{
+  "id": "section",
+  "name": "Section",
+  "group": "Start & End",
+  "words": "divider chapter part",
+  "title": "Where we invest, and what we get back for it",
+  "pieces": [
+    {"piece": "takeaway_column", "at": [44, 140, 300, 346], "text": "02\rWhere we invest\rWhere we stand\t01\rWhere we invest\t02\rHow we get there\t03\rWhat we ask\t04"},
+    {"piece": "row", "at": [356, 140, 560, 108.66666666666667], "text": "Which markets come first\rThree regions, ranked by size and speed"},
+    {"piece": "row", "at": [356, 258.6666666666667, 560, 108.66666666666667], "text": "What it costs\rThe money we put in, year by year"},
+    {"piece": "row", "at": [356, 377.33333333333337, 560, 108.66666666666667], "text": "What we get back\rThe revenue and the margin we expect"}
+  ]
+}

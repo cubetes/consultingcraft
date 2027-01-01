@@ -1,0 +1,13 @@
+{
+  "id": "timeline",
+  "name": "Timeline",
+  "group": "Plan",
+  "words": "dates milestones history",
+  "title": "The first customers can order in September",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 220], "family": "route", "rows": [{"cells": ["Jan 2027", "Study", "What customers need"]}, {"cells": ["Mar 2027", "Partner", "Contract signed"]}, {"cells": ["Jun 2027", "Pilot", "Two sites open"]}, {"cells": ["Sep 2027", "Launch", "First orders"]}, {"cells": ["Nov 2027", "Grow", "Five regions"]}, {"cells": ["Jan 2028", "Review", "Plan year two"]}]},
+    {"piece": "card", "at": [44, 372, 274.6666666666667, 114], "text": "Prepare\rUntil June: study and partner"},
+    {"piece": "card", "at": [342.6666666666667, 372, 274.6666666666667, 114], "text": "Sell\rFrom September: first orders"},
+    {"piece": "card", "at": [641.3333333333334, 372, 274.6666666666667, 114], "text": "Grow\rFrom November: five regions"}
+  ]
+}

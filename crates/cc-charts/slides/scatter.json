@@ -1,0 +1,11 @@
+{
+  "id": "scatter",
+  "name": "Scatter with Takeaway",
+  "group": "Numbers",
+  "words": "chart points relation correlation",
+  "title": "Shops that train more sell more",
+  "pieces": [
+    {"piece": "chart", "at": [44, 140, 573.3333333333334, 346], "chart": "scatter", "heading": "Training and sales, by shop", "data": [["Shop", "Training, days a year", "Sales per visit, $", "Group"], ["Ash", "2", "34", "< 10 days"], ["Birch", "4", "38", "< 10 days"], ["Cedar", "5", "37", "< 10 days"], ["Elm", "7", "42", "< 10 days"], ["Fir", "8", "44", "< 10 days"], ["Hazel", "10", "48", "10+ days"], ["Larch", "11", "50", "10+ days"], ["Maple", "13", "51", "10+ days"], ["Oak", "14", "55", "10+ days"], ["Pine", "16", "56", "10+ days"]]},
+    {"piece": "takeaway_column", "at": [641.3333333333334, 140, 274.6666666666667, 346], "text": "+33%\rsales per visit with 10 days of training or more\r10+ days\t$52\r< 10 days\t$39"}
+  ]
+}

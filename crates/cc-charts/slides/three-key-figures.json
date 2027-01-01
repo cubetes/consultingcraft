@@ -1,0 +1,12 @@
+{
+  "id": "three-key-figures",
+  "name": "Three Key Figures",
+  "group": "Numbers",
+  "words": "numbers kpi big",
+  "title": "Three numbers to remember",
+  "pieces": [
+    {"piece": "key_figure", "at": [44, 170, 274.6666666666667, 260], "text": "+25%\rgrowth a year: what grew, and since when"},
+    {"piece": "key_figure", "at": [342.6666666666667, 170, 274.6666666666667, 260], "text": "$92M\rthe size of it, with its unit and its year"},
+    {"piece": "key_figure", "at": [641.3333333333334, 170, 274.6666666666667, 260], "text": "3 of 4\rhow many of whom said or did what"}
+  ]
+}

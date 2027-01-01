@@ -1,0 +1,11 @@
+{
+  "id": "waterfall-with-takeaway",
+  "name": "Waterfall with Takeaway",
+  "group": "Numbers",
+  "words": "chart bridge change",
+  "title": "Volume explains most of the growth",
+  "pieces": [
+    {"piece": "chart", "chart": "waterfall", "at": [44, 140, 573.3333333333334, 346], "heading": "Revenue, $M", "data": [["$M", "FY24", "Volume", "Price", "New", "Costs", "FY27E"], ["Revenue", "473", "215", "60", "110", "-95", "="]]},
+    {"piece": "takeaway_column", "at": [641.3333333333334, 140, 274.6666666666667, 346], "text": "+215\r$M from volume, of +290 in all\rNew products\t+110\rPrice\t+60\rCosts\t−95"}
+  ]
+}

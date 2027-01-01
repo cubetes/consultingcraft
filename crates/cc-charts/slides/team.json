@@ -1,0 +1,11 @@
+{
+  "id": "team",
+  "name": "Team",
+  "group": "People",
+  "words": "people names",
+  "title": "The team behind the plan",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 262], "family": "cards", "choices": {"form": 1, "icons": 1, "numbers": 0}, "rows": [{"icon": "person", "cells": ["Alex Berger", "Project lead\nSets the direction and keeps the plan and the people together"]}, {"icon": "person", "cells": ["Sam Okoro", "Market\nTalks to customers and knows what they will pay for"]}, {"icon": "person", "cells": ["Kim Larsen", "Finance\nHolds the budget and tests every number before we show it"]}, {"icon": "person", "cells": ["Noor Haddad", "Operations\nMakes sure we can deliver what we promise, on time"]}]},
+    {"piece": "row", "at": [44, 414, 872, 72], "text": "Behind them\rThe sponsor decides. Legal and HR are asked when they are needed."}
+  ]
+}

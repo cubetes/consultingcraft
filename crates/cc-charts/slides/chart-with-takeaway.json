@@ -1,0 +1,11 @@
+{
+  "id": "chart-with-takeaway",
+  "name": "Chart with Takeaway",
+  "group": "Numbers",
+  "words": "columns stacked growth",
+  "title": "The title says the conclusion in one sentence",
+  "pieces": [
+    {"piece": "chart", "chart": "stacked_column", "at": [44, 140, 573.3333333333334, 346], "heading": "What is shown, $M"},
+    {"piece": "takeaway_column", "at": [641.3333333333334, 140, 274.6666666666667, 346]}
+  ]
+}

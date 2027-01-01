@@ -1,0 +1,16 @@
+[package]
+name = "cc-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Clean-room Rust geometry, connector routing, indicator, OOXML, and OCR chart reconstruction core for ConsultingCraft."
+
+[lib]
+name = "cc_core"
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+cc-ooxml = { path = "../cc-ooxml" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+zip = { workspace = true }

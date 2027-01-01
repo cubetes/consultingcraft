@@ -1,0 +1,10 @@
+{
+  "id": "hub",
+  "name": "Hub",
+  "group": "Diagrams",
+  "words": "center spokes platform star",
+  "title": "One platform serves all six teams",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 346], "family": "hub", "words": {"middle": "One platform"}, "rows": [{"cells": ["Sales", "Sees every order", ""]}, {"cells": ["Service", "Answers within a day", ""]}, {"cells": ["Supply", "Plans the stock", ""]}, {"cells": ["Finance", "Sends the invoices", ""]}, {"cells": ["People", "Trains new staff", ""]}, {"cells": ["Marketing", "Knows what sells", ""]}]}
+  ]
+}

@@ -1,0 +1,11 @@
+[package]
+name = "cc-datasheet"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Native embedded formula engine and Excel clipboard parser for ConsultingCraft."
+
+[dependencies]
+cc-core = { path = "../cc-core" }
+cc-ooxml = { path = "../cc-ooxml" }
+serde = { workspace = true }

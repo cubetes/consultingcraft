@@ -1,0 +1,10 @@
+{
+  "id": "key-questions",
+  "name": "Key Questions",
+  "group": "Structure",
+  "words": "issues open",
+  "title": "Four questions decide the plan",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 346], "family": "jigsaw", "rows": [{"cells": ["Where do we grow?", "Which regions and which customers, and why there"]}, {"cells": ["What does it cost?", "The money to put in, and when it comes back"]}, {"cells": ["Who does it?", "One owner for each part, and the people they need"]}, {"cells": ["When do we start?", "The first step, and what has to be true before it"]}]}
+  ]
+}

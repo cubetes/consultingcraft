@@ -1,0 +1,14 @@
+{
+  "id": "stakeholders",
+  "name": "Stakeholders",
+  "group": "People",
+  "words": "map influence support resistance change",
+  "title": "Two groups have to be won over before the pilot",
+  "pieces": [
+    {"piece": "chart", "at": [44, 140, 590, 318], "chart": "scatter", "heading": "Influence on the pilot, and support for it", "data": [["Group", "Support, −5 to +5", "Influence, 0 to 10", "Field"], ["Sales team", "-2", "8", "To win over"], ["Staff council", "-4", "6", "To win over"], ["Board", "3", "9", "With us"], ["Customers", "4", "6", "With us"], ["IT team", "2", "4", "With us"], ["Suppliers", "1", "2", "With us"]]},
+    {"piece": "heading", "at": [70, 462, 200, 24], "text": "← To win over"},
+    {"piece": "heading", "at": [448, 462, 120, 24], "text": "With us →"},
+    {"piece": "takeaway_box", "at": [650, 140, 266, 168], "text": "Sales team\r\rTest the new tool with them before anyone else"},
+    {"piece": "takeaway_box", "at": [650, 318, 266, 168], "text": "Staff council\r\rMeet them before the pilot, on workload and roles"}
+  ]
+}

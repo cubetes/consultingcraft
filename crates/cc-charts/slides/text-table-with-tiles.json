@@ -1,0 +1,10 @@
+{
+  "id": "text-table-with-tiles",
+  "name": "Text Table with Tiles",
+  "group": "Text",
+  "words": "rows topics",
+  "title": "The title says the conclusion in one sentence",
+  "pieces": [
+    {"piece": "table", "at": [44, 140, 872, 346], "columns": [1, 1, 1], "texts": ["Topic", "What we see", "What we do", "First topic", "What is true today, with a number", "The step to take", "Second topic", "What is true today, with a number", "The step to take", "Third topic", "What is true today, with a number", "The step to take"]}
+  ]
+}

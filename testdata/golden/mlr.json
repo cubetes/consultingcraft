@@ -1,0 +1,1664 @@
+{
+  "collapseCitationNumbers": [
+    {
+      "input": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8
+      ],
+      "output": "1–3,5,7–8"
+    },
+    {
+      "input": [
+        8,
+        5,
+        2,
+        7,
+        3,
+        1,
+        2,
+        8
+      ],
+      "output": "1–3,5,7–8"
+    },
+    {
+      "input": [],
+      "output": ""
+    },
+    {
+      "input": [
+        0,
+        -3,
+        1.5
+      ],
+      "output": ""
+    },
+    {
+      "input": [
+        4
+      ],
+      "output": "4"
+    },
+    {
+      "input": [
+        4,
+        4,
+        4
+      ],
+      "output": "4"
+    },
+    {
+      "input": [
+        2,
+        3
+      ],
+      "output": "2–3"
+    },
+    {
+      "input": [
+        2,
+        4,
+        6
+      ],
+      "output": "2,4,6"
+    }
+  ],
+  "formatReference": [
+    {
+      "ref": {
+        "id": "r1",
+        "authors": "Smith J, Doe A",
+        "title": "Phase 3 outcomes in oncology",
+        "journalOrSource": "N Engl J Med",
+        "year": 2026,
+        "volume": "394",
+        "issue": "4",
+        "pages": "312-324",
+        "pmid": "12345678",
+        "doi": "10.1056/NEJMoa0001",
+        "nctId": "NCT01234567",
+        "dataCutDate": "2026-01-15"
+      },
+      "number": 1,
+      "style": "AMA",
+      "output": "1. Smith J, Doe A. Phase 3 outcomes in oncology. N Engl J Med. 2026;394(4):312–324. doi:10.1056/NEJMoa0001. PMID: 12345678. ClinicalTrials.gov: NCT01234567. Data cut: 2026-01-15."
+    },
+    {
+      "ref": {
+        "id": "r1",
+        "authors": "VexBio Inc.",
+        "title": "Prescribing Information.",
+        "journalOrSource": "N Engl J Med",
+        "year": 2026,
+        "volume": "394",
+        "issue": "4",
+        "pages": "312-324",
+        "pmid": "12345678",
+        "doi": "10.1056/NEJMoa0001",
+        "nctId": "NCT01234567",
+        "dataCutDate": "2026-01-15"
+      },
+      "number": 2,
+      "style": "Vancouver",
+      "output": "2. VexBio Inc. Prescribing Information. N Engl J Med. 2026;394(4):312-324. doi: 10.1056/NEJMoa0001. PubMed PMID: 12345678. ClinicalTrials.gov ID: NCT01234567. Data cutoff: 2026-01-15."
+    },
+    {
+      "ref": {
+        "id": "rmin",
+        "authors": "FDA",
+        "title": "Internal Data on File",
+        "journalOrSource": "Archive",
+        "year": 2026
+      },
+      "number": 3,
+      "style": "AMA",
+      "output": "3. FDA. Internal Data on File. Archive. 2026."
+    }
+  ],
+  "renumberDeckCitations": {
+    "references": [
+      {
+        "id": "ref-vex-301-os",
+        "number": 4,
+        "authors": "Alvarez M, Chen K, Lindqvist S, et al",
+        "title": "Vexolimab plus platinum-doublet chemotherapy versus chemotherapy alone in first-line metastatic NSCLC (VEX-301): interim overall survival analysis [ILLUSTRATIVE]",
+        "journalOrSource": "N Engl J Med",
+        "year": 2026,
+        "volume": "394",
+        "issue": "12",
+        "pages": "1102-1118",
+        "pmid": "99000301",
+        "doi": "10.0000/nejm.vex301.2026",
+        "nctId": "NCT09990301",
+        "veevaClaimId": "CLM-VEX-001",
+        "locator": "p. 1108, col 1, Table 2",
+        "dataCutDate": "2026-06-30",
+        "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+      },
+      {
+        "id": "ref-vex-epi",
+        "number": 2,
+        "authors": "Patel R, Okafor T, Meyer D",
+        "title": "Global epidemiology and biomarker testing patterns in metastatic non-small cell lung cancer, 2024–2026 [ILLUSTRATIVE]",
+        "journalOrSource": "Lancet Oncol",
+        "year": 2026,
+        "volume": "27",
+        "issue": "3",
+        "pages": "312-324",
+        "pmid": "99000102",
+        "doi": "10.0000/lanonc.epi.2026",
+        "veevaClaimId": "CLM-VEX-002",
+        "locator": "p. 315, Fig 1",
+        "dataCutDate": "2025-12-31",
+        "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+      },
+      {
+        "id": "ref-vex-301-pfs",
+        "number": 1,
+        "authors": "Lindqvist S, Alvarez M, Sato H, et al",
+        "title": "Progression-free survival and blinded independent central review ORR in VEX-301 [ILLUSTRATIVE]",
+        "journalOrSource": "J Clin Oncol",
+        "year": 2025,
+        "volume": "43",
+        "issue": "28",
+        "pages": "3011-3023",
+        "pmid": "99000201",
+        "doi": "10.0000/jco.vex301.2025",
+        "nctId": "NCT09990301",
+        "veevaClaimId": "CLM-VEX-003",
+        "locator": "p. 3017, Table 3",
+        "dataCutDate": "2025-09-15",
+        "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+      },
+      {
+        "id": "ref-vex-pi",
+        "number": 3,
+        "authors": "VexBio Therapeutics Inc.",
+        "title": "VEXOLIMAB (vexolimab-zzqx) Prescribing Information [ILLUSTRATIVE]",
+        "journalOrSource": "US FDA Label Archive",
+        "year": 2026,
+        "veevaClaimId": "CLM-VEX-004",
+        "locator": "Section 14.1, Clinical Studies",
+        "dataCutDate": "2026-08-01",
+        "notes": "ILLUSTRATIVE fictitious prescribing information for demo/testing only."
+      },
+      {
+        "id": "ref-vex-rwe",
+        "number": 5,
+        "authors": "Moreau L, Garcia P, Novak J",
+        "title": "Real-world treatment sequencing and payer access dynamics in EU5 1L NSCLC [ILLUSTRATIVE]",
+        "journalOrSource": "Value Health",
+        "year": 2026,
+        "volume": "29",
+        "issue": "5",
+        "pages": "742-751",
+        "pmid": "99000405",
+        "doi": "10.0000/vh.eu5.2026",
+        "veevaClaimId": "CLM-VEX-005",
+        "locator": "p. 746, Table 4",
+        "dataCutDate": "2026-03-31",
+        "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+      },
+      {
+        "id": "ref-vex-orphan",
+        "number": 6,
+        "authors": "Keller B, Takahashi Y",
+        "title": "Exploratory biomarker sub-analysis of VEX-202 phase 2 cohort [ILLUSTRATIVE — ORPHAN]",
+        "journalOrSource": "Ann Oncol",
+        "year": 2024,
+        "volume": "35",
+        "issue": "9",
+        "pages": "801-810",
+        "pmid": "99000606",
+        "nctId": "NCT09990202",
+        "veevaClaimId": "CLM-VEX-006",
+        "locator": "p. 804, col 2",
+        "dataCutDate": "2024-05-20",
+        "notes": "ILLUSTRATIVE intentionally uncited orphan reference to trigger MLR-REF-001."
+      }
+    ],
+    "anchors": [
+      {
+        "claimId": "CLM-01",
+        "slideIndex": 0,
+        "shapeId": "s1-market-bullet",
+        "claimTextSnippet": "Estimated 215,000 eligible 1L metastatic NSCLC patients annually across G7 markets",
+        "refIds": [
+          "ref-vex-epi"
+        ],
+        "charStart": 82,
+        "charLength": 1
+      },
+      {
+        "claimId": "CLM-02",
+        "slideIndex": 1,
+        "shapeId": "s2-efficacy-headline",
+        "claimTextSnippet": "VEX-301 demonstrated mPFS 10.4 vs 6.8 months (HR 0.58, ITT, n=642) and ORR 54%",
+        "refIds": [
+          "ref-vex-301-os",
+          "ref-vex-301-pfs",
+          "ref-vex-pi"
+        ],
+        "charStart": 76,
+        "charLength": 3
+      },
+      {
+        "claimId": "CLM-03",
+        "slideIndex": 2,
+        "shapeId": "s3-forecast-table",
+        "tableCell": {
+          "row": 1,
+          "col": 2
+        },
+        "claimTextSnippet": "EU5 payer adoption trajectory supporting Year 3 launch share",
+        "refIds": [
+          "ref-vex-rwe",
+          "ref-vex-epi"
+        ],
+        "charStart": 60,
+        "charLength": 3
+      },
+      {
+        "claimId": "CLM-04",
+        "slideIndex": 3,
+        "shapeId": "s4-safety-note",
+        "claimTextSnippet": "Full Boxed Warning and immune-mediated AE management guidance",
+        "refIds": [
+          "ref-vex-pi",
+          "ref-missing-999"
+        ],
+        "charStart": 61,
+        "charLength": 3
+      }
+    ],
+    "style": "AMA",
+    "output": {
+      "orderedRefs": [
+        {
+          "id": "ref-vex-epi",
+          "number": 1,
+          "authors": "Patel R, Okafor T, Meyer D",
+          "title": "Global epidemiology and biomarker testing patterns in metastatic non-small cell lung cancer, 2024–2026 [ILLUSTRATIVE]",
+          "journalOrSource": "Lancet Oncol",
+          "year": 2026,
+          "volume": "27",
+          "issue": "3",
+          "pages": "312-324",
+          "pmid": "99000102",
+          "doi": "10.0000/lanonc.epi.2026",
+          "veevaClaimId": "CLM-VEX-002",
+          "locator": "p. 315, Fig 1",
+          "dataCutDate": "2025-12-31",
+          "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+        },
+        {
+          "id": "ref-vex-301-os",
+          "number": 2,
+          "authors": "Alvarez M, Chen K, Lindqvist S, et al",
+          "title": "Vexolimab plus platinum-doublet chemotherapy versus chemotherapy alone in first-line metastatic NSCLC (VEX-301): interim overall survival analysis [ILLUSTRATIVE]",
+          "journalOrSource": "N Engl J Med",
+          "year": 2026,
+          "volume": "394",
+          "issue": "12",
+          "pages": "1102-1118",
+          "pmid": "99000301",
+          "doi": "10.0000/nejm.vex301.2026",
+          "nctId": "NCT09990301",
+          "veevaClaimId": "CLM-VEX-001",
+          "locator": "p. 1108, col 1, Table 2",
+          "dataCutDate": "2026-06-30",
+          "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+        },
+        {
+          "id": "ref-vex-301-pfs",
+          "number": 3,
+          "authors": "Lindqvist S, Alvarez M, Sato H, et al",
+          "title": "Progression-free survival and blinded independent central review ORR in VEX-301 [ILLUSTRATIVE]",
+          "journalOrSource": "J Clin Oncol",
+          "year": 2025,
+          "volume": "43",
+          "issue": "28",
+          "pages": "3011-3023",
+          "pmid": "99000201",
+          "doi": "10.0000/jco.vex301.2025",
+          "nctId": "NCT09990301",
+          "veevaClaimId": "CLM-VEX-003",
+          "locator": "p. 3017, Table 3",
+          "dataCutDate": "2025-09-15",
+          "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+        },
+        {
+          "id": "ref-vex-pi",
+          "number": 4,
+          "authors": "VexBio Therapeutics Inc.",
+          "title": "VEXOLIMAB (vexolimab-zzqx) Prescribing Information [ILLUSTRATIVE]",
+          "journalOrSource": "US FDA Label Archive",
+          "year": 2026,
+          "veevaClaimId": "CLM-VEX-004",
+          "locator": "Section 14.1, Clinical Studies",
+          "dataCutDate": "2026-08-01",
+          "notes": "ILLUSTRATIVE fictitious prescribing information for demo/testing only."
+        },
+        {
+          "id": "ref-vex-rwe",
+          "number": 5,
+          "authors": "Moreau L, Garcia P, Novak J",
+          "title": "Real-world treatment sequencing and payer access dynamics in EU5 1L NSCLC [ILLUSTRATIVE]",
+          "journalOrSource": "Value Health",
+          "year": 2026,
+          "volume": "29",
+          "issue": "5",
+          "pages": "742-751",
+          "pmid": "99000405",
+          "doi": "10.0000/vh.eu5.2026",
+          "veevaClaimId": "CLM-VEX-005",
+          "locator": "p. 746, Table 4",
+          "dataCutDate": "2026-03-31",
+          "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+        }
+      ],
+      "updatedAnchors": [
+        {
+          "claimId": "CLM-01",
+          "slideIndex": 0,
+          "shapeId": "s1-market-bullet",
+          "claimTextSnippet": "Estimated 215,000 eligible 1L metastatic NSCLC patients annually across G7 markets",
+          "refIds": [
+            "ref-vex-epi"
+          ],
+          "charStart": 82,
+          "charLength": 1,
+          "lastRendered": "1"
+        },
+        {
+          "claimId": "CLM-02",
+          "slideIndex": 1,
+          "shapeId": "s2-efficacy-headline",
+          "claimTextSnippet": "VEX-301 demonstrated mPFS 10.4 vs 6.8 months (HR 0.58, ITT, n=642) and ORR 54%",
+          "refIds": [
+            "ref-vex-301-os",
+            "ref-vex-301-pfs",
+            "ref-vex-pi"
+          ],
+          "charStart": 76,
+          "charLength": 3,
+          "lastRendered": "2–4"
+        },
+        {
+          "claimId": "CLM-03",
+          "slideIndex": 2,
+          "shapeId": "s3-forecast-table",
+          "tableCell": {
+            "row": 1,
+            "col": 2
+          },
+          "claimTextSnippet": "EU5 payer adoption trajectory supporting Year 3 launch share",
+          "refIds": [
+            "ref-vex-rwe",
+            "ref-vex-epi"
+          ],
+          "charStart": 60,
+          "charLength": 3,
+          "lastRendered": "1,5"
+        },
+        {
+          "claimId": "CLM-04",
+          "slideIndex": 3,
+          "shapeId": "s4-safety-note",
+          "claimTextSnippet": "Full Boxed Warning and immune-mediated AE management guidance",
+          "refIds": [
+            "ref-vex-pi",
+            "ref-missing-999"
+          ],
+          "charStart": 61,
+          "charLength": 3,
+          "lastRendered": "4"
+        }
+      ],
+      "idToNumberMap": {
+        "ref-vex-epi": 1,
+        "ref-vex-301-os": 2,
+        "ref-vex-301-pfs": 3,
+        "ref-vex-pi": 4,
+        "ref-vex-rwe": 5
+      },
+      "numberRemap": {
+        "1": 3,
+        "2": 1,
+        "3": 4,
+        "4": 2,
+        "5": 5
+      },
+      "orphanRefIds": [
+        "ref-vex-orphan"
+      ],
+      "missingRefIds": [
+        "ref-missing-999"
+      ],
+      "perSlideFootnotes": {
+        "0": [
+          "1. Patel R, Okafor T, Meyer D. Global epidemiology and biomarker testing patterns in metastatic non-small cell lung cancer, 2024–2026 [ILLUSTRATIVE]. Lancet Oncol. 2026;27(3):312–324. doi:10.0000/lanonc.epi.2026. PMID: 99000102. Data cut: 2025-12-31."
+        ],
+        "1": [
+          "2. Alvarez M, Chen K, Lindqvist S, et al. Vexolimab plus platinum-doublet chemotherapy versus chemotherapy alone in first-line metastatic NSCLC (VEX-301): interim overall survival analysis [ILLUSTRATIVE]. N Engl J Med. 2026;394(12):1102–1118. doi:10.0000/nejm.vex301.2026. PMID: 99000301. ClinicalTrials.gov: NCT09990301. Data cut: 2026-06-30.",
+          "3. Lindqvist S, Alvarez M, Sato H, et al. Progression-free survival and blinded independent central review ORR in VEX-301 [ILLUSTRATIVE]. J Clin Oncol. 2025;43(28):3011–3023. doi:10.0000/jco.vex301.2025. PMID: 99000201. ClinicalTrials.gov: NCT09990301. Data cut: 2025-09-15.",
+          "4. VexBio Therapeutics Inc. VEXOLIMAB (vexolimab-zzqx) Prescribing Information [ILLUSTRATIVE]. US FDA Label Archive. 2026. Data cut: 2026-08-01."
+        ],
+        "2": [
+          "1. Patel R, Okafor T, Meyer D. Global epidemiology and biomarker testing patterns in metastatic non-small cell lung cancer, 2024–2026 [ILLUSTRATIVE]. Lancet Oncol. 2026;27(3):312–324. doi:10.0000/lanonc.epi.2026. PMID: 99000102. Data cut: 2025-12-31.",
+          "5. Moreau L, Garcia P, Novak J. Real-world treatment sequencing and payer access dynamics in EU5 1L NSCLC [ILLUSTRATIVE]. Value Health. 2026;29(5):742–751. doi:10.0000/vh.eu5.2026. PMID: 99000405. Data cut: 2026-03-31."
+        ],
+        "3": [
+          "4. VexBio Therapeutics Inc. VEXOLIMAB (vexolimab-zzqx) Prescribing Information [ILLUSTRATIVE]. US FDA Label Archive. 2026. Data cut: 2026-08-01."
+        ]
+      },
+      "masterBibliography": [
+        "1. Patel R, Okafor T, Meyer D. Global epidemiology and biomarker testing patterns in metastatic non-small cell lung cancer, 2024–2026 [ILLUSTRATIVE]. Lancet Oncol. 2026;27(3):312–324. doi:10.0000/lanonc.epi.2026. PMID: 99000102. Data cut: 2025-12-31.",
+        "2. Alvarez M, Chen K, Lindqvist S, et al. Vexolimab plus platinum-doublet chemotherapy versus chemotherapy alone in first-line metastatic NSCLC (VEX-301): interim overall survival analysis [ILLUSTRATIVE]. N Engl J Med. 2026;394(12):1102–1118. doi:10.0000/nejm.vex301.2026. PMID: 99000301. ClinicalTrials.gov: NCT09990301. Data cut: 2026-06-30.",
+        "3. Lindqvist S, Alvarez M, Sato H, et al. Progression-free survival and blinded independent central review ORR in VEX-301 [ILLUSTRATIVE]. J Clin Oncol. 2025;43(28):3011–3023. doi:10.0000/jco.vex301.2025. PMID: 99000201. ClinicalTrials.gov: NCT09990301. Data cut: 2025-09-15.",
+        "4. VexBio Therapeutics Inc. VEXOLIMAB (vexolimab-zzqx) Prescribing Information [ILLUSTRATIVE]. US FDA Label Archive. 2026. Data cut: 2026-08-01.",
+        "5. Moreau L, Garcia P, Novak J. Real-world treatment sequencing and payer access dynamics in EU5 1L NSCLC [ILLUSTRATIVE]. Value Health. 2026;29(5):742–751. doi:10.0000/vh.eu5.2026. PMID: 99000405. Data cut: 2026-03-31."
+      ]
+    }
+  },
+  "exportClaimsToCsv": {
+    "style": "AMA",
+    "output": "Slide,Claim ID,Shape/Cell,Claim Snippet,Rendered Superscript,Ref #,Formatted Reference,Veeva Claim ID,Source Locator,PMID/DOI/NCT,Data Cut Date\r\n1,CLM-01,s1-market-bullet,\"Estimated 215,000 eligible 1L metastatic NSCLC patients annually across G7 markets\",1,1,\"1. Patel R, Okafor T, Meyer D. Global epidemiology and biomarker testing patterns in metastatic non-small cell lung cancer, 2024–2026 [ILLUSTRATIVE]. Lancet Oncol. 2026;27(3):312–324. doi:10.0000/lanonc.epi.2026. PMID: 99000102. Data cut: 2025-12-31.\",CLM-VEX-002,\"p. 315, Fig 1\",PMID: 99000102; DOI: 10.0000/lanonc.epi.2026,2025-12-31\r\n2,CLM-02,s2-efficacy-headline,\"VEX-301 demonstrated mPFS 10.4 vs 6.8 months (HR 0.58, ITT, n=642) and ORR 54%\",2–4,2,\"2. Alvarez M, Chen K, Lindqvist S, et al. Vexolimab plus platinum-doublet chemotherapy versus chemotherapy alone in first-line metastatic NSCLC (VEX-301): interim overall survival analysis [ILLUSTRATIVE]. N Engl J Med. 2026;394(12):1102–1118. doi:10.0000/nejm.vex301.2026. PMID: 99000301. ClinicalTrials.gov: NCT09990301. Data cut: 2026-06-30.\",CLM-VEX-001,\"p. 1108, col 1, Table 2\",PMID: 99000301; DOI: 10.0000/nejm.vex301.2026; NCT09990301,2026-06-30\r\n2,CLM-02,s2-efficacy-headline,\"VEX-301 demonstrated mPFS 10.4 vs 6.8 months (HR 0.58, ITT, n=642) and ORR 54%\",2–4,3,\"3. Lindqvist S, Alvarez M, Sato H, et al. Progression-free survival and blinded independent central review ORR in VEX-301 [ILLUSTRATIVE]. J Clin Oncol. 2025;43(28):3011–3023. doi:10.0000/jco.vex301.2025. PMID: 99000201. ClinicalTrials.gov: NCT09990301. Data cut: 2025-09-15.\",CLM-VEX-003,\"p. 3017, Table 3\",PMID: 99000201; DOI: 10.0000/jco.vex301.2025; NCT09990301,2025-09-15\r\n2,CLM-02,s2-efficacy-headline,\"VEX-301 demonstrated mPFS 10.4 vs 6.8 months (HR 0.58, ITT, n=642) and ORR 54%\",2–4,4,4. VexBio Therapeutics Inc. VEXOLIMAB (vexolimab-zzqx) Prescribing Information [ILLUSTRATIVE]. US FDA Label Archive. 2026. Data cut: 2026-08-01.,CLM-VEX-004,\"Section 14.1, Clinical Studies\",,2026-08-01\r\n3,CLM-03,s3-forecast-table [R2C3],EU5 payer adoption trajectory supporting Year 3 launch share,\"1,5\",5,\"5. Moreau L, Garcia P, Novak J. Real-world treatment sequencing and payer access dynamics in EU5 1L NSCLC [ILLUSTRATIVE]. Value Health. 2026;29(5):742–751. doi:10.0000/vh.eu5.2026. PMID: 99000405. Data cut: 2026-03-31.\",CLM-VEX-005,\"p. 746, Table 4\",PMID: 99000405; DOI: 10.0000/vh.eu5.2026,2026-03-31\r\n3,CLM-03,s3-forecast-table [R2C3],EU5 payer adoption trajectory supporting Year 3 launch share,\"1,5\",1,\"1. Patel R, Okafor T, Meyer D. Global epidemiology and biomarker testing patterns in metastatic non-small cell lung cancer, 2024–2026 [ILLUSTRATIVE]. Lancet Oncol. 2026;27(3):312–324. doi:10.0000/lanonc.epi.2026. PMID: 99000102. Data cut: 2025-12-31.\",CLM-VEX-002,\"p. 315, Fig 1\",PMID: 99000102; DOI: 10.0000/lanonc.epi.2026,2025-12-31\r\n4,CLM-04,s4-safety-note,Full Boxed Warning and immune-mediated AE management guidance,4,4,4. VexBio Therapeutics Inc. VEXOLIMAB (vexolimab-zzqx) Prescribing Information [ILLUSTRATIVE]. US FDA Label Archive. 2026. Data cut: 2026-08-01.,CLM-VEX-004,\"Section 14.1, Clinical Studies\",,2026-08-01\r\n4,CLM-04,s4-safety-note,Full Boxed Warning and immune-mediated AE management guidance,4,,[MISSING REF: ref-missing-999],,,,"
+  },
+  "evaluateComplianceMetadata": [
+    {
+      "name": "valid",
+      "config": {
+        "showIsi": true,
+        "isiPosition": "right-rail",
+        "isiBody": "Serious adverse reactions include pneumonitis and colitis.",
+        "showBlackTriangle": true,
+        "showBoxedWarning": true,
+        "boxedWarningText": "WARNING: Immune-mediated adverse reactions.",
+        "confidentialityStamp": "DRAFT_PENDING_MLR",
+        "veevaJobCode": "VEX-US-2026-0042",
+        "marketJurisdiction": "US",
+        "approvalDate": "2026-01-15",
+        "expirationDate": "2027-01-15"
+      },
+      "asOfDate": "2026-12-01",
+      "output": {
+        "expirationState": "valid",
+        "daysUntilExpiration": 45,
+        "isExpired": false,
+        "isExpiringSoon": false,
+        "hasJobCode": true,
+        "hasApprovalDate": true,
+        "hasJurisdiction": true,
+        "veevaJobCode": "VEX-US-2026-0042",
+        "marketJurisdiction": "US",
+        "approvalDate": "2026-01-15",
+        "expirationDate": "2027-01-15",
+        "issues": []
+      }
+    },
+    {
+      "name": "day_30_boundary",
+      "config": {
+        "showIsi": true,
+        "isiPosition": "right-rail",
+        "isiBody": "Serious adverse reactions include pneumonitis and colitis.",
+        "showBlackTriangle": true,
+        "showBoxedWarning": true,
+        "boxedWarningText": "WARNING: Immune-mediated adverse reactions.",
+        "confidentialityStamp": "DRAFT_PENDING_MLR",
+        "veevaJobCode": "VEX-US-2026-0042",
+        "marketJurisdiction": "US",
+        "approvalDate": "2026-01-15",
+        "expirationDate": "2027-01-15"
+      },
+      "asOfDate": "2026-12-16",
+      "output": {
+        "expirationState": "expiring-soon",
+        "daysUntilExpiration": 30,
+        "isExpired": false,
+        "isExpiringSoon": true,
+        "hasJobCode": true,
+        "hasApprovalDate": true,
+        "hasJurisdiction": true,
+        "veevaJobCode": "VEX-US-2026-0042",
+        "marketJurisdiction": "US",
+        "approvalDate": "2026-01-15",
+        "expirationDate": "2027-01-15",
+        "issues": [
+          "Approval expires in 30 day(s) (2027-01-15)."
+        ]
+      }
+    },
+    {
+      "name": "day_0_boundary",
+      "config": {
+        "showIsi": true,
+        "isiPosition": "right-rail",
+        "isiBody": "Serious adverse reactions include pneumonitis and colitis.",
+        "showBlackTriangle": true,
+        "showBoxedWarning": true,
+        "boxedWarningText": "WARNING: Immune-mediated adverse reactions.",
+        "confidentialityStamp": "DRAFT_PENDING_MLR",
+        "veevaJobCode": "VEX-US-2026-0042",
+        "marketJurisdiction": "US",
+        "approvalDate": "2026-01-15",
+        "expirationDate": "2027-01-15"
+      },
+      "asOfDate": "2027-01-15",
+      "output": {
+        "expirationState": "expiring-soon",
+        "daysUntilExpiration": 0,
+        "isExpired": false,
+        "isExpiringSoon": true,
+        "hasJobCode": true,
+        "hasApprovalDate": true,
+        "hasJurisdiction": true,
+        "veevaJobCode": "VEX-US-2026-0042",
+        "marketJurisdiction": "US",
+        "approvalDate": "2026-01-15",
+        "expirationDate": "2027-01-15",
+        "issues": [
+          "Approval expires in 0 day(s) (2027-01-15)."
+        ]
+      }
+    },
+    {
+      "name": "day_31_boundary",
+      "config": {
+        "showIsi": true,
+        "isiPosition": "right-rail",
+        "isiBody": "Serious adverse reactions include pneumonitis and colitis.",
+        "showBlackTriangle": true,
+        "showBoxedWarning": true,
+        "boxedWarningText": "WARNING: Immune-mediated adverse reactions.",
+        "confidentialityStamp": "DRAFT_PENDING_MLR",
+        "veevaJobCode": "VEX-US-2026-0042",
+        "marketJurisdiction": "US",
+        "approvalDate": "2026-01-15",
+        "expirationDate": "2027-01-15"
+      },
+      "asOfDate": "2026-12-15",
+      "output": {
+        "expirationState": "valid",
+        "daysUntilExpiration": 31,
+        "isExpired": false,
+        "isExpiringSoon": false,
+        "hasJobCode": true,
+        "hasApprovalDate": true,
+        "hasJurisdiction": true,
+        "veevaJobCode": "VEX-US-2026-0042",
+        "marketJurisdiction": "US",
+        "approvalDate": "2026-01-15",
+        "expirationDate": "2027-01-15",
+        "issues": []
+      }
+    },
+    {
+      "name": "expired",
+      "config": {
+        "showIsi": true,
+        "isiPosition": "right-rail",
+        "isiBody": "Serious adverse reactions include pneumonitis and colitis.",
+        "showBlackTriangle": true,
+        "showBoxedWarning": true,
+        "boxedWarningText": "WARNING: Immune-mediated adverse reactions.",
+        "confidentialityStamp": "DRAFT_PENDING_MLR",
+        "veevaJobCode": "VEX-US-2026-0042",
+        "marketJurisdiction": "US",
+        "approvalDate": "2026-01-15",
+        "expirationDate": "2027-01-15"
+      },
+      "asOfDate": "2027-01-16",
+      "output": {
+        "expirationState": "expired",
+        "daysUntilExpiration": -1,
+        "isExpired": true,
+        "isExpiringSoon": false,
+        "hasJobCode": true,
+        "hasApprovalDate": true,
+        "hasJurisdiction": true,
+        "veevaJobCode": "VEX-US-2026-0042",
+        "marketJurisdiction": "US",
+        "approvalDate": "2026-01-15",
+        "expirationDate": "2027-01-15",
+        "issues": [
+          "Approval expired 1 day(s) ago (2027-01-15)."
+        ]
+      }
+    },
+    {
+      "name": "missing_and_invalid_feb30",
+      "config": {
+        "showIsi": false,
+        "isiPosition": "bottom-tray",
+        "showBlackTriangle": false,
+        "confidentialityStamp": "NONE",
+        "approvalDate": "2026-02-30"
+      },
+      "asOfDate": "2026-12-19",
+      "output": {
+        "expirationState": "missing",
+        "daysUntilExpiration": null,
+        "isExpired": false,
+        "isExpiringSoon": false,
+        "hasJobCode": false,
+        "hasApprovalDate": false,
+        "hasJurisdiction": false,
+        "veevaJobCode": null,
+        "marketJurisdiction": null,
+        "approvalDate": "2026-02-30",
+        "expirationDate": null,
+        "issues": [
+          "Missing Veeva Job Code.",
+          "Missing market jurisdiction (US/EU/UK/JP/Global).",
+          "Invalid approval date format: \"2026-02-30\".",
+          "Missing expiration date."
+        ]
+      }
+    }
+  ],
+  "buildIsiBlockNodes": {
+    "rightRailUs": [
+      {
+        "id": "compliance-isi-panel",
+        "role": "compliance:isi-panel",
+        "kind": "rect",
+        "x": 729.6,
+        "y": 28,
+        "width": 218.39999999999998,
+        "height": 488,
+        "fill": "#F8FAFC",
+        "stroke": "#CBD5E1",
+        "strokeWidthPt": 1,
+        "cornerRadiusPt": 2
+      },
+      {
+        "id": "compliance-isi-header",
+        "role": "compliance:isi-header",
+        "kind": "rect",
+        "x": 729.6,
+        "y": 28,
+        "width": 218.39999999999998,
+        "height": 22,
+        "fill": "#1E3A8A",
+        "text": "IMPORTANT SAFETY INFORMATION",
+        "textColor": "#FFFFFF",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 8.5,
+        "bold": true,
+        "textAlign": "left",
+        "verticalAlign": "middle",
+        "paddingPt": 8
+      },
+      {
+        "id": "compliance-black-triangle-glyph",
+        "role": "compliance:black-triangle",
+        "kind": "path",
+        "d": "M 739.6 58 L 749.6 58 L 744.6 67 Z",
+        "fill": "#000000"
+      },
+      {
+        "id": "compliance-black-triangle-label",
+        "role": "compliance:black-triangle-label",
+        "kind": "text",
+        "x": 754.6,
+        "y": 56,
+        "width": 183.39999999999998,
+        "height": 15,
+        "text": "▼ This medicinal product is subject to additional monitoring.",
+        "color": "#0F172A",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 7,
+        "bold": true,
+        "verticalAlign": "middle"
+      },
+      {
+        "id": "compliance-boxed-warning",
+        "role": "compliance:boxed-warning",
+        "kind": "rect",
+        "x": 739.6,
+        "y": 74,
+        "width": 198.39999999999998,
+        "height": 58,
+        "fill": "#FFFFFF",
+        "stroke": "#DC2626",
+        "strokeWidthPt": 1.5,
+        "text": "WARNING: Immune-mediated adverse reactions.",
+        "textColor": "#DC2626",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 7.5,
+        "bold": true,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "paddingPt": 5
+      },
+      {
+        "id": "compliance-isi-body",
+        "role": "compliance:isi-body",
+        "kind": "text",
+        "x": 739.6,
+        "y": 138,
+        "width": 198.39999999999998,
+        "height": 350,
+        "text": "Serious adverse reactions include pneumonitis and colitis.",
+        "color": "#0F172A",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 7.5,
+        "textAlign": "left",
+        "verticalAlign": "top"
+      },
+      {
+        "id": "compliance-pi-link",
+        "role": "compliance:pi-link",
+        "kind": "text",
+        "x": 739.6,
+        "y": 490,
+        "width": 198.39999999999998,
+        "height": 22,
+        "text": "Please see full Prescribing Information, including Boxed Warning",
+        "color": "#1E3A8A",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 7.5,
+        "bold": true,
+        "italic": true,
+        "textAlign": "left",
+        "verticalAlign": "bottom"
+      }
+    ],
+    "bottomTrayEu": [
+      {
+        "id": "compliance-isi-panel",
+        "role": "compliance:isi-panel",
+        "kind": "rect",
+        "x": 36,
+        "y": 398,
+        "width": 888,
+        "height": 112,
+        "fill": "#F8FAFC",
+        "stroke": "#CBD5E1",
+        "strokeWidthPt": 1,
+        "cornerRadiusPt": 2
+      },
+      {
+        "id": "compliance-isi-header",
+        "role": "compliance:isi-header",
+        "kind": "rect",
+        "x": 36,
+        "y": 398,
+        "width": 888,
+        "height": 22,
+        "fill": "#1E3A8A",
+        "text": "IMPORTANT SAFETY INFORMATION",
+        "textColor": "#FFFFFF",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 8.5,
+        "bold": true,
+        "textAlign": "left",
+        "verticalAlign": "middle",
+        "paddingPt": 8
+      },
+      {
+        "id": "compliance-black-triangle-glyph",
+        "role": "compliance:black-triangle",
+        "kind": "path",
+        "d": "M 46 428 L 56 428 L 51 437 Z",
+        "fill": "#000000"
+      },
+      {
+        "id": "compliance-black-triangle-label",
+        "role": "compliance:black-triangle-label",
+        "kind": "text",
+        "x": 61,
+        "y": 426,
+        "width": 853,
+        "height": 15,
+        "text": "▼ This medicinal product is subject to additional monitoring.",
+        "color": "#0F172A",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 7,
+        "bold": true,
+        "verticalAlign": "middle"
+      },
+      {
+        "id": "compliance-isi-body",
+        "role": "compliance:isi-body",
+        "kind": "text",
+        "x": 46,
+        "y": 444,
+        "width": 868,
+        "height": 38,
+        "text": "Serious adverse reactions include pneumonitis and colitis.",
+        "color": "#0F172A",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 7.5,
+        "textAlign": "left",
+        "verticalAlign": "top"
+      },
+      {
+        "id": "compliance-pi-link",
+        "role": "compliance:pi-link",
+        "kind": "text",
+        "x": 46,
+        "y": 484,
+        "width": 868,
+        "height": 22,
+        "text": "Please see full Summary of Product Characteristics (SmPC) (https://example.invalid/smpc)",
+        "color": "#1E3A8A",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 7.5,
+        "bold": true,
+        "italic": true,
+        "textAlign": "left",
+        "verticalAlign": "bottom"
+      }
+    ]
+  },
+  "buildConfidentialityBanner": [
+    {
+      "stamp": "NONE",
+      "output": null
+    },
+    {
+      "stamp": "INTERNAL_ONLY",
+      "output": {
+        "id": "compliance-confidentiality-banner",
+        "role": "compliance:confidentiality-banner",
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 18,
+        "fill": "#1E3A8A",
+        "text": "CONFIDENTIAL — INTERNAL USE ONLY",
+        "textColor": "#FFFFFF",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 7.5,
+        "bold": true,
+        "textAlign": "center",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "stamp": "PRE_APPROVAL",
+      "output": {
+        "id": "compliance-confidentiality-banner",
+        "role": "compliance:confidentiality-banner",
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 18,
+        "fill": "#DC2626",
+        "text": "PRE-APPROVAL — SCIENTIFIC EXCHANGE ONLY (NOT FOR PROMOTION)",
+        "textColor": "#FFFFFF",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 7.5,
+        "bold": true,
+        "textAlign": "center",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "stamp": "NOT_FOR_PROMOTIONAL_USE",
+      "output": {
+        "id": "compliance-confidentiality-banner",
+        "role": "compliance:confidentiality-banner",
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 18,
+        "fill": "#1E3A8A",
+        "text": "NON-PROMOTIONAL — FOR MEDICAL / SCIENTIFIC EXCHANGE ONLY",
+        "textColor": "#FFFFFF",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 7.5,
+        "bold": true,
+        "textAlign": "center",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "stamp": "DRAFT_PENDING_MLR",
+      "output": {
+        "id": "compliance-confidentiality-banner",
+        "role": "compliance:confidentiality-banner",
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 18,
+        "fill": "#D97706",
+        "text": "DRAFT — PENDING MLR / PRC REVIEW & APPROVAL",
+        "textColor": "#FFFFFF",
+        "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+        "fontSizePt": 7.5,
+        "bold": true,
+        "textAlign": "center",
+        "verticalAlign": "middle"
+      }
+    }
+  ],
+  "buildComplianceFooterText": {
+    "config": {
+      "showIsi": true,
+      "isiPosition": "right-rail",
+      "isiBody": "Serious adverse reactions include pneumonitis and colitis.",
+      "showBlackTriangle": true,
+      "showBoxedWarning": true,
+      "boxedWarningText": "WARNING: Immune-mediated adverse reactions.",
+      "confidentialityStamp": "DRAFT_PENDING_MLR",
+      "veevaJobCode": "VEX-US-2026-0042",
+      "marketJurisdiction": "US",
+      "approvalDate": "2026-01-15",
+      "expirationDate": "2027-01-15"
+    },
+    "output": "US | Job Code: VEX-US-2026-0042 | Approved: 2026-01-15 | Exp: 2027-01-15 | ▼ Additional monitoring | DRAFT — PENDING MLR / PRC REVIEW & APPROVAL"
+  },
+  "runDeckQcLint": {
+    "themeId": "pharma-global-brand",
+    "deck": {
+      "deckTitle": "Vexolimab 1L NSCLC — Illustrative Launch Readiness & AdBoard Deck",
+      "theme": {
+        "id": "pharma-global-brand",
+        "name": "Pharma Global Brand",
+        "description": "Modern global biopharma palette pairing royal indigo with clinical teal and emerald.",
+        "palette": [
+          "#1E3A8A",
+          "#0284C7",
+          "#059669",
+          "#7C3AED",
+          "#F59E0B",
+          "#64748B",
+          "#0891B2",
+          "#4F46E5"
+        ],
+        "semantic": {
+          "primary": "#1E3A8A",
+          "secondary": "#0284C7",
+          "positive": "#059669",
+          "negative": "#DC2626",
+          "subtotal": "#1E293B",
+          "accent": "#0891B2",
+          "neutral": "#64748B",
+          "neutralLight": "#E0F2FE",
+          "warning": "#D97706",
+          "danger": "#DC2626",
+          "background": "#FFFFFF",
+          "surface": "#F8FAFC",
+          "textPrimary": "#0F172A",
+          "textSecondary": "#475569",
+          "textOnDark": "#FFFFFF",
+          "border": "#CBD5E1",
+          "gridline": "#E2E8F0"
+        },
+        "typography": {
+          "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+          "titleFontFamily": "Calibri, Arial, sans-serif",
+          "monoFontFamily": "Consolas, Menlo, monospace",
+          "titleSizePt": 20,
+          "subtitleSizePt": 11,
+          "labelSizePt": 9,
+          "footnoteSizePt": 7.5,
+          "minFontSizePt": 7
+        },
+        "margins": {
+          "topPt": 28,
+          "rightPt": 36,
+          "bottomPt": 26,
+          "leftPt": 36
+        }
+      },
+      "references": [
+        {
+          "id": "ref-vex-301-os",
+          "number": 4,
+          "authors": "Alvarez M, Chen K, Lindqvist S, et al",
+          "title": "Vexolimab plus platinum-doublet chemotherapy versus chemotherapy alone in first-line metastatic NSCLC (VEX-301): interim overall survival analysis [ILLUSTRATIVE]",
+          "journalOrSource": "N Engl J Med",
+          "year": 2026,
+          "volume": "394",
+          "issue": "12",
+          "pages": "1102-1118",
+          "pmid": "99000301",
+          "doi": "10.0000/nejm.vex301.2026",
+          "nctId": "NCT09990301",
+          "veevaClaimId": "CLM-VEX-001",
+          "locator": "p. 1108, col 1, Table 2",
+          "dataCutDate": "2026-06-30",
+          "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+        },
+        {
+          "id": "ref-vex-epi",
+          "number": 2,
+          "authors": "Patel R, Okafor T, Meyer D",
+          "title": "Global epidemiology and biomarker testing patterns in metastatic non-small cell lung cancer, 2024–2026 [ILLUSTRATIVE]",
+          "journalOrSource": "Lancet Oncol",
+          "year": 2026,
+          "volume": "27",
+          "issue": "3",
+          "pages": "312-324",
+          "pmid": "99000102",
+          "doi": "10.0000/lanonc.epi.2026",
+          "veevaClaimId": "CLM-VEX-002",
+          "locator": "p. 315, Fig 1",
+          "dataCutDate": "2025-12-31",
+          "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+        },
+        {
+          "id": "ref-vex-301-pfs",
+          "number": 1,
+          "authors": "Lindqvist S, Alvarez M, Sato H, et al",
+          "title": "Progression-free survival and blinded independent central review ORR in VEX-301 [ILLUSTRATIVE]",
+          "journalOrSource": "J Clin Oncol",
+          "year": 2025,
+          "volume": "43",
+          "issue": "28",
+          "pages": "3011-3023",
+          "pmid": "99000201",
+          "doi": "10.0000/jco.vex301.2025",
+          "nctId": "NCT09990301",
+          "veevaClaimId": "CLM-VEX-003",
+          "locator": "p. 3017, Table 3",
+          "dataCutDate": "2025-09-15",
+          "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+        },
+        {
+          "id": "ref-vex-pi",
+          "number": 3,
+          "authors": "VexBio Therapeutics Inc.",
+          "title": "VEXOLIMAB (vexolimab-zzqx) Prescribing Information [ILLUSTRATIVE]",
+          "journalOrSource": "US FDA Label Archive",
+          "year": 2026,
+          "veevaClaimId": "CLM-VEX-004",
+          "locator": "Section 14.1, Clinical Studies",
+          "dataCutDate": "2026-08-01",
+          "notes": "ILLUSTRATIVE fictitious prescribing information for demo/testing only."
+        },
+        {
+          "id": "ref-vex-rwe",
+          "number": 5,
+          "authors": "Moreau L, Garcia P, Novak J",
+          "title": "Real-world treatment sequencing and payer access dynamics in EU5 1L NSCLC [ILLUSTRATIVE]",
+          "journalOrSource": "Value Health",
+          "year": 2026,
+          "volume": "29",
+          "issue": "5",
+          "pages": "742-751",
+          "pmid": "99000405",
+          "doi": "10.0000/vh.eu5.2026",
+          "veevaClaimId": "CLM-VEX-005",
+          "locator": "p. 746, Table 4",
+          "dataCutDate": "2026-03-31",
+          "notes": "ILLUSTRATIVE fictitious reference for demo/testing only."
+        },
+        {
+          "id": "ref-vex-orphan",
+          "number": 6,
+          "authors": "Keller B, Takahashi Y",
+          "title": "Exploratory biomarker sub-analysis of VEX-202 phase 2 cohort [ILLUSTRATIVE — ORPHAN]",
+          "journalOrSource": "Ann Oncol",
+          "year": 2024,
+          "volume": "35",
+          "issue": "9",
+          "pages": "801-810",
+          "pmid": "99000606",
+          "nctId": "NCT09990202",
+          "veevaClaimId": "CLM-VEX-006",
+          "locator": "p. 804, col 2",
+          "dataCutDate": "2024-05-20",
+          "notes": "ILLUSTRATIVE intentionally uncited orphan reference to trigger MLR-REF-001."
+        }
+      ],
+      "anchors": [
+        {
+          "claimId": "CLM-01",
+          "slideIndex": 0,
+          "shapeId": "s1-market-bullet",
+          "claimTextSnippet": "Estimated 215,000 eligible 1L metastatic NSCLC patients annually across G7 markets",
+          "refIds": [
+            "ref-vex-epi"
+          ],
+          "charStart": 82,
+          "charLength": 1
+        },
+        {
+          "claimId": "CLM-02",
+          "slideIndex": 1,
+          "shapeId": "s2-efficacy-headline",
+          "claimTextSnippet": "VEX-301 demonstrated mPFS 10.4 vs 6.8 months (HR 0.58, ITT, n=642) and ORR 54%",
+          "refIds": [
+            "ref-vex-301-os",
+            "ref-vex-301-pfs",
+            "ref-vex-pi"
+          ],
+          "charStart": 76,
+          "charLength": 3
+        },
+        {
+          "claimId": "CLM-03",
+          "slideIndex": 2,
+          "shapeId": "s3-forecast-table",
+          "tableCell": {
+            "row": 1,
+            "col": 2
+          },
+          "claimTextSnippet": "EU5 payer adoption trajectory supporting Year 3 launch share",
+          "refIds": [
+            "ref-vex-rwe",
+            "ref-vex-epi"
+          ],
+          "charStart": 60,
+          "charLength": 3
+        },
+        {
+          "claimId": "CLM-04",
+          "slideIndex": 3,
+          "shapeId": "s4-safety-note",
+          "claimTextSnippet": "Full Boxed Warning and immune-mediated AE management guidance",
+          "refIds": [
+            "ref-vex-pi",
+            "ref-missing-999"
+          ],
+          "charStart": 61,
+          "charLength": 3
+        }
+      ],
+      "compliance": {
+        "showIsi": true,
+        "isiPosition": "right-rail",
+        "isiTitle": "IMPORTANT SAFETY INFORMATION — ILLUSTRATIVE",
+        "isiBody": "ILLUSTRATIVE ONLY: VEXOLIMAB (vexolimab-zzqx) can cause severe and fatal immune-mediated adverse reactions, including pneumonitis, colitis, and hepatitis. Monitor patients closely and withhold or permanently discontinue based on severity.",
+        "piLinkLabel": "Please see full Prescribing Information, including Boxed Warning",
+        "piUrl": "https://example.invalid/vexolimab-pi-illustrative",
+        "showBlackTriangle": false,
+        "showBoxedWarning": true,
+        "boxedWarningText": "WARNING: ILLUSTRATIVE BOXED WARNING — Severe immune-mediated reactions may occur. Not real clinical guidance.",
+        "confidentialityStamp": "DRAFT_PENDING_MLR",
+        "veevaJobCode": "VEX-US-2026-0042-ILLUST",
+        "marketJurisdiction": "US",
+        "approvalDate": "2026-01-15",
+        "expirationDate": "2026-12-30"
+      },
+      "asOfDate": "2026-12-19",
+      "slides": [
+        {
+          "slideIndex": 0,
+          "title": "Vexolimab targets a $4.2B G7 launch opportunity across 2026-2030",
+          "hasSourceFooter": false,
+          "isExternalFacing": false,
+          "shapes": [
+            {
+              "id": "s1-card-left",
+              "xPt": 40,
+              "yPt": 130,
+              "widthPt": 260,
+              "heightPt": 120,
+              "text": "Peak revenue projection: $1,250M by 2030 across US and EU5.",
+              "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+              "fontSizePt": 11,
+              "fillHex": "#F8FAFC",
+              "textColorHex": "#0F172A"
+            },
+            {
+              "id": "s1-card-mid",
+              "xPt": 330,
+              "yPt": 134,
+              "widthPt": 260,
+              "heightPt": 120,
+              "text": "Eligible G7 population: 215,000 patients annually [1].",
+              "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+              "fontSizePt": 11,
+              "fillHex": "#F8FAFC",
+              "textColorHex": "#0F172A"
+            },
+            {
+              "id": "s1-sticky",
+              "xPt": 690,
+              "yPt": 70,
+              "widthPt": 180,
+              "heightPt": 50,
+              "text": "DRAFT — verify EU5 peak assumption",
+              "isStickyNote": true
+            }
+          ],
+          "speakerNotes": "Open by positioning Vexolimab as the best-in-class backbone for 1L NSCLC [4]. Emphasize launch readiness."
+        },
+        {
+          "slideIndex": 1,
+          "title": "VEX-301 delivered superior efficacy outcomes at interim readout",
+          "hasSourceFooter": true,
+          "isExternalFacing": true,
+          "shapes": [
+            {
+              "id": "s2-efficacy-headline",
+              "xPt": 40,
+              "yPt": 110,
+              "widthPt": 620,
+              "heightPt": 70,
+              "text": "VEX-301 achieved 54% response rate (p=0.000) in pivotal cohort.",
+              "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+              "fontSizePt": 13,
+              "fillHex": "#F8FAFC",
+              "textColorHex": "#0F172A"
+            },
+            {
+              "id": "s2-qualified-bullet",
+              "xPt": 40,
+              "yPt": 200,
+              "widthPt": 620,
+              "heightPt": 60,
+              "text": "mPFS 10.4 vs 6.8 months (HR 0.58, ITT, n=642; p = 0.002).",
+              "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+              "fontSizePt": 11,
+              "fillHex": "#F8FAFC",
+              "textColorHex": "#0F172A"
+            },
+            {
+              "id": "s2-footer",
+              "xPt": 40,
+              "yPt": 500,
+              "widthPt": 620,
+              "heightPt": 24,
+              "text": "Source: VEX-301 CSR (ILLUSTRATIVE, data cut 2026-06-30).",
+              "isFooter": true,
+              "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+              "fontSizePt": 8,
+              "textColorHex": "#475569"
+            }
+          ],
+          "nativeChartTexts": [
+            "Superior overall survival curve separation across arms",
+            "ORR 54% in treatment arm"
+          ],
+          "speakerNotes": "Highlight that overall survival improved by 38% across the entire population with minimal discontinuation."
+        },
+        {
+          "slideIndex": 2,
+          "title": "Regional revenue forecast scales to $1,420MM in Year 4",
+          "hasSourceFooter": true,
+          "isExternalFacing": false,
+          "shapes": [
+            {
+              "id": "s3-note",
+              "xPt": 40,
+              "yPt": 340,
+              "widthPt": 540,
+              "heightPt": 44,
+              "text": "Note: EU5 upside scenario adds USD 180 m pending HTA review.",
+              "fontFamily": "Trebuchet MS",
+              "fontSizePt": 7,
+              "fillHex": "#FF00FF",
+              "textColorHex": "#FFFFFF"
+            },
+            {
+              "id": "s3-footer",
+              "xPt": 40,
+              "yPt": 500,
+              "widthPt": 620,
+              "heightPt": 24,
+              "text": "Source: Internal Launch Model (ILLUSTRATIVE).",
+              "isFooter": true,
+              "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+              "fontSizePt": 8,
+              "textColorHex": "#475569"
+            }
+          ],
+          "tables": [
+            {
+              "id": "s3-forecast-table",
+              "cells": [
+                [
+                  "Region",
+                  "Year 2 ($M)",
+                  "Year 3 Share (%)"
+                ],
+                [
+                  "US",
+                  "412.5",
+                  "18.4%"
+                ],
+                [
+                  "EU5",
+                  "280",
+                  "14%"
+                ],
+                [
+                  "JP",
+                  "125.75",
+                  "9.25%"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "slideIndex": 3,
+          "hasSourceFooter": true,
+          "isExternalFacing": false,
+          "shapes": [
+            {
+              "id": "s4-safety-note",
+              "xPt": 40,
+              "yPt": 120,
+              "widthPt": 600,
+              "heightPt": 80,
+              "text": "TBD: Confirm final risk management plan wording with EU QPPV before AdBoard.",
+              "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+              "fontSizePt": 11,
+              "fillHex": "#F8FAFC",
+              "textColorHex": "#0F172A"
+            },
+            {
+              "id": "s4-footer",
+              "xPt": 40,
+              "yPt": 500,
+              "widthPt": 620,
+              "heightPt": 24,
+              "text": "Source: Illustrative Prescribing Information.",
+              "isFooter": true,
+              "fontFamily": "Calibri, Arial, Helvetica, sans-serif",
+              "fontSizePt": 8,
+              "textColorHex": "#475569"
+            }
+          ]
+        }
+      ]
+    },
+    "output": {
+      "findings": [
+        {
+          "id": "CONS-DASH-001-1",
+          "ruleId": "CONS-DASH-001",
+          "category": "consulting",
+          "severity": "info",
+          "slideIndex": 0,
+          "location": "title",
+          "message": "Hyphen used instead of en-dash in year range \"2026-2030\".",
+          "evidence": "2026-2030",
+          "suggestedFix": "2026–2030"
+        },
+        {
+          "id": "CONS-STICKY-001-2",
+          "ruleId": "CONS-STICKY-001",
+          "category": "consulting",
+          "severity": "warning",
+          "slideIndex": 0,
+          "location": "slide-body",
+          "shapeId": "s1-sticky",
+          "message": "Unstripped review sticky note detected on slide 1.",
+          "evidence": "DRAFT — verify EU5 peak assumption",
+          "suggestedFix": "Resolve and strip all DRAFT/TBD/CHECK DATA/MLR HOLD notes before sharing."
+        },
+        {
+          "id": "CONS-ALIGN-001-3",
+          "ruleId": "CONS-ALIGN-001",
+          "category": "consulting",
+          "severity": "warning",
+          "slideIndex": 0,
+          "location": "slide-body",
+          "shapeId": "s1-card-mid",
+          "message": "Shapes \"s1-card-left\" and \"s1-card-mid\" have a 4.0 pt top-edge misalignment.",
+          "evidence": "s1-card-left.y=130pt vs s1-card-mid.y=134pt",
+          "suggestedFix": "Snap top edges to the same grid baseline."
+        },
+        {
+          "id": "CONS-FOOTER-001-4",
+          "ruleId": "CONS-FOOTER-001",
+          "category": "consulting",
+          "severity": "warning",
+          "slideIndex": 0,
+          "location": "footer",
+          "message": "Content slide 1 is missing a source/reference footer.",
+          "suggestedFix": "Add a source line or auto-synced slide footnote block."
+        },
+        {
+          "id": "MLR-NOTES-001-5",
+          "ruleId": "MLR-NOTES-001",
+          "category": "mlr",
+          "severity": "error",
+          "slideIndex": 0,
+          "location": "speaker-notes",
+          "message": "High-risk promotional superlative \"best-in-class\" requires substantiation, removal, or MLR whitelist approval.",
+          "evidence": "best-in-class",
+          "suggestedFix": "Replace with neutral, head-to-head data-anchored wording."
+        },
+        {
+          "id": "MLR-SUP-001-6",
+          "ruleId": "MLR-SUP-001",
+          "category": "mlr",
+          "severity": "error",
+          "slideIndex": 1,
+          "location": "title",
+          "message": "High-risk promotional superlative \"superior\" requires substantiation, removal, or MLR whitelist approval.",
+          "evidence": "superior",
+          "suggestedFix": "Replace with neutral, head-to-head data-anchored wording."
+        },
+        {
+          "id": "MLR-PVAL-001-7",
+          "ruleId": "MLR-PVAL-001",
+          "category": "mlr",
+          "severity": "warning",
+          "slideIndex": 1,
+          "location": "slide-body",
+          "shapeId": "s2-efficacy-headline",
+          "message": "Invalid rounded p-value \"p=0.000\". Report thresholds as \"p < 0.001\" instead of zero.",
+          "evidence": "p=0.000",
+          "suggestedFix": "p < 0.001"
+        },
+        {
+          "id": "MLR-QUAL-001-8",
+          "ruleId": "MLR-QUAL-001",
+          "category": "mlr",
+          "severity": "warning",
+          "slideIndex": 1,
+          "location": "slide-body",
+          "shapeId": "s2-efficacy-headline",
+          "message": "Efficacy claim missing population/endpoint qualifier (e.g., ITT, interim, post hoc, exploratory, vs) and sample denominator (n=...).",
+          "evidence": "VEX-301 achieved 54% response rate (p=0.000) in pivotal cohort.",
+          "suggestedFix": "Add population/comparator qualifier and n= denominator."
+        },
+        {
+          "id": "MLR-NOTES-001-9",
+          "ruleId": "MLR-NOTES-001",
+          "category": "mlr",
+          "severity": "warning",
+          "slideIndex": 1,
+          "location": "speaker-notes",
+          "message": "Speaker notes on slide 2 contain an efficacy %/HR claim without a citation marker.",
+          "evidence": "Highlight that overall survival improved by 38% across the entire population with minimal discontinuation.",
+          "suggestedFix": "Add a reference marker (e.g., [1]) matching the slide claims catalog."
+        },
+        {
+          "id": "MLR-CHART-001-10",
+          "ruleId": "MLR-CHART-001",
+          "category": "mlr",
+          "severity": "error",
+          "slideIndex": 1,
+          "location": "native-chart",
+          "message": "High-risk promotional superlative \"Superior\" requires substantiation, removal, or MLR whitelist approval.",
+          "evidence": "Superior",
+          "suggestedFix": "Replace with neutral, head-to-head data-anchored wording."
+        },
+        {
+          "id": "MLR-CHART-001-11",
+          "ruleId": "MLR-CHART-001",
+          "category": "mlr",
+          "severity": "warning",
+          "slideIndex": 1,
+          "location": "native-chart",
+          "message": "Efficacy claim missing population/endpoint qualifier (e.g., ITT, interim, post hoc, exploratory, vs) and sample denominator (n=...).",
+          "evidence": "ORR 54% in treatment arm",
+          "suggestedFix": "Add population/comparator qualifier and n= denominator."
+        },
+        {
+          "id": "CONS-FONT-001-12",
+          "ruleId": "CONS-FONT-001",
+          "category": "consulting",
+          "severity": "warning",
+          "slideIndex": 2,
+          "location": "slide-body",
+          "shapeId": "s3-note",
+          "message": "Non-theme font \"Trebuchet MS\" used (expected Calibri, Arial, Helvetica, sans-serif).",
+          "evidence": "Trebuchet MS",
+          "suggestedFix": "Switch font family to \"Calibri, Arial, Helvetica, sans-serif\"."
+        },
+        {
+          "id": "CONS-COLOR-001-13",
+          "ruleId": "CONS-COLOR-001",
+          "category": "consulting",
+          "severity": "warning",
+          "slideIndex": 2,
+          "location": "slide-body",
+          "shapeId": "s3-note",
+          "message": "Off-palette fill color \"#FF00FF\" is not defined in theme \"pharma-global-brand\".",
+          "evidence": "#FF00FF",
+          "suggestedFix": "Map fill color to an approved theme palette or semantic token."
+        },
+        {
+          "id": "CONS-DEC-001-14",
+          "ruleId": "CONS-DEC-001",
+          "category": "consulting",
+          "severity": "warning",
+          "slideIndex": 2,
+          "location": "table",
+          "shapeId": "s3-forecast-table",
+          "message": "Table \"s3-forecast-table\" column 2 mixes decimal precision (0 vs 1 vs 2 decimals).",
+          "evidence": "412.5, 280, 125.75",
+          "suggestedFix": "Standardize decimal places across numeric cells in the column."
+        },
+        {
+          "id": "CONS-DEC-001-15",
+          "ruleId": "CONS-DEC-001",
+          "category": "consulting",
+          "severity": "warning",
+          "slideIndex": 2,
+          "location": "table",
+          "shapeId": "s3-forecast-table",
+          "message": "Table \"s3-forecast-table\" column 3 mixes decimal precision (0 vs 1 vs 2 decimals).",
+          "evidence": "18.4%, 14%, 9.25%",
+          "suggestedFix": "Standardize decimal places across numeric cells in the column."
+        },
+        {
+          "id": "CONS-TITLE-001-16",
+          "ruleId": "CONS-TITLE-001",
+          "category": "consulting",
+          "severity": "warning",
+          "slideIndex": 3,
+          "location": "title",
+          "message": "Slide 4 is missing an action title.",
+          "suggestedFix": "Add a crisp takeaway-driven action title."
+        },
+        {
+          "id": "CONS-STICKY-001-17",
+          "ruleId": "CONS-STICKY-001",
+          "category": "consulting",
+          "severity": "warning",
+          "slideIndex": 3,
+          "location": "slide-body",
+          "shapeId": "s4-safety-note",
+          "message": "Unstripped status marker \"TBD\" found in shape text.",
+          "evidence": "TBD: Confirm final risk management plan wording with EU QPPV before AdBoard.",
+          "suggestedFix": "Resolve open item and remove status marker."
+        },
+        {
+          "id": "CONS-UNIT-001-18",
+          "ruleId": "CONS-UNIT-001",
+          "category": "consulting",
+          "severity": "warning",
+          "slideIndex": 0,
+          "location": "slide-body",
+          "message": "Deck-wide unit inconsistency: mixed millions notation: \"$M\" ($1,250M) vs \"$MM\" ($1,420MM) vs \"USD m\" (USD 180 m).",
+          "evidence": "mixed millions notation: \"$M\" ($1,250M) vs \"$MM\" ($1,420MM) vs \"USD m\" (USD 180 m)",
+          "suggestedFix": "Standardize currency/percentage-point notation across all slides."
+        },
+        {
+          "id": "MLR-PVAL-001-19",
+          "ruleId": "MLR-PVAL-001",
+          "category": "mlr",
+          "severity": "warning",
+          "slideIndex": 0,
+          "location": "slide-body",
+          "message": "Inconsistent p-value formatting styles detected across deck (p:spaced, p:tight).",
+          "evidence": "p:spaced, p:tight",
+          "suggestedFix": "Standardize to lowercase spaced format (e.g., \"p < 0.001\", \"p = 0.04\")."
+        },
+        {
+          "id": "MLR-REF-001-20",
+          "ruleId": "MLR-REF-001",
+          "category": "mlr",
+          "severity": "warning",
+          "slideIndex": 0,
+          "location": "metadata",
+          "message": "Orphan reference \"ref-vex-orphan\" is in the catalog but never cited.",
+          "evidence": "Keller B, Takahashi Y (2024)",
+          "suggestedFix": "Cite this reference in a claim anchor or remove it from the catalog."
+        },
+        {
+          "id": "MLR-REF-002-21",
+          "ruleId": "MLR-REF-002",
+          "category": "mlr",
+          "severity": "error",
+          "slideIndex": 3,
+          "location": "metadata",
+          "shapeId": "s4-safety-note",
+          "message": "Citation anchor \"CLM-04\" references unknown Reference ID \"ref-missing-999\".",
+          "evidence": "ref-missing-999",
+          "suggestedFix": "Add the missing reference to the catalog or fix the anchor refId."
+        },
+        {
+          "id": "MLR-META-001-22",
+          "ruleId": "MLR-META-001",
+          "category": "mlr",
+          "severity": "warning",
+          "slideIndex": 0,
+          "location": "metadata",
+          "message": "Veeva Job Code \"VEX-US-2026-0042-ILLUST\" expires in 11 day(s) (2026-12-30).",
+          "evidence": "2026-12-30",
+          "suggestedFix": "Initiate renewal review prior to expiration date."
+        }
+      ],
+      "summary": {
+        "errors": 4,
+        "warnings": 17,
+        "infos": 1,
+        "consultingCount": 11,
+        "mlrCount": 11,
+        "passScore": 0
+      }
+    }
+  },
+  "renumberPlainTextSuperscripts": [
+    {
+      "text": "Claim [1] and [1,2] and [1-3,5].",
+      "remap": {
+        "1": 2,
+        "2": 1,
+        "3": 4,
+        "5": 3
+      },
+      "output": "Claim [2] and [1–2] and [1–4]."
+    },
+    {
+      "text": "Caret ^1 and ^{1,3} swap.",
+      "remap": {
+        "1": 3,
+        "3": 1
+      },
+      "output": "Caret ^3 and ^{1,3} swap."
+    },
+    {
+      "text": "Unicode ¹ and ¹–³ and ¹,².",
+      "remap": {
+        "1": 2,
+        "2": 3,
+        "3": 1
+      },
+      "output": "Unicode ² and ¹–³ and ²–³."
+    }
+  ]
+}

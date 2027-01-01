@@ -1,0 +1,10 @@
+{
+  "id": "grouped-columns",
+  "name": "Grouped Columns",
+  "group": "Numbers",
+  "words": "chart clustered compare",
+  "title": "The US stays the largest market",
+  "pieces": [
+    {"piece": "chart", "chart": "clustered_column", "at": [44, 140, 872, 346], "heading": "Revenue, $M", "data": [["$M", "FY25", "FY26E", "FY27E"], ["US", "360", "430", "510"], ["Europe", "250", "310", "400"], ["Japan", "85", "95", "120"]]}
+  ]
+}

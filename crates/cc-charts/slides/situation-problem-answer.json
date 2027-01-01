@@ -1,0 +1,12 @@
+{
+  "id": "situation-problem-answer",
+  "name": "Situation, Problem, Answer",
+  "group": "Structure",
+  "words": "story storyline",
+  "title": "Why we need a new plan, and what it is",
+  "pieces": [
+    {"piece": "card", "at": [44, 254, 280, 232], "text": "Situation\rOur market grows by a fifth a year.\rWe have held our share so far.\r\rWhat works: service and long contracts.\rWhat we have: two strong teams."},
+    {"piece": "card", "at": [340, 198, 280, 288], "text": "Problem\rTwo new rivals sell at a lower price.\rOur largest customers have started to compare.\r\rAt risk: a third of our revenue.\rHow soon: within two years.\rA price cut alone does not help."},
+    {"piece": "takeaway_box", "at": [636, 140, 280, 346], "text": "Answer\r\rCut delivery time by half and keep our price.\r\rThe rest of this deck shows how."}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "table-with-numbers",
+  "name": "Table with Numbers",
+  "group": "Numbers",
+  "words": "figures finance profit loss years",
+  "title": "Profit grows faster than revenue",
+  "pieces": [
+    {"piece": "table", "at": [44, 140, 872, 310], "columns": [1.8, 1, 1, 1, 1], "texts": ["$M", "FY24", "FY25", "FY26E", "FY27E", "Revenue", "400", "460", "540", "640", "Cost", "340", "380", "430", "490", "Profit", "60", "80", "110", "150", "Margin", "15%", "17%", "20%", "23%"]},
+    {"piece": "heading", "at": [44, 458, 872, 24], "text": "Since FY24 profit is up 2.5 times, revenue 1.6 times"}
+  ]
+}

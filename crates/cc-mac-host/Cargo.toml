@@ -1,0 +1,23 @@
+[package]
+name = "cc-mac-host"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "macOS in-process native PowerPoint host library for ConsultingCraft."
+
+[lib]
+name = "cc_host"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+cc-charts = { path = "../cc-charts" }
+cc-core = { path = "../cc-core" }
+cc-datasheet = { path = "../cc-datasheet" }
+cc-office-com = { path = "../cc-office-com" }
+cc-ooxml = { path = "../cc-ooxml" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+# Already in the build; the damaged-file test packs decks with it.
+zip = { workspace = true }

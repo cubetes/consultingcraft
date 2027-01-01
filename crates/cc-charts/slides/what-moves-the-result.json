@@ -1,0 +1,11 @@
+{
+  "id": "what-moves-the-result",
+  "name": "What Moves the Result",
+  "group": "Decide",
+  "words": "sensitivity tornado drivers",
+  "title": "Price moves the profit most",
+  "pieces": [
+    {"piece": "chart", "at": [44, 140, 573.3333333333334, 346], "chart": "stacked_bar", "heading": "Change in profit, $M", "data": [["$M", "Price", "Volume", "Materials", "Wages", "Rent"], ["10% lower", "-34", "-22", "17", "9", "5"], ["10% higher", "34", "22", "-17", "-9", "-5"]]},
+    {"piece": "takeaway_column", "at": [641.3333333333334, 140, 274.6666666666667, 346], "text": "$34M\rmore or less profit if the price moves by 10%\rVolume\t±$22M\rMaterials\t±$17M\rWages\t±$9M"}
+  ]
+}

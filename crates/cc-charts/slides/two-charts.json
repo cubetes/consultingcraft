@@ -1,0 +1,11 @@
+{
+  "id": "two-charts",
+  "name": "Two Charts",
+  "group": "Numbers",
+  "words": "chart side by side",
+  "title": "The title says the conclusion in one sentence",
+  "pieces": [
+    {"piece": "chart", "chart": "stacked_column", "at": [44, 140, 424, 346], "heading": "What the first chart shows, $M"},
+    {"piece": "chart", "chart": "stacked_column", "at": [492, 140, 424, 346], "heading": "What the second chart shows, $M"}
+  ]
+}

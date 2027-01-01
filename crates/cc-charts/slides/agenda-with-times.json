@@ -1,0 +1,10 @@
+{
+  "id": "agenda-with-times",
+  "name": "Agenda with Times",
+  "group": "Start & End",
+  "words": "contents meeting schedule opening",
+  "title": "Today we decide whether to start the pilot",
+  "pieces": [
+    {"piece": "table", "at": [44, 140, 872, 346], "columns": [1.2, 2.8, 1.4, 1.8], "texts": ["Time", "Topic", "Led by", "What we want", "09:00", "Where we stand", "Alex Berger", "One shared picture", "09:15", "Three ways into the market", "Sam Okoro", "Questions and doubts", "10:00", "Money and timing", "Kim Larsen", "Agree on the numbers", "10:30", "Decision and next steps", "Alex Berger", "A yes or a no"]}
+  ]
+}

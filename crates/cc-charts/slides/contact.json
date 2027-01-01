@@ -1,0 +1,12 @@
+{
+  "id": "contact",
+  "name": "Contact",
+  "group": "Start & End",
+  "words": "end people address",
+  "title": "We are happy to talk",
+  "pieces": [
+    {"piece": "takeaway_box", "at": [44, 140, 420, 346], "text": "Talk to us\r\rhello@example.com\r+1 555 010 0100\rwww.example.com\r\rStreet and number\rPostcode and city"},
+    {"piece": "row", "at": [476, 140, 440, 167], "text": "Alex Berger, project lead\ralex.berger@example.com  ·  +1 555 010 0101"},
+    {"piece": "row", "at": [476, 319, 440, 167], "text": "Sam Okoro, sales\rsam.okoro@example.com  ·  +1 555 010 0102"}
+  ]
+}

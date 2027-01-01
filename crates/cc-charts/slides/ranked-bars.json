@@ -1,0 +1,10 @@
+{
+  "id": "ranked-bars",
+  "name": "Ranked Bars",
+  "group": "Numbers",
+  "words": "chart bars order",
+  "title": "Market and price matter most",
+  "pieces": [
+    {"piece": "chart", "chart": "clustered_bar", "at": [44, 140, 872, 346], "heading": "Importance, points out of 100", "data": [["", "Market", "Price", "Speed", "Service", "Brand", "Range"], ["", "88", "80", "66", "52", "45", "31"]]}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lines-with-takeaway",
+  "name": "Lines with Takeaway",
+  "group": "Numbers",
+  "words": "chart trend",
+  "title": "Prices rise in the US only",
+  "pieces": [
+    {"piece": "chart", "chart": "line", "at": [44, 140, 573.3333333333334, 346], "heading": "Price per unit, $", "data": [["", "FY24", "FY25", "FY26E", "FY27E"], ["US", "40", "50", "62", "76"], ["Europe", "30", "31", "30", "31"], ["Japan", "20", "20", "19", "19"]]},
+    {"piece": "takeaway_column", "at": [641.3333333333334, 140, 274.6666666666667, 346], "text": "+90%\rin the US since FY24\rUS\t+90%\rEurope\t+3%\rJapan\t−5%"}
+  ]
+}

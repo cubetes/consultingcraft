@@ -1,0 +1,12 @@
+{
+  "id": "status-report",
+  "name": "Status Report",
+  "group": "Plan",
+  "words": "progress update traffic light weekly",
+  "title": "Two of four workstreams are on track",
+  "pieces": [
+    {"piece": "diagram", "at": [44, 140, 872, 272], "family": "meters", "choices": {"colors": 1}, "words": {"low": "50", "high": "75"}, "rows": [{"cells": ["Market", "80%", "On track\n20 interviews done"]}, {"cells": ["Supply", "60%", "At risk\nA partner starts late"]}, {"cells": ["Systems", "90%", "On track\nOrder system is set up"]}, {"cells": ["Team", "30%", "Late\nOnly the lead is hired"]}]},
+    {"piece": "heading", "at": [44, 420, 872, 22], "text": "Tasks of this quarter done  ·  on track from 75%, late below 50%"},
+    {"piece": "takeaway_box", "at": [44, 454, 872, 32], "text": "Help needed: a decision on the partner’s start date by 12 March"}
+  ]
+}

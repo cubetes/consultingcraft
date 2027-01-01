@@ -1,0 +1,1164 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="CC_OnRibbonLoad">
+  <commands>
+    <command idMso="ObjectBringForward" onAction="CC_OnCommandRepurpose"/>
+    <command idMso="ObjectSendBackward" onAction="CC_OnCommandRepurpose"/>
+    <command idMso="ObjectBringToFront" onAction="CC_OnCommandRepurpose"/>
+    <command idMso="ObjectSendToBack" onAction="CC_OnCommandRepurpose"/>
+    <command idMso="ObjectsAlignLeftSmart" onAction="CC_OnCommandRepurpose"/>
+    <command idMso="ObjectsAlignCenterHorizontalSmart" onAction="CC_OnCommandRepurpose"/>
+    <command idMso="ObjectsAlignRightSmart" onAction="CC_OnCommandRepurpose"/>
+    <command idMso="ObjectsAlignTopSmart" onAction="CC_OnCommandRepurpose"/>
+    <command idMso="ObjectsAlignMiddleVerticalSmart" onAction="CC_OnCommandRepurpose"/>
+    <command idMso="ObjectsAlignBottomSmart" onAction="CC_OnCommandRepurpose"/>
+    <command idMso="AlignDistributeHorizontally" onAction="CC_OnCommandRepurpose"/>
+    <command idMso="AlignDistributeVertically" onAction="CC_OnCommandRepurpose"/>
+  </commands>
+  <ribbon startFromScratch="false">
+    <tabs>
+      <tab idMso="TabInsert">
+        <group id="ccGrpInsertMain" label="ConsultingCraft" insertAfterMso="GroupInsertIllustrations">
+          <menu id="ccMenuCharts"
+                label="Charts"
+                size="large"
+                image="ccIconCharts"
+                screentip="Insert ConsultingCraft Chart"
+                supertip="Insert a native ConsultingCraft chart backed by an editable Formula Datasheet.">
+            <button id="ccMenuChartStackedCol" label="Stacked Column" image="ccIconChartStackedCol" onAction="CC_OnRibbonAction" screentip="Stacked Column" supertip="Columns split into parts, with totals on top."/>
+            <button id="ccMenuChartStackedBar" label="Stacked Bar" image="ccIconChartStackedBar" onAction="CC_OnRibbonAction" screentip="Stacked Bar" supertip="Bars split into parts, with totals at the end."/>
+            <button id="ccMenuChartStacked100Col" label="100% Stacked Column" image="ccIconChartStacked100Col" onAction="CC_OnRibbonAction" screentip="100% Stacked Column" supertip="Shares of a whole. Rounded labels always add up to 100%."/>
+            <button id="ccMenuChartStacked100Bar" label="100% Stacked Bar" image="ccIconChartStacked100Bar" onAction="CC_OnRibbonAction" screentip="100% Stacked Bar" supertip="Shares of a whole. Rounded labels always add up to 100%."/>
+            <menuSeparator id="ccSepChartsInsert"/>
+            <button id="ccMenuChartClusteredCol" label="Clustered Column" image="ccIconChartClusteredCol" onAction="CC_OnRibbonAction" screentip="Clustered Column" supertip="Series side by side for each category."/>
+            <button id="ccMenuChartClusteredBar" label="Clustered Bar" image="ccIconChartClusteredBar" onAction="CC_OnRibbonAction" screentip="Clustered Bar" supertip="Series side by side for each category, as bars."/>
+            <button id="ccMenuChartLine" label="Line" image="ccIconChartLine" onAction="CC_OnRibbonAction" screentip="Line" supertip="A trend over time."/>
+            <button id="ccMenuChartLineCombo" label="Line / Combo" image="ccIconChartLineCombo" onAction="CC_OnRibbonAction" screentip="Line / Combo" supertip="Columns with a line on the same axis."/>
+            <button id="ccMenuChartArea" label="Area" image="ccIconChartArea" onAction="CC_OnRibbonAction" screentip="Area: Filled Series Stacked Over Time" supertip="Stacked filled areas showing how parts and the total change."/>
+            <menuSeparator id="ccSepChartsMoreInsert"/>
+            <button id="ccMenuChartWaterfall" label="Waterfall" image="ccIconChartWaterfall" onAction="CC_OnRibbonAction" screentip="Waterfall: Steps Up and Down Between Totals" supertip="Shows how one total turns into the next, step by step."/>
+            <button id="ccMenuChartMekko" label="Marimekko" image="ccIconChartMekko" onAction="CC_OnRibbonAction" screentip="Marimekko: Column Width Shows Size" supertip="Columns split into parts, as wide as their share of the whole."/>
+            <button id="ccMenuChartPie" label="Pie" image="ccIconChartPie" onAction="CC_OnRibbonAction" screentip="Pie: Shares of One Whole" supertip="A few parts of one total. Rounded labels always add up to 100%."/>
+            <button id="ccMenuChartDoughnut" label="Doughnut" image="ccIconChartDoughnut" onAction="CC_OnRibbonAction" screentip="Doughnut: Shares Around Their Total" supertip="A pie with the total in the middle."/>
+            <button id="ccMenuChartScatter" label="Scatter" image="ccIconChartScatter" onAction="CC_OnRibbonAction" screentip="Scatter: Two Numbers per Point" supertip="Columns of the sheet: name, x, y and group. Labels keep clear of each other."/>
+            <button id="ccMenuChartBubble" label="Bubble" image="ccIconChartBubble" onAction="CC_OnRibbonAction" screentip="Bubble: Three Numbers per Point" supertip="Columns of the sheet: name, x, y, size and group. The size is the area of the bubble."/>
+            <button id="ccMenuChartGantt" label="Gantt" image="ccIconChartGantt" onAction="CC_OnRibbonAction" screentip="Gantt: Project Plan on a Calendar" supertip="One row of the sheet for each bar, milestone, bracket or band. Dates look like 2026-04-01."/>
+            <button id="ccMenuChartForest" label="Forest Plot" image="ccIconChartForest" onAction="CC_OnRibbonAction" screentip="Forest Plot: Hazard Ratios by Subgroup" supertip="One row of the sheet for each subgroup: events, patients, the hazard ratio and its interval."/>
+            <button id="ccMenuChartKm" label="Kaplan-Meier" image="ccIconChartKm" onAction="CC_OnRibbonAction" screentip="Kaplan-Meier: Survival Curves" supertip="Time and share alive for each treatment group, with the numbers at risk and the censored patients."/>
+            <button id="ccMenuChartMap" label="Map…" image="ccIconChartMap" onAction="CC_OnRibbonAction" screentip="Map: Countries or Regions by a Number" supertip="Colors areas by their numbers, shows them as tiles, or makes them as large as their numbers."/>
+            <menuSeparator id="ccSepChartsDecorInsert"/>
+            <button id="ccMenuHighlight" getEnabled="CC_GetEnabled" label="Highlight" image="ccIconHighlight" onAction="CC_OnRibbonAction" screentip="Highlight One Series of a Chart" supertip="Makes the selected series stand out and turns the rest grey. Click again for its column, and once more to take it away."/>
+            <menu id="ccMenuDecor"
+                  label="Add to Chart"
+                  getEnabled="CC_GetEnabled"
+                  screentip="Add to Chart: Arrows, Lines and Brackets"
+                  supertip="Add growth, difference and grouping marks to the selected chart.">
+              <button id="ccMenuDecoCagr" getEnabled="CC_GetEnabled" label="Growth Arrow (CAGR)" image="ccIconDecoCagr" onAction="CC_OnRibbonAction" screentip="Growth Arrow (CAGR) on the Selected Chart" supertip="Show the average yearly growth between two columns."/>
+              <button id="ccMenuDecoDiff" getEnabled="CC_GetEnabled" label="Difference Arrow" image="ccIconDecoDiff" onAction="CC_OnRibbonAction" screentip="Difference Arrow on the Selected Chart" supertip="Show the change between two totals."/>
+              <button id="ccMenuDecoSeriesDiff" getEnabled="CC_GetEnabled" label="Series Difference" image="ccIconDecoSeriesDiff" onAction="CC_OnRibbonAction" screentip="Series Difference on the Selected Chart" supertip="Show the change of one series between two categories."/>
+              <button id="ccMenuDecoValueLine" getEnabled="CC_GetEnabled" label="Value Line" image="ccIconDecoValueLine" onAction="CC_OnRibbonAction" screentip="Value Line: A Target or Average Across the Chart" supertip="Add a horizontal line at a value you can drag."/>
+              <button id="ccMenuDecoBracket" getEnabled="CC_GetEnabled" label="Category Bracket" image="ccIconDecoBracket" onAction="CC_OnRibbonAction" screentip="Category Bracket: Group Columns Under One Total" supertip="Span a bracket over several categories and show their sum."/>
+              <button id="ccMenuDecoSeriesBracket" getEnabled="CC_GetEnabled" label="Series Bracket" image="ccIconDecoSeriesBracket" onAction="CC_OnRibbonAction" screentip="Series Bracket: Group Series Under One Total" supertip="Span a bracket over several parts of a column and show their sum."/>
+              <button id="ccMenuDecoAxisBreak" getEnabled="CC_GetEnabled" label="Axis Break" image="ccIconDecoAxisBreak" onAction="CC_OnRibbonAction" screentip="Axis Break: Shorten Very Tall Columns" supertip="Cut the value axis so that small values stay readable."/>
+            </menu>
+            <menu id="ccMenuAxes" label="Axes and Legend" getEnabled="CC_GetEnabled" screentip="Axes and Legend of a Chart" supertip="Show or hide the value axis and the legend, set the ends of the scale, and give charts one scale.">
+              <toggleButton id="ccMenuAxisValue" getEnabled="CC_GetEnabled" getPressed="CC_GetPressed" label="Value Axis" image="ccIconAxisValue" onAction="CC_OnRibbonToggle" screentip="Value Axis of the Selected Chart" supertip="Show or hide the axis with the numbers."/>
+              <toggleButton id="ccMenuAxisLegend" getEnabled="CC_GetEnabled" getPressed="CC_GetPressed" label="Legend" image="ccIconAxisLegend" onAction="CC_OnRibbonToggle" screentip="Legend of the Selected Chart" supertip="Show or hide the names and colors beside the chart."/>
+              <menuSeparator id="ccSepAxisScale"/>
+              <button id="ccMenuAxisLargest" getEnabled="CC_GetEnabled" label="Largest Value…" onAction="CC_OnRibbonAction" screentip="Largest Value of the Scale" supertip="Type where the scale of the selected chart ends."/>
+              <button id="ccMenuAxisSmallest" getEnabled="CC_GetEnabled" label="Smallest Value…" onAction="CC_OnRibbonAction" screentip="Smallest Value of the Scale" supertip="Type where the scale of the selected chart starts."/>
+              <button id="ccMenuAxisStep" getEnabled="CC_GetEnabled" label="Step…" onAction="CC_OnRibbonAction" screentip="Step Between Two Numbers" supertip="Type how far the numbers of the axis are apart."/>
+              <button id="ccMenuAxisAutomatic" getEnabled="CC_GetEnabled" label="Automatic Scale" onAction="CC_OnRibbonAction" screentip="Work the Scale Out Again" supertip="The scale follows the numbers of the chart again."/>
+              <button id="ccMenuAxisSameScale" getEnabled="CC_GetEnabled" label="Same Scale" image="ccIconAxisSameScale" onAction="CC_OnRibbonAction" screentip="One Scale for the Selected Charts" supertip="Select two charts or more on a slide, so that the same height means the same number. They keep it when their numbers change."/>
+              <menuSeparator id="ccSepAxisUnit"/>
+              <menu id="ccMenuUnit" label="Numbers in" getEnabled="CC_GetEnabled" screentip="Numbers in Thousands or Millions" supertip="Show the numbers of the chart divided. The sheet keeps them in full.">
+                <button id="ccMenuAxisUnit0" getEnabled="CC_GetEnabled" label="Full" onAction="CC_OnRibbonAction" screentip="Numbers in Full" supertip="Every digit as it is in the sheet."/>
+                <button id="ccMenuAxisUnit1" getEnabled="CC_GetEnabled" label="Tens" onAction="CC_OnRibbonAction" screentip="Numbers in Tens" supertip="The numbers divided by ten."/>
+                <button id="ccMenuAxisUnit2" getEnabled="CC_GetEnabled" label="Hundreds" onAction="CC_OnRibbonAction" screentip="Numbers in Hundreds" supertip="The numbers divided by a hundred."/>
+                <button id="ccMenuAxisUnit3" getEnabled="CC_GetEnabled" label="Thousands" onAction="CC_OnRibbonAction" screentip="Numbers in Thousands" supertip="The numbers divided by a thousand."/>
+                <button id="ccMenuAxisUnit6" getEnabled="CC_GetEnabled" label="Millions" onAction="CC_OnRibbonAction" screentip="Numbers in Millions" supertip="The numbers divided by a million."/>
+              </menu>
+            </menu>
+            <menuSeparator id="ccSepChartsThinkCell" title="think-cell charts"/>
+            <menu id="ccMenuConvert" label="Convert to ConsultingCraft" screentip="Convert think-cell Charts" supertip="Draws think-cell charts again as charts of ConsultingCraft. The originals are kept.">
+              <button id="ccMenuConvertChart" getEnabled="CC_GetEnabled" label="Selected Chart" onAction="CC_OnRibbonAction" screentip="Convert the Selected think-cell Chart" supertip="The original stays on a copy of the slide."/>
+              <button id="ccMenuConvertSlide" label="This Slide" onAction="CC_OnRibbonAction" screentip="Convert the think-cell Charts of This Slide" supertip="The originals stay on a copy of the slide."/>
+              <button id="ccMenuConvertDeck" label="Whole Deck…" onAction="CC_OnRibbonAction" screentip="Convert the think-cell Charts of the Whole Deck" supertip="Converts into a new file. This one is not touched."/>
+            </menu>
+          </menu>
+          <menu id="ccMenuDiagrams"
+                label="Diagrams"
+                size="large"
+                image="ccIconDiagrams"
+                screentip="Diagrams With a List You Can Edit"
+                supertip="Insert a wheel, a route, a hub and more. Change its list in a panel, and the diagram is drawn again.">
+            <button id="ccMenuDiagramWheel" label="Wheel" image="ccIconDiagramWheel" onAction="CC_OnRibbonAction" screentip="Wheel: Parts Around a Middle" supertip="Parts around a middle, in one ring or more. Change the list in the panel, and the wheel is drawn again."/>
+            <button id="ccMenuDiagramLoop" label="Loop" image="ccIconDiagramLoop" onAction="CC_OnRibbonAction" screentip="Loop: Steps That Come Round" supertip="Steps that begin again, with a way in and a way out. Change the list in the panel, and the loop is drawn again."/>
+            <button id="ccMenuDiagramHub" label="Hub" image="ccIconDiagramHub" onAction="CC_OnRibbonAction" screentip="Hub: Parts Joined to a Middle" supertip="Parts around a middle and joined to it, as circles, hexagons or arrows. Change the list in the panel, and the hub is drawn again."/>
+            <button id="ccMenuDiagramCogs" label="Cogs" image="ccIconDiagramCogs" onAction="CC_OnRibbonAction" screentip="Cogs: Parts That Drive Each Other" supertip="A chain of cogs that turn each other. Change the list in the panel, and the cogs are drawn again."/>
+            <button id="ccMenuDiagramRoute" label="Route" image="ccIconDiagramRoute" onAction="CC_OnRibbonAction" screentip="Route: Stops on a Line" supertip="Stops with their dates on a line, evenly or at their real distance, and a fork into two ways. Change the list in the panel, and the route is drawn again."/>
+            <button id="ccMenuDiagramStreams" label="Streams" image="ccIconDiagramStreams" onAction="CC_OnRibbonAction" screentip="Streams: Merge or Narrow" supertip="Bands that merge into one arrow, or one band that narrows from stage to stage. Change the list in the panel, and the streams are drawn again."/>
+            <button id="ccMenuDiagramCards" label="Cards" image="ccIconDiagramCards" onAction="CC_OnRibbonAction" screentip="Cards: Parts Next to Each Other" supertip="Numbered cards side by side or below each other. Change the list in the panel, and the cards are drawn again."/>
+            <button id="ccMenuDiagramRibbons" label="Ribbons" image="ccIconDiagramRibbons" onAction="CC_OnRibbonAction" screentip="Ribbons: Bands With Texts Beside" supertip="Bands with a folded end, each with a text beside it. Change the list in the panel, and the ribbons are drawn again."/>
+            <button id="ccMenuDiagramBoard" label="Board" image="ccIconDiagramBoard" onAction="CC_OnRibbonAction" screentip="Board: Priorities Side by Side" supertip="An objective on top and a column for each priority, with what is done and how it is measured. Change the list in the panel, and the board is drawn again."/>
+            <button id="ccMenuDiagramLayers" label="Layers" image="ccIconDiagramLayers" onAction="CC_OnRibbonAction" screentip="Layers: What Builds on What" supertip="Layers that lie on each other, each with its boxes, as a pyramid or as bands. Change the list in the panel, and the layers are drawn again."/>
+            <button id="ccMenuDiagramCluster" label="Honeycomb" image="ccIconDiagramCluster" onAction="CC_OnRibbonAction" screentip="Honeycomb: Parts That Touch" supertip="Hexagons that touch, in groups if you like. Change the list in the panel, and the honeycomb is drawn again."/>
+            <button id="ccMenuDiagramJigsaw" label="Jigsaw" image="ccIconDiagramJigsaw" onAction="CC_OnRibbonAction" screentip="Jigsaw: Pieces That Fit Together" supertip="Pieces that only work together, one of them pulled out if you like. Change the list in the panel, and the jigsaw is drawn again."/>
+            <button id="ccMenuDiagramOverlaps" label="Overlaps" image="ccIconDiagramOverlaps" onAction="CC_OnRibbonAction" screentip="Overlaps: Circles That Share" supertip="Two to four circles, with a text in every overlap. Change the list in the panel, and the circles are drawn again."/>
+            <button id="ccMenuDiagramMeters" label="Meters" image="ccIconDiagramMeters" onAction="CC_OnRibbonAction" screentip="Meters: Values at a Glance" supertip="One to six values as a gauge, a ring or a bar. Change the list in the panel, and the meters are drawn again."/>
+          </menu>
+          <menu id="ccMenuSlides"
+                label="Slide Layouts"
+                size="large"
+                image="ccIconSlides"
+                screentip="New Slide with a Ready-Made Layout"
+                supertip="Add a slide with title, content and source in their places, in the theme of the deck.">
+            <button id="ccMenuTitleSlide" label="Title Slide" image="ccIconSlideTitle" onAction="CC_OnRibbonAction" screentip="Title Slide" supertip="The first slide of the deck. The title you type there shows up in the trackers and wherever else the presentation title is used."/>
+            <button id="ccMenuAgenda" label="Agenda" image="ccIconAgendaSmall" onAction="CC_OnRibbonAction" screentip="Agenda of the Meeting" supertip="Add a slide with the agenda. It follows your sections and their pages."/>
+            <button id="ccMenuNewSection" label="Section Slide" image="ccIconSectionChapter" onAction="CC_OnRibbonAction" screentip="New Section Slide" supertip="Add a slide that opens a new section after this one, in the theme of the deck."/>
+            <menuSeparator id="ccSepMenuSlides"/>
+            <button id="ccMenuSlideTable" label="Table" image="ccIconSlideTable" onAction="CC_OnRibbonAction" screentip="New Slide: Table" supertip="A new slide with a table of topics, ready to fill in."/>
+            <button id="ccMenuSlideChart" label="One Chart" image="ccIconSlideChart" onAction="CC_OnRibbonAction" screentip="New Slide: One Chart" supertip="A new slide with a title and one large chart."/>
+            <button id="ccMenuSlideChartTakeaway" label="Chart and Takeaway" image="ccIconSlideChartTakeaway" onAction="CC_OnRibbonAction" screentip="New Slide: Chart and Takeaway" supertip="A new slide with a chart, and the main number beside it."/>
+            <button id="ccMenuSlideTwoColumns" label="Two Columns" image="ccIconSlideTwoColumns" onAction="CC_OnRibbonAction" screentip="New Slide: Two Columns" supertip="A new slide with two text boxes side by side."/>
+            <button id="ccMenuSlideThreeColumns" label="Three Columns" image="ccIconSlideThreeColumns" onAction="CC_OnRibbonAction" screentip="New Slide: Three Columns" supertip="A new slide with three text boxes side by side."/>
+            <button id="ccMenuSlideTwoCharts" label="Two Charts" image="ccIconSlideTwoCharts" onAction="CC_OnRibbonAction" screentip="New Slide: Two Charts" supertip="A new slide with two charts side by side."/>
+            <button id="ccMenuSlideFourCharts" label="Four Charts" image="ccIconSlideFourCharts" onAction="CC_OnRibbonAction" screentip="New Slide: Four Charts" supertip="A new slide with four small charts."/>
+            <button id="ccMenuSlideFromTo" label="From – To" image="ccIconSlideFromTo" onAction="CC_OnRibbonAction" screentip="New Slide: From – To" supertip="A new slide that shows how things are today and how they should be."/>
+            <button id="ccMenuSlideSummary" label="Summary" image="ccIconSlideSummary" onAction="CC_OnRibbonAction" screentip="New Slide: Summary" supertip="A new slide with your three main points, each with a line of proof."/>
+            <menuSeparator id="ccSepMenuAllLayouts"/>
+            <button id="ccMenuAllLayouts" label="All Layouts…" image="ccIconLibrary" onAction="CC_OnRibbonAction" screentip="All Layouts" supertip="Open the Library with every ready-made slide."/>
+          </menu>
+          <menu id="ccMenuParts"
+                label="Slide Parts"
+                size="large"
+                image="ccIconParts"
+                screentip="Slide Parts: Title, Takeaway, Source"
+                supertip="Add what a consulting slide has around its charts, in the theme of the deck.">
+            <button id="ccMenuPartTitle" label="Title" image="ccIconPartTitle" onAction="CC_OnRibbonAction" screentip="Title in the Style of the Deck" supertip="The title of the slide, set as the chart style wants it: its font, its place and the line under it."/>
+            <button id="ccMenuPartSubtitle" label="Second Line" image="ccIconPartSubtitle" onAction="CC_OnRibbonAction" screentip="Second Line Under the Title" supertip="A short line under the title that says what the slide shows."/>
+            <button id="ccMenuPartTracker" label="Tracker" image="ccIconPartTracker" onAction="CC_OnRibbonAction" screentip="Tracker: Where We Are in the Deck" supertip="A small line above the title. It follows the chapter or section of the slide."/>
+            <button id="ccMenuPartSticker" label="Sticker" image="ccIconPartSticker" onAction="CC_OnRibbonAction" screentip="Sticker: Preliminary, for Discussion" supertip="A small mark in the top corner. Type over it."/>
+            <button id="ccMenuPartHeading" label="Heading" image="ccIconPartHeading" onAction="CC_OnRibbonAction" screentip="Heading Above a Chart" supertip="What is measured and in which unit. Select a chart first to put it right above."/>
+            <button id="ccMenuPartCallout" label="Callout" image="ccIconPartCallout" onAction="CC_OnRibbonAction" screentip="Callout with a Pointer" supertip="A note that points at something. Drag the yellow handle to move the pointer."/>
+            <button id="ccMenuPartMarker" label="Number Circle" image="ccIconPartMarker" onAction="CC_OnRibbonAction" screentip="Number Circle" supertip="A small numbered circle, to point from your text to a spot on the slide."/>
+            <button id="ccMenuPartFrame" label="Frame" image="ccIconPartFrame" onAction="CC_OnRibbonAction" screentip="Frame Around What Matters" supertip="A dashed frame. Select something first to put the frame around it."/>
+            <button id="ccMenuPartOval" label="Oval" image="ccIconPartOval" onAction="CC_OnRibbonAction" screentip="Oval Around What Matters" supertip="A dashed oval. Select something first to circle it."/>
+            <button id="ccMenuPartTakeawayBox" label="Takeaway Box" image="ccIconPartTakeawayBox" onAction="CC_OnRibbonAction" screentip="Takeaway Box Under the Content" supertip="One sentence across the slide: what the reader should remember."/>
+            <button id="ccMenuPartTakeawayColumn" label="Takeaway Column" image="ccIconPartTakeawayColumn" onAction="CC_OnRibbonAction" screentip="Takeaway Column at the Right" supertip="A heading with points beside the content."/>
+            <button id="ccMenuPartSource" label="Source and Notes" image="ccIconPartSource" onAction="CC_OnRibbonAction" screentip="Source and Notes at the Bottom" supertip="Where the numbers come from, in small print."/>
+          </menu>
+        </group>
+      </tab>
+      <!-- Everything needed to format a slide in one place, laid out like the picture the user picked (M18). It has to fit
+           a screen of 1,440 points. Controls that also exist on other tabs are here on purpose. -->
+      <tab id="ccTabMain" label="ConsultingCraft" insertAfterMso="TabInsert">
+        <group id="ccGrpStructure" label="Structure">
+          <control idMso="SlideNewGallery" size="normal" showLabel="false"/>
+          <control idMso="Paste" size="normal" showLabel="false"/>
+          <control idMso="FormatPainter" size="normal" showLabel="false"/>
+          <splitButton id="ccSplitAgenda" size="large">
+            <button id="ccBtnAgenda"
+                    label="Agenda and Sections"
+                    image="ccIconAgenda"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Agenda of the Meeting"
+                    supertip="Add a slide with all sections of the deck and their page numbers. It follows when you move, rename, add or delete a section. The arrow opens a new section."/>
+            <menu id="ccMenuSection" label="Agenda and Sections" screentip="Agenda and Section Slides" supertip="Add the agenda, open a section or a sub-section, or change the level of the one that starts on this slide.">
+              <button id="ccBtnAgendaSlide" label="Agenda" image="ccIconAgendaSmall" onAction="CC_OnRibbonAction" screentip="Agenda of the Meeting" supertip="Add a slide with all sections of the deck and their page numbers. It follows when you move, rename, add or delete a section."/>
+              <menuSeparator id="ccSepAgenda"/>
+              <button id="ccBtnSectionChapter" label="New Section" image="ccIconSectionChapter" onAction="CC_OnRibbonAction" screentip="New Section" supertip="Add a slide that opens a new section after this one."/>
+              <button id="ccBtnSectionSub" label="New Sub-section" image="ccIconSectionSub" onAction="CC_OnRibbonAction" screentip="New Sub-section" supertip="Add a slide that opens a part of the current section. It looks quieter than a section slide."/>
+              <menuSeparator id="ccSepSection"/>
+              <button id="ccBtnSectionUp" label="Make Section" onAction="CC_OnRibbonAction" getEnabled="CC_GetEnabled" screentip="Make Section" supertip="Make this slide open a section. Its title becomes the name. A sub-section slide becomes a section slide."/>
+              <button id="ccBtnSectionDown" label="Make Sub-section" onAction="CC_OnRibbonAction" getEnabled="CC_GetEnabled" screentip="Make Sub-section" supertip="Make this slide open a sub-section. Its title becomes the name. A section slide becomes a sub-section slide."/>
+              <menuSeparator id="ccSepStoryline"/>
+              <button id="ccBtnStoryline" label="Storyline…" onAction="CC_OnRibbonAction" screentip="Storyline" supertip="Write the story of the deck first, one sentence for each slide. Then make the slides, with a section slide before each part."/>
+            </menu>
+          </splitButton>
+          <button id="ccBtnLibrary"
+                  label="Library ▾"
+                  size="large"
+                  image="ccIconLibrary"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Library"
+                  supertip="Add a slide with a ready-made layout, or open the slides and icons of the Library."/>
+          <menu id="ccMenuTabParts"
+                label="Slide Parts"
+                size="large"
+                image="ccIconParts"
+                screentip="Slide Parts: Title, Takeaway, Source"
+                supertip="Add what a consulting slide has around its charts, in the theme of the deck.">
+            <button id="ccBtnPartTitle" label="Title" image="ccIconPartTitle" onAction="CC_OnRibbonAction" screentip="Title in the Style of the Deck" supertip="The title of the slide, set as the chart style wants it: its font, its place and the line under it."/>
+            <button id="ccBtnPartSubtitle" label="Second Line" image="ccIconPartSubtitle" onAction="CC_OnRibbonAction" screentip="Second Line Under the Title" supertip="A short line under the title that says what the slide shows."/>
+            <button id="ccBtnPartTracker" label="Tracker" image="ccIconPartTracker" onAction="CC_OnRibbonAction" screentip="Tracker: Where We Are in the Deck" supertip="A small line above the title. It follows the chapter or section of the slide."/>
+            <button id="ccBtnPartSticker" label="Sticker" image="ccIconPartSticker" onAction="CC_OnRibbonAction" screentip="Sticker: Preliminary, for Discussion" supertip="A small mark in the top corner. Type over it."/>
+            <button id="ccBtnPartHeading" label="Heading" image="ccIconPartHeading" onAction="CC_OnRibbonAction" screentip="Heading Above a Chart" supertip="What is measured and in which unit. Select a chart first to put it right above."/>
+            <button id="ccBtnPartCallout" label="Callout" image="ccIconPartCallout" onAction="CC_OnRibbonAction" screentip="Callout with a Pointer" supertip="A note that points at something. Drag the yellow handle to move the pointer."/>
+            <button id="ccBtnPartMarker" label="Number Circle" image="ccIconPartMarker" onAction="CC_OnRibbonAction" screentip="Number Circle" supertip="A small numbered circle, to point from your text to a spot on the slide."/>
+            <button id="ccBtnPartFrame" label="Frame" image="ccIconPartFrame" onAction="CC_OnRibbonAction" screentip="Frame Around What Matters" supertip="A dashed frame. Select something first to put the frame around it."/>
+            <button id="ccBtnPartOval" label="Oval" image="ccIconPartOval" onAction="CC_OnRibbonAction" screentip="Oval Around What Matters" supertip="A dashed oval. Select something first to circle it."/>
+            <button id="ccBtnPartTakeawayBox" label="Takeaway Box" image="ccIconPartTakeawayBox" onAction="CC_OnRibbonAction" screentip="Takeaway Box Under the Content" supertip="One sentence across the slide: what the reader should remember."/>
+            <button id="ccBtnPartTakeawayColumn" label="Takeaway Column" image="ccIconPartTakeawayColumn" onAction="CC_OnRibbonAction" screentip="Takeaway Column at the Right" supertip="A heading with points beside the content."/>
+            <button id="ccBtnPartSource" label="Source and Notes" image="ccIconPartSource" onAction="CC_OnRibbonAction" screentip="Source and Notes at the Bottom" supertip="Where the numbers come from, in small print."/>
+          </menu>
+          <button id="ccBtnCite" label="References" size="normal" showLabel="false" image="ccIconCite" onAction="CC_OnRibbonAction" screentip="References" supertip="The references of the deck: their numbers, the list for a slide and the claims table."/>
+          <button id="ccBtnCiteAdd" label="Add Citation" size="normal" showLabel="false" image="ccIconCiteAdd" onAction="CC_OnRibbonAction" screentip="Add a Citation" supertip="Select the words or a text box, then choose the reference. Its number goes after them."/>
+        </group>
+        <group id="ccGrpElements" label="Elements">
+          <menu id="ccMenuTabCharts"
+                label="Charts"
+                size="large"
+                image="ccIconCharts"
+                screentip="Charts"
+                supertip="Insert a chart with its own data sheet.">
+            <button id="ccBtnChartStackedCol"
+                    label="Stacked Column"
+                    image="ccIconChartStackedCol"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Stacked Column"
+                    supertip="Columns split into parts, with totals on top."/>
+            <button id="ccBtnChartStackedBar"
+                    label="Stacked Bar"
+                    image="ccIconChartStackedBar"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Stacked Bar"
+                    supertip="Bars split into parts, with totals at the end."/>
+            <button id="ccBtnChartStacked100Col"
+                    label="100% Stacked Column"
+                    image="ccIconChartStacked100Col"
+                    onAction="CC_OnRibbonAction"
+                    screentip="100% Stacked Column"
+                    supertip="Shares of a whole. Rounded labels always add up to 100%."/>
+            <button id="ccBtnChartStacked100Bar"
+                    label="100% Stacked Bar"
+                    image="ccIconChartStacked100Bar"
+                    onAction="CC_OnRibbonAction"
+                    screentip="100% Stacked Bar"
+                    supertip="Shares of a whole. Rounded labels always add up to 100%."/>
+            <menuSeparator id="ccSepChartsTab"/>
+            <button id="ccBtnChartClusteredCol"
+                    label="Clustered Column"
+                    image="ccIconChartClusteredCol"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Clustered Column"
+                    supertip="Series side by side for each category."/>
+            <button id="ccBtnChartClusteredBar"
+                    label="Clustered Bar"
+                    image="ccIconChartClusteredBar"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Clustered Bar"
+                    supertip="Series side by side for each category, as bars."/>
+            <button id="ccBtnChartLine"
+                    label="Line"
+                    image="ccIconChartLine"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Line"
+                    supertip="A trend over time."/>
+            <button id="ccBtnChartLineCombo"
+                    label="Line / Combo"
+                    image="ccIconChartLineCombo"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Line / Combo"
+                    supertip="Columns with a line on the same axis."/>
+            <button id="ccBtnChartArea"
+                    label="Area"
+                    image="ccIconChartArea"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Area: Filled Series Stacked Over Time"
+                    supertip="Stacked filled areas showing how parts and the total change."/>
+            <menuSeparator id="ccSepChartsMoreTab"/>
+            <button id="ccBtnChartWaterfall"
+                    label="Waterfall"
+                    image="ccIconChartWaterfall"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Waterfall: Steps Up and Down Between Totals"
+                    supertip="Shows how one total turns into the next, step by step."/>
+            <button id="ccBtnChartMekko"
+                    label="Marimekko"
+                    image="ccIconChartMekko"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Marimekko: Column Width Shows Size"
+                    supertip="Columns split into parts, as wide as their share of the whole."/>
+            <button id="ccBtnChartPie"
+                    label="Pie"
+                    image="ccIconChartPie"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Pie: Shares of One Whole"
+                    supertip="A few parts of one total. Rounded labels always add up to 100%."/>
+            <button id="ccBtnChartDoughnut"
+                    label="Doughnut"
+                    image="ccIconChartDoughnut"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Doughnut: Shares Around Their Total"
+                    supertip="A pie with the total in the middle."/>
+            <button id="ccBtnChartScatter"
+                    label="Scatter"
+                    image="ccIconChartScatter"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Scatter: Two Numbers per Point"
+                    supertip="Columns of the sheet: name, x, y and group. Labels keep clear of each other."/>
+            <button id="ccBtnChartBubble"
+                    label="Bubble"
+                    image="ccIconChartBubble"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Bubble: Three Numbers per Point"
+                    supertip="Columns of the sheet: name, x, y, size and group. The size is the area of the bubble."/>
+            <button id="ccBtnChartGantt"
+                    label="Gantt"
+                    image="ccIconChartGantt"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Gantt: Project Plan on a Calendar"
+                    supertip="One row of the sheet for each bar, milestone, bracket or band. Dates look like 2026-04-01."/>
+            <button id="ccBtnChartForest"
+                    label="Forest Plot"
+                    image="ccIconChartForest"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Forest Plot: Hazard Ratios by Subgroup"
+                    supertip="One row of the sheet for each subgroup: events, patients, the hazard ratio and its interval."/>
+            <button id="ccBtnChartKm"
+                    label="Kaplan-Meier"
+                    image="ccIconChartKm"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Kaplan-Meier: Survival Curves"
+                    supertip="Time and share alive for each treatment group, with the numbers at risk and the censored patients."/>
+            <button id="ccBtnChartMap"
+                    label="Map…"
+                    image="ccIconChartMap"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Map: Countries or Regions by a Number"
+                    supertip="Colors areas by their numbers, shows them as tiles, or makes them as large as their numbers."/>
+            <menuSeparator id="ccSepChartsDecorTab"/>
+            <button id="ccBtnHighlight" getEnabled="CC_GetEnabled" label="Highlight" image="ccIconHighlight" onAction="CC_OnRibbonAction" screentip="Highlight One Series of a Chart" supertip="Makes the selected series stand out and turns the rest grey. Click again for its column, and once more to take it away."/>
+            <menu id="ccMenuTabDecor"
+                  label="Add to Chart"
+                  getEnabled="CC_GetEnabled"
+                  screentip="Add to Chart: Arrows, Lines and Brackets"
+                  supertip="Add growth, difference and grouping marks to the selected chart.">
+              <button id="ccBtnDecoCagr" getEnabled="CC_GetEnabled"
+                      label="Growth Arrow (CAGR)"
+                      image="ccIconDecoCagr"
+                      onAction="CC_OnRibbonAction"
+                      screentip="Growth Arrow (CAGR) on the Selected Chart"
+                      supertip="Show the average yearly growth between two columns."/>
+              <button id="ccBtnDecoDiff" getEnabled="CC_GetEnabled"
+                      label="Difference Arrow"
+                      image="ccIconDecoDiff"
+                      onAction="CC_OnRibbonAction"
+                      screentip="Difference Arrow on the Selected Chart"
+                      supertip="Show the change between two totals."/>
+              <button id="ccBtnDecoSeriesDiff" getEnabled="CC_GetEnabled"
+                      label="Series Difference"
+                      image="ccIconDecoSeriesDiff"
+                      onAction="CC_OnRibbonAction"
+                      screentip="Series Difference on the Selected Chart"
+                      supertip="Show the change of one series between two categories."/>
+              <button id="ccBtnDecoValueLine" getEnabled="CC_GetEnabled"
+                      label="Value Line"
+                      image="ccIconDecoValueLine"
+                      onAction="CC_OnRibbonAction"
+                      screentip="Value Line: A Target or Average Across the Chart"
+                      supertip="Add a horizontal line at a value you can drag."/>
+              <button id="ccBtnDecoBracket" getEnabled="CC_GetEnabled"
+                      label="Category Bracket"
+                      image="ccIconDecoBracket"
+                      onAction="CC_OnRibbonAction"
+                      screentip="Category Bracket: Group Columns Under One Total"
+                      supertip="Span a bracket over several categories and show their sum."/>
+              <button id="ccBtnDecoSeriesBracket" getEnabled="CC_GetEnabled"
+                      label="Series Bracket"
+                      image="ccIconDecoSeriesBracket"
+                      onAction="CC_OnRibbonAction"
+                      screentip="Series Bracket: Group Series Under One Total"
+                      supertip="Span a bracket over several parts of a column and show their sum."/>
+              <button id="ccBtnDecoAxisBreak" getEnabled="CC_GetEnabled"
+                      label="Axis Break"
+                      image="ccIconDecoAxisBreak"
+                      onAction="CC_OnRibbonAction"
+                      screentip="Axis Break: Shorten Very Tall Columns"
+                      supertip="Cut the value axis so that small values stay readable."/>
+            </menu>
+            <menu id="ccMenuTabAxes" label="Axes and Legend" getEnabled="CC_GetEnabled" screentip="Axes and Legend of a Chart" supertip="Show or hide the value axis and the legend, set the ends of the scale, and give charts one scale.">
+              <toggleButton id="ccBtnAxisValue" getEnabled="CC_GetEnabled" getPressed="CC_GetPressed" label="Value Axis" image="ccIconAxisValue" onAction="CC_OnRibbonToggle" screentip="Value Axis of the Selected Chart" supertip="Show or hide the axis with the numbers."/>
+              <toggleButton id="ccBtnAxisLegend" getEnabled="CC_GetEnabled" getPressed="CC_GetPressed" label="Legend" image="ccIconAxisLegend" onAction="CC_OnRibbonToggle" screentip="Legend of the Selected Chart" supertip="Show or hide the names and colors beside the chart."/>
+              <menuSeparator id="ccSepAxisScaleTab"/>
+              <button id="ccBtnAxisLargest" getEnabled="CC_GetEnabled" label="Largest Value…" onAction="CC_OnRibbonAction" screentip="Largest Value of the Scale" supertip="Type where the scale of the selected chart ends."/>
+              <button id="ccBtnAxisSmallest" getEnabled="CC_GetEnabled" label="Smallest Value…" onAction="CC_OnRibbonAction" screentip="Smallest Value of the Scale" supertip="Type where the scale of the selected chart starts."/>
+              <button id="ccBtnAxisStep" getEnabled="CC_GetEnabled" label="Step…" onAction="CC_OnRibbonAction" screentip="Step Between Two Numbers" supertip="Type how far the numbers of the axis are apart."/>
+              <button id="ccBtnAxisAutomatic" getEnabled="CC_GetEnabled" label="Automatic Scale" onAction="CC_OnRibbonAction" screentip="Work the Scale Out Again" supertip="The scale follows the numbers of the chart again."/>
+              <button id="ccBtnAxisSameScale" getEnabled="CC_GetEnabled" label="Same Scale" image="ccIconAxisSameScale" onAction="CC_OnRibbonAction" screentip="One Scale for the Selected Charts" supertip="Select two charts or more on a slide, so that the same height means the same number. They keep it when their numbers change."/>
+              <menuSeparator id="ccSepAxisUnitTab"/>
+              <menu id="ccMenuTabUnit" label="Numbers in" getEnabled="CC_GetEnabled" screentip="Numbers in Thousands or Millions" supertip="Show the numbers of the chart divided. The sheet keeps them in full.">
+                <button id="ccBtnAxisUnit0" getEnabled="CC_GetEnabled" label="Full" onAction="CC_OnRibbonAction" screentip="Numbers in Full" supertip="Every digit as it is in the sheet."/>
+                <button id="ccBtnAxisUnit1" getEnabled="CC_GetEnabled" label="Tens" onAction="CC_OnRibbonAction" screentip="Numbers in Tens" supertip="The numbers divided by ten."/>
+                <button id="ccBtnAxisUnit2" getEnabled="CC_GetEnabled" label="Hundreds" onAction="CC_OnRibbonAction" screentip="Numbers in Hundreds" supertip="The numbers divided by a hundred."/>
+                <button id="ccBtnAxisUnit3" getEnabled="CC_GetEnabled" label="Thousands" onAction="CC_OnRibbonAction" screentip="Numbers in Thousands" supertip="The numbers divided by a thousand."/>
+                <button id="ccBtnAxisUnit6" getEnabled="CC_GetEnabled" label="Millions" onAction="CC_OnRibbonAction" screentip="Numbers in Millions" supertip="The numbers divided by a million."/>
+              </menu>
+            </menu>
+            <menuSeparator id="ccSepChartsThinkCellTab" title="think-cell charts"/>
+            <menu id="ccBtnConvert" label="Convert to ConsultingCraft" screentip="Convert think-cell Charts" supertip="Draws think-cell charts again as charts of ConsultingCraft. The originals are kept.">
+              <button id="ccBtnConvertChart" getEnabled="CC_GetEnabled" label="Selected Chart" onAction="CC_OnRibbonAction" screentip="Convert the Selected think-cell Chart" supertip="The original stays on a copy of the slide."/>
+              <button id="ccBtnConvertSlide" label="This Slide" onAction="CC_OnRibbonAction" screentip="Convert the think-cell Charts of This Slide" supertip="The originals stay on a copy of the slide."/>
+              <button id="ccBtnConvertDeck" label="Whole Deck…" onAction="CC_OnRibbonAction" screentip="Convert the think-cell Charts of the Whole Deck" supertip="Converts into a new file. This one is not touched."/>
+            </menu>
+          </menu>
+          <menu id="ccMenuTabDiagrams"
+                label="Diagrams"
+                size="large"
+                image="ccIconDiagrams"
+                screentip="Diagrams With a List You Can Edit"
+                supertip="Insert a wheel, a route, a hub and more. Change its list in a panel, and the diagram is drawn again.">
+            <button id="ccBtnDiagramWheel" label="Wheel" image="ccIconDiagramWheel" onAction="CC_OnRibbonAction" screentip="Wheel: Parts Around a Middle" supertip="Parts around a middle, in one ring or more. Change the list in the panel, and the wheel is drawn again."/>
+            <button id="ccBtnDiagramLoop" label="Loop" image="ccIconDiagramLoop" onAction="CC_OnRibbonAction" screentip="Loop: Steps That Come Round" supertip="Steps that begin again, with a way in and a way out. Change the list in the panel, and the loop is drawn again."/>
+            <button id="ccBtnDiagramHub" label="Hub" image="ccIconDiagramHub" onAction="CC_OnRibbonAction" screentip="Hub: Parts Joined to a Middle" supertip="Parts around a middle and joined to it, as circles, hexagons or arrows. Change the list in the panel, and the hub is drawn again."/>
+            <button id="ccBtnDiagramCogs" label="Cogs" image="ccIconDiagramCogs" onAction="CC_OnRibbonAction" screentip="Cogs: Parts That Drive Each Other" supertip="A chain of cogs that turn each other. Change the list in the panel, and the cogs are drawn again."/>
+            <button id="ccBtnDiagramRoute" label="Route" image="ccIconDiagramRoute" onAction="CC_OnRibbonAction" screentip="Route: Stops on a Line" supertip="Stops with their dates on a line, evenly or at their real distance, and a fork into two ways. Change the list in the panel, and the route is drawn again."/>
+            <button id="ccBtnDiagramStreams" label="Streams" image="ccIconDiagramStreams" onAction="CC_OnRibbonAction" screentip="Streams: Merge or Narrow" supertip="Bands that merge into one arrow, or one band that narrows from stage to stage. Change the list in the panel, and the streams are drawn again."/>
+            <button id="ccBtnDiagramCards" label="Cards" image="ccIconDiagramCards" onAction="CC_OnRibbonAction" screentip="Cards: Parts Next to Each Other" supertip="Numbered cards side by side or below each other. Change the list in the panel, and the cards are drawn again."/>
+            <button id="ccBtnDiagramRibbons" label="Ribbons" image="ccIconDiagramRibbons" onAction="CC_OnRibbonAction" screentip="Ribbons: Bands With Texts Beside" supertip="Bands with a folded end, each with a text beside it. Change the list in the panel, and the ribbons are drawn again."/>
+            <button id="ccBtnDiagramBoard" label="Board" image="ccIconDiagramBoard" onAction="CC_OnRibbonAction" screentip="Board: Priorities Side by Side" supertip="An objective on top and a column for each priority, with what is done and how it is measured. Change the list in the panel, and the board is drawn again."/>
+            <button id="ccBtnDiagramLayers" label="Layers" image="ccIconDiagramLayers" onAction="CC_OnRibbonAction" screentip="Layers: What Builds on What" supertip="Layers that lie on each other, each with its boxes, as a pyramid or as bands. Change the list in the panel, and the layers are drawn again."/>
+            <button id="ccBtnDiagramCluster" label="Honeycomb" image="ccIconDiagramCluster" onAction="CC_OnRibbonAction" screentip="Honeycomb: Parts That Touch" supertip="Hexagons that touch, in groups if you like. Change the list in the panel, and the honeycomb is drawn again."/>
+            <button id="ccBtnDiagramJigsaw" label="Jigsaw" image="ccIconDiagramJigsaw" onAction="CC_OnRibbonAction" screentip="Jigsaw: Pieces That Fit Together" supertip="Pieces that only work together, one of them pulled out if you like. Change the list in the panel, and the jigsaw is drawn again."/>
+            <button id="ccBtnDiagramOverlaps" label="Overlaps" image="ccIconDiagramOverlaps" onAction="CC_OnRibbonAction" screentip="Overlaps: Circles That Share" supertip="Two to four circles, with a text in every overlap. Change the list in the panel, and the circles are drawn again."/>
+            <button id="ccBtnDiagramMeters" label="Meters" image="ccIconDiagramMeters" onAction="CC_OnRibbonAction" screentip="Meters: Values at a Glance" supertip="One to six values as a gauge, a ring or a bar. Change the list in the panel, and the meters are drawn again."/>
+          </menu>
+          <control idMso="TextBoxInsert" size="normal" showLabel="false"/>
+          <button id="ccBtnSmartText"
+                  label="Smart Text Box"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconSmartText"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Smart Text Box"
+                  supertip="Insert a text box that grows with its text. With one selected, each click adds another beside it, and they stay lined up."/>
+          <button id="ccBtnPentagon"
+                  label="Pentagon Arrow"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconPentagon"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Pentagon Arrow"
+                  supertip="Insert the first step of a process. With a step selected, each click adds the next one, and all steps stay equally wide."/>
+          <control idMso="ShapeRoundedRectangle" size="normal" showLabel="false"/>
+          <control idMso="ShapeElbowConnector" size="normal" showLabel="false"/>
+          <button id="ccBtnSmartConnector" getEnabled="CC_GetEnabled"
+                  label="Smart Connector"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconSmartConnector"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Smart Connector"
+                  supertip="Connect the selected shapes, in the order you selected them. The line goes around other shapes, also when you move something later."/>
+          <button id="ccBtnHarveyBall"
+                  label="Harvey Ball"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconHarvey"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Harvey Ball: Click Again to Fill More"
+                  supertip="Insert a Harvey ball. With one selected, each click fills the next quarter."/>
+          <button id="ccBtnCheckbox"
+                  label="Checkbox"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconCheckbox"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Checkbox: Click Again to Change the Mark"
+                  supertip="Insert a checkbox. With one selected, each click changes it: tick, cross, empty."/>
+          <control idMso="ShapeStraightConnectorArrow" size="normal" showLabel="false"/>
+          <control idMso="ShapeStraightConnector" size="normal" showLabel="false"/>
+          <button id="ccBtnSmartTable"
+                  label="Smart Table"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconSmartTable"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Smart Table"
+                  supertip="Insert a table whose rows you can sort, shade and drag, with Harvey balls and checkboxes in its cells. With a cell selected, each click adds a row."/>
+          <control idMso="PictureInsertFromFilePowerPoint" size="normal" label="Pictures" showLabel="false"/>
+          <menu id="ccMenuLine"
+                label="Line Style"
+                size="normal"
+                showLabel="false"
+                image="ccIconLineStyle"
+                getEnabled="CC_GetEnabled"
+                screentip="Line Style"
+                supertip="Set the outline of the selected shapes. Charts keep their own style.">
+            <button id="ccLineNone"
+                    label="No Line"
+                    onAction="CC_OnRibbonAction"
+                    screentip="No Line"
+                    supertip="Remove the outline."/>
+            <button id="ccLineW050"
+                    label="0.5 pt"
+                    onAction="CC_OnRibbonAction"
+                    screentip="0.5 pt"
+                    supertip="Set the outline to 0.5 points."/>
+            <button id="ccLineW100"
+                    label="1 pt"
+                    onAction="CC_OnRibbonAction"
+                    screentip="1 pt"
+                    supertip="Set the outline to 1 point."/>
+            <button id="ccLineW150"
+                    label="1.5 pt"
+                    onAction="CC_OnRibbonAction"
+                    screentip="1.5 pt"
+                    supertip="Set the outline to 1.5 points."/>
+            <button id="ccLineW225"
+                    label="2.25 pt"
+                    onAction="CC_OnRibbonAction"
+                    screentip="2.25 pt"
+                    supertip="Set the outline to 2.25 points."/>
+            <button id="ccLineW300"
+                    label="3 pt"
+                    onAction="CC_OnRibbonAction"
+                    screentip="3 pt"
+                    supertip="Set the outline to 3 points."/>
+            <menuSeparator id="ccSepLine"/>
+            <button id="ccLineSolid"
+                    label="Solid"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Solid"
+                    supertip="Make the outline solid."/>
+            <button id="ccLineDashed"
+                    label="Dashed"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Dashed"
+                    supertip="Make the outline dashed."/>
+          </menu>
+          <control idMso="TableInsertGallery" size="normal" label="Tables" showLabel="false"/>
+          <control idMso="ShapesInsertGallery" size="normal" label="Shapes" showLabel="false"/>
+        </group>
+        <group id="ccGrpData" label="Data">
+          <button id="ccBtnDataLinks"
+                  label="Data Links"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconDataLinks"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Data Links: Every Chart Linked to Excel"
+                  supertip="Lists the linked charts of this deck, says which numbers have changed, and updates the ones you tick."/>
+          <button id="ccBtnOpenDatasheet"
+                  label="Slide Workbook"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconDatasheet"
+                  onAction="CC_OnRibbonAction"
+                  getEnabled="CC_GetEnabled"
+                  screentip="Slide Workbook: Edit the Numbers"
+                  supertip="Open the data sheet of the selected chart, or of the first one on the slide. With a diagram selected, open its list."/>
+          <button id="ccBtnNewExcelLink"
+                  label="New Excel Link"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconExcelLink"
+                  onAction="CC_OnRibbonAction"
+                  getEnabled="CC_GetEnabled"
+                  screentip="New Excel Link: Link a Chart to a Workbook"
+                  supertip="Choose a saved workbook. The selected chart shows its cells, and a mark beside the chart tells you when they have changed."/>
+          <button id="ccBtnExternalData"
+                  label="External Data"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconExternalData"
+                  onAction="CC_OnRibbonAction"
+                  getEnabled="CC_GetEnabled"
+                  screentip="External Data: Fill a Chart from a File"
+                  supertip="Choose a .csv file. Its cells take the place of the numbers in the selected chart."/>
+          <button id="ccBtnLinkedSlide"
+                  label="Linked Slide"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconLinkedSlide"
+                  enabled="false"
+                  screentip="Linked Slide (not ready yet)"
+                  supertip="Insert a slide that updates when its original changes. Planned for M11."/>
+          <button id="ccBtnTextField"
+                  label="Text Field"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconTextField"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Text Field"
+                  supertip="Insert text that keeps itself up to date: case code, case name, file path, date, section or agenda."/>
+        </group>
+        <group id="ccGrpText" label="Text">
+          <box id="ccBoxText1" boxStyle="horizontal">
+            <control idMso="Font" size="normal" showLabel="false"/>
+            <control idMso="FontSize" size="normal" showLabel="false"/>
+            <control idMso="BulletsGallery" size="normal" showLabel="false"/>
+            <control idMso="NumberingGallery" size="normal" showLabel="false"/>
+          </box>
+          <box id="ccBoxText2" boxStyle="horizontal">
+            <control idMso="Bold" size="normal" showLabel="false"/>
+            <control idMso="Italic" size="normal" showLabel="false"/>
+            <control idMso="Underline" size="normal" showLabel="false"/>
+            <control idMso="Subscript" size="normal" showLabel="false"/>
+            <control idMso="Superscript" size="normal" showLabel="false"/>
+            <menu id="ccMenuSymbol" label="Symbol" size="normal" showLabel="false" image="ccIconSymbol" screentip="Symbol" supertip="Type a symbol where the cursor is. Click into a text first.">
+              <menu id="ccMenuSymbolMarks" label="Marks" screentip="Marks" supertip="Type a symbol where the cursor is.">
+                <button id="ccSym_2713" label="✓   Check Mark" onAction="CC_OnRibbonAction" screentip="Check Mark" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2717" label="✗   Cross" onAction="CC_OnRibbonAction" screentip="Cross" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2022" label="•   Bullet" onAction="CC_OnRibbonAction" screentip="Bullet" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_25A0" label="■   Square" onAction="CC_OnRibbonAction" screentip="Square" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_25B2" label="▲   Triangle Up" onAction="CC_OnRibbonAction" screentip="Triangle Up" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_25BC" label="▼   Triangle Down" onAction="CC_OnRibbonAction" screentip="Triangle Down" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2605" label="★   Star" onAction="CC_OnRibbonAction" screentip="Star" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_26A0" label="⚠   Warning" onAction="CC_OnRibbonAction" screentip="Warning" supertip="Type this symbol where the cursor is."/>
+              </menu>
+              <menu id="ccMenuSymbolArrows" label="Arrows" screentip="Arrows" supertip="Type a symbol where the cursor is.">
+                <button id="ccSym_2192" label="→   Right" onAction="CC_OnRibbonAction" screentip="Right" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2190" label="←   Left" onAction="CC_OnRibbonAction" screentip="Left" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2191" label="↑   Up" onAction="CC_OnRibbonAction" screentip="Up" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2193" label="↓   Down" onAction="CC_OnRibbonAction" screentip="Down" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2197" label="↗   Up Right" onAction="CC_OnRibbonAction" screentip="Up Right" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2198" label="↘   Down Right" onAction="CC_OnRibbonAction" screentip="Down Right" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2194" label="↔   Both Ways" onAction="CC_OnRibbonAction" screentip="Both Ways" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_21D2" label="⇒   Double Right" onAction="CC_OnRibbonAction" screentip="Double Right" supertip="Type this symbol where the cursor is."/>
+              </menu>
+              <menu id="ccMenuSymbolMath" label="Math" screentip="Math" supertip="Type a symbol where the cursor is.">
+                <button id="ccSym_0394" label="Δ   Delta" onAction="CC_OnRibbonAction" screentip="Delta" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2211" label="∑   Sum" onAction="CC_OnRibbonAction" screentip="Sum" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_00D8" label="Ø   Average" onAction="CC_OnRibbonAction" screentip="Average" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2248" label="≈   About Equal" onAction="CC_OnRibbonAction" screentip="About Equal" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2260" label="≠   Not Equal" onAction="CC_OnRibbonAction" screentip="Not Equal" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2264" label="≤   Less or Equal" onAction="CC_OnRibbonAction" screentip="Less or Equal" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2265" label="≥   Greater or Equal" onAction="CC_OnRibbonAction" screentip="Greater or Equal" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_00B1" label="±   Plus or Minus" onAction="CC_OnRibbonAction" screentip="Plus or Minus" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_00D7" label="×   Times" onAction="CC_OnRibbonAction" screentip="Times" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_00F7" label="÷   Divided By" onAction="CC_OnRibbonAction" screentip="Divided By" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_221E" label="∞   Infinity" onAction="CC_OnRibbonAction" screentip="Infinity" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_00B2" label="²   Squared" onAction="CC_OnRibbonAction" screentip="Squared" supertip="Type this symbol where the cursor is."/>
+              </menu>
+              <menu id="ccMenuSymbolSigns" label="Signs" screentip="Signs" supertip="Type a symbol where the cursor is.">
+                <button id="ccSym_20AC" label="€   Euro" onAction="CC_OnRibbonAction" screentip="Euro" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_00A3" label="£   Pound" onAction="CC_OnRibbonAction" screentip="Pound" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_00A5" label="¥   Yen" onAction="CC_OnRibbonAction" screentip="Yen" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2030" label="‰   Per Mille" onAction="CC_OnRibbonAction" screentip="Per Mille" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_00B0" label="°   Degree" onAction="CC_OnRibbonAction" screentip="Degree" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_00A9" label="©   Copyright" onAction="CC_OnRibbonAction" screentip="Copyright" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_00AE" label="®   Registered" onAction="CC_OnRibbonAction" screentip="Registered" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2122" label="™   Trademark" onAction="CC_OnRibbonAction" screentip="Trademark" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2013" label="–   En Dash" onAction="CC_OnRibbonAction" screentip="En Dash" supertip="Type this symbol where the cursor is."/>
+                <button id="ccSym_2026" label="…   Ellipsis" onAction="CC_OnRibbonAction" screentip="Ellipsis" supertip="Type this symbol where the cursor is."/>
+              </menu>
+              <menuSeparator id="ccSepSymbol"/>
+              <button id="ccBtnSymbol" label="All Symbols…" onAction="CC_OnRibbonAction" screentip="All Symbols" supertip="Open the symbol picker of macOS. Click into a text first."/>
+            </menu>
+            <control idMso="AlignLeft" size="normal" showLabel="false"/>
+            <control idMso="AlignCenter" size="normal" showLabel="false"/>
+            <control idMso="AlignRight" size="normal" showLabel="false"/>
+          </box>
+          <box id="ccBoxText3" boxStyle="horizontal">
+            <control idMso="IndentDecrease" size="normal" showLabel="false"/>
+            <control idMso="IndentIncrease" size="normal" showLabel="false"/>
+            <control idMso="LineSpacingGalleryPowerPoint" size="normal" showLabel="false"/>
+            <control idMso="TextAlignGallery" size="normal" showLabel="false"/>
+            <control idMso="ParagraphDialog" size="normal" showLabel="false"/>
+          </box>
+        </group>
+        <group id="ccGrpLayout" label="Layout">
+          <box id="ccBoxLayout1" boxStyle="horizontal">
+            <control idMso="ObjectBringForwardMenu" size="normal" showLabel="false"/>
+            <toggleButton id="ccBtnTabSameWidth"
+                    label="Same Width"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconSameWidth"
+                    onAction="CC_OnRibbonToggle"
+                    getPressed="CC_GetPressed"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Same Width as First Selected"
+                    supertip="Give the selected objects the width of the first one you selected and keep it that way: resize one and the others follow. Click again to let them go. Charts and grid boxes get the width once."/>
+            <control idMso="ShapeHeight" size="normal" showLabel="false"/>
+            <button id="ccBtnAlignLeft"
+                    label="Align Objects Left"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconAlignLeft"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Align Objects Left"
+                    supertip="One object lines up with the slide, several with each other. A chart moves as one piece."/>
+            <button id="ccBtnAlignCenter"
+                    label="Align Objects Center"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconAlignCenter"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Align Objects Center"
+                    supertip="One object lines up with the slide, several with each other. A chart moves as one piece."/>
+            <button id="ccBtnAlignRight"
+                    label="Align Objects Right"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconAlignRight"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Align Objects Right"
+                    supertip="One object lines up with the slide, several with each other. A chart moves as one piece."/>
+          </box>
+          <box id="ccBoxLayout2" boxStyle="horizontal">
+            <control idMso="ObjectSendBackwardMenu" size="normal" showLabel="false"/>
+            <toggleButton id="ccBtnTabSameHeight"
+                    label="Same Height"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconSameHeight"
+                    onAction="CC_OnRibbonToggle"
+                    getPressed="CC_GetPressed"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Same Height as First Selected"
+                    supertip="Give the selected objects the height of the first one you selected and keep it that way: resize one and the others follow. Click again to let them go. Charts and grid boxes get the height once."/>
+            <control idMso="ShapeWidth" size="normal" showLabel="false"/>
+            <button id="ccBtnAlignTop"
+                    label="Align Objects Top"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconAlignTop"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Align Objects Top"
+                    supertip="One object lines up with the slide, several with each other. A chart moves as one piece."/>
+            <button id="ccBtnAlignMiddle"
+                    label="Align Objects Middle"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconAlignMiddle"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Align Objects Middle"
+                    supertip="One object lines up with the slide, several with each other. A chart moves as one piece."/>
+            <button id="ccBtnAlignBottom"
+                    label="Align Objects Bottom"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconAlignBottom"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Align Objects Bottom"
+                    supertip="One object lines up with the slide, several with each other. A chart moves as one piece."/>
+          </box>
+          <box id="ccBoxLayout3" boxStyle="horizontal">
+            <control idMso="SelectionPane" size="normal" showLabel="false"/>
+            <toggleButton id="ccBtnTabSameSize"
+                    label="Same Size"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconSameSize"
+                    onAction="CC_OnRibbonToggle"
+                    getPressed="CC_GetPressed"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Same Size as First Selected"
+                    supertip="Give the selected objects the size of the first one you selected and keep it that way: resize one and the others follow. Click again to let them go. Charts and grid boxes get the size once. Pictures keep their proportions."/>
+            <button id="ccBtnFitText"
+                    label="Fit Text"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconFitText"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Fit Text: Shrink It to the Shape"
+                    supertip="Make the text smaller until it fits inside its shape."/>
+            <button id="ccBtnTabSwap"
+                    label="Swap Objects"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconSwap"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Swap Places of Two Objects"
+                    supertip="Trade the places of the two selected objects."/>
+            <button id="ccBtnScale"
+                    label="Scale"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconScale"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Scale the Selection"
+                    supertip="Make the selection larger or smaller as one picture, with its text, margins and lines. The text in a chart keeps its size."/>
+            <button id="ccBtnSmartPainter"
+                    label="Smart Painter"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconSmartPainter"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Smart Painter (Control+Command+P)"
+                    supertip="Give all selected shapes the format of the first one you selected: fill, line, shadow, font and margins."/>
+            <button id="ccBtnDistributeH"
+                    label="Distribute Horizontally"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconDistributeAcross"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Distribute Horizontally"
+                    supertip="Leave the same gap between three or more objects. A chart moves as one piece."/>
+            <button id="ccBtnDistributeV"
+                    label="Distribute Vertically"
+                    size="normal"
+                    showLabel="false"
+                    image="ccIconDistributeDown"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Distribute Vertically"
+                    supertip="Leave the same gap between three or more objects. A chart moves as one piece."/>
+          </box>
+        </group>
+        <group id="ccGrpColor" label="Color and Quality">
+          <menu id="ccMenuTheme"
+                label="Theme"
+                size="large"
+                image="ccIconTheme"
+                screentip="Theme"
+                supertip="Pick the look of the whole deck: colors, fonts, charts, tables and section slides. With something selected, only that changes.">
+            <button id="ccLook_house"
+                    label="House"
+                    image="ccIconLookHouse"
+                    onAction="CC_OnRibbonAction"
+                    screentip="House"
+                    supertip="Clear and friendly. Navy and mint on a soft light ground. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLook_deep_blue"
+                    label="Deep Blue"
+                    image="ccIconLookDeepBlue"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Deep Blue"
+                    supertip="Electric and calm. Light type and one strong blue. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLook_forest"
+                    label="Forest"
+                    image="ccIconLookForest"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Forest"
+                    supertip="Fresh and natural. Deep green with a spark of lime. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLook_crimson"
+                    label="Crimson"
+                    image="ccIconLookCrimson"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Crimson"
+                    supertip="Bold and graphic. Black, greys and one hot red. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLook_garnet"
+                    label="Garnet"
+                    image="ccIconLookGarnet"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Garnet"
+                    supertip="Editorial and warm. Wine red and apricot on paper, with a classic type. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLook_slate"
+                    label="Slate"
+                    image="ccIconLookSlate"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Slate"
+                    supertip="Dark and luminous. Made for screens. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_1"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_2"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_3"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_4"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_5"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_6"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_7"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_8"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_9"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_10"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_11"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccLookOwn_12"
+                    getLabel="CC_GetLabel"
+                    getVisible="CC_GetVisible"
+                    image="ccIconLookOwn"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Your Theme"
+                    supertip="One of your own themes, or one that came with this deck. Changes what is selected, or with nothing selected the whole deck."/>
+            <button id="ccBtnNewTheme"
+                    label="New Theme…"
+                    onAction="CC_OnRibbonAction"
+                    screentip="New Theme"
+                    supertip="Make a theme of your own from a name, a few colors and two fonts. The whole deck changes to it."/>
+            <button id="ccBtnThemesFolder"
+                    label="Open Themes Folder"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Open Themes Folder"
+                    supertip="Shows the files of your themes in Finder. Change any value in them, or share one with a colleague."/>
+            <menuSeparator id="ccSepDiagramStyle" title="Diagram Style"/>
+            <button id="ccMake_theme" label="Theme's Own" onAction="CC_OnRibbonAction" screentip="Theme's Own" supertip="Diagrams in the material of your theme: light, folds, rings or dots. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMake_soft_light" label="Soft Light" onAction="CC_OnRibbonAction" screentip="Soft Light" supertip="Solid shapes in one light from the upper left. What you mark gets the lamp. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMake_colored_glass" label="Colored Glass" onAction="CC_OnRibbonAction" screentip="Colored Glass" supertip="Clear panes in your theme's colors. Where two panes meet, one shows through the other. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMake_plain" label="Plain" onAction="CC_OnRibbonAction" screentip="Plain" supertip="Flat shapes in the colors of the theme. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMakeOwn_1" getLabel="CC_GetLabel" getVisible="CC_GetVisible" onAction="CC_OnRibbonAction" screentip="Style of This Deck" supertip="A diagram style from a file. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMakeOwn_2" getLabel="CC_GetLabel" getVisible="CC_GetVisible" onAction="CC_OnRibbonAction" screentip="Style of This Deck" supertip="A diagram style from a file. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMakeOwn_3" getLabel="CC_GetLabel" getVisible="CC_GetVisible" onAction="CC_OnRibbonAction" screentip="Style of This Deck" supertip="A diagram style from a file. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMakeOwn_4" getLabel="CC_GetLabel" getVisible="CC_GetVisible" onAction="CC_OnRibbonAction" screentip="Style of This Deck" supertip="A diagram style from a file. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMakeOwn_5" getLabel="CC_GetLabel" getVisible="CC_GetVisible" onAction="CC_OnRibbonAction" screentip="Style of This Deck" supertip="A diagram style from a file. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMakeOwn_6" getLabel="CC_GetLabel" getVisible="CC_GetVisible" onAction="CC_OnRibbonAction" screentip="Style of This Deck" supertip="A diagram style from a file. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMakeOwn_7" getLabel="CC_GetLabel" getVisible="CC_GetVisible" onAction="CC_OnRibbonAction" screentip="Style of This Deck" supertip="A diagram style from a file. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMakeOwn_8" getLabel="CC_GetLabel" getVisible="CC_GetVisible" onAction="CC_OnRibbonAction" screentip="Style of This Deck" supertip="A diagram style from a file. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMakeOwn_9" getLabel="CC_GetLabel" getVisible="CC_GetVisible" onAction="CC_OnRibbonAction" screentip="Style of This Deck" supertip="A diagram style from a file. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccMakeOwn_10" getLabel="CC_GetLabel" getVisible="CC_GetVisible" onAction="CC_OnRibbonAction" screentip="Style of This Deck" supertip="A diagram style from a file. Changes the selected diagrams, or with none selected the whole deck."/>
+            <button id="ccBtnAddStyle" label="Add Style…" onAction="CC_OnRibbonAction" screentip="Add Style" supertip="Put a diagram style from a file into this deck and into this menu. No diagram changes until you choose it."/>
+          </menu>
+          <control idMso="ShapeFillColorPicker" size="normal" showLabel="false"/>
+          <control idMso="ShapeOutlineColorPicker" size="normal" showLabel="false"/>
+          <control idMso="FontColorPicker" size="normal" showLabel="false"/>
+          <button id="ccBtnCleanUp"
+                  label="Clean Up"
+                  size="large"
+                  image="ccIconCleanUp"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Clean Up"
+                  supertip="Save a copy of the deck without comments, notes, hidden slides, animations, author names and links. You choose what goes, and the open deck stays as it is."/>
+          <button id="ccBtnCheck" label="Check Deck" size="normal" showLabel="false" image="ccIconCheck" onAction="CC_OnRibbonAction" screentip="Check the Deck" supertip="Lists what to put right before a review: fonts, sizes, claims without proof, missing sources. Nothing changes until you say so."/>
+          <button id="ccBtnDecimal"
+                  label="Decimal Symbol"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconDecimal"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Decimal Symbol"
+                  supertip="Switch the numbers of the whole deck between 1,234.56 and 1.234,56, in texts, tables and charts. You see every change before it happens."/>
+          <splitButton id="ccSplitLanguage" size="normal" showLabel="false">
+            <button id="ccBtnLanguage" label="Language" image="ccIconLanguage" onAction="CC_OnRibbonAction" screentip="Proofing Language" supertip="Set the language of the spelling check for the whole deck: slides, notes, tables, masters and ConsultingCraft charts."/>
+            <menu id="ccMenuLanguage" label="Language" screentip="Proofing Language" supertip="Set the language of the spelling check.">
+              <button id="ccBtnLanguageDeck" label="Whole Deck…" onAction="CC_OnRibbonAction" screentip="Whole Deck" supertip="Set the language of the spelling check for the whole deck: slides, notes, tables, masters and ConsultingCraft charts."/>
+              <control idMso="SetLanguage" label="Selected Text…"/>
+            </menu>
+          </splitButton>
+          <splitButton id="ccSplitReplaceFont" size="normal" showLabel="false">
+            <button id="ccBtnReplaceFont" label="Replace Font" image="ccIconReplaceFont" onAction="CC_OnRibbonAction" screentip="Replace Font" supertip="Replace a font in the whole deck, with charts, masters and the theme."/>
+            <menu id="ccMenuReplaceFont" label="Replace Font" screentip="Replace Font" supertip="Replace a font in the deck.">
+              <button id="ccBtnReplaceFontDeck" label="Whole Deck…" onAction="CC_OnRibbonAction" screentip="Whole Deck" supertip="Replace a font in the whole deck, with charts, masters and the theme."/>
+              <control idMso="FontsReplaceFonts" label="PowerPoint’s Replace Fonts…"/>
+            </menu>
+          </splitButton>
+        </group>
+        <group id="ccGrpMore" label="Share and Help">
+          <control idMso="ReviewNewComment" size="normal" label="Comment" showLabel="false"/>
+          <splitButton id="ccSplitSend" size="normal" showLabel="false">
+            <button id="ccBtnSendSlides" label="Send Slides" image="ccIconSend" onAction="CC_OnRibbonAction" screentip="Send Selected Slides" supertip="Open a mail draft with only the selected slides, as a PowerPoint file or a PDF. You send it yourself."/>
+            <menu id="ccMenuSend" label="Send Slides" screentip="Send Slides" supertip="Send the selected slides, or copy the numbers of a chart for a colleague.">
+              <button id="ccBtnSendSlidesSelected" label="Send Selected Slides…" onAction="CC_OnRibbonAction" screentip="Send Selected Slides" supertip="Open a mail draft with only the selected slides, as a PowerPoint file or a PDF. You send it yourself."/>
+              <menuSeparator id="ccSepSend"/>
+              <button id="ccBtnCopyForThinkCell" label="Copy Data for think-cell" onAction="CC_OnRibbonAction" getEnabled="CC_GetEnabled" screentip="Copy Data for think-cell" supertip="Copy the numbers of the selected chart, ready to paste into a data sheet in think-cell. For a colleague who has it."/>
+            </menu>
+          </splitButton>
+          <button id="ccBtnSaveSlides"
+                  label="Save Slides"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconSave"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Save Selected Slides"
+                  supertip="Save only the selected slides as a new PowerPoint file or a PDF."/>
+          <button id="ccBtnVideo"
+                  label="Videos"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconVideo"
+                  enabled="false"
+                  screentip="Videos (not ready yet)"
+                  supertip="Short videos that show each tool. Planned for the first release."/>
+          <button id="ccBtnHelp"
+                  label="Help"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconHelp"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Help"
+                  supertip="Find any tool by typing what you want. ⌃⌘K"/>
+          <button id="ccBtnTips"
+                  label="Tips"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconTips"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Tips"
+                  supertip="Bring back the tips you have hidden."/>
+          <button id="ccBtnAbout"
+                  label="About"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconAbout"
+                  onAction="CC_OnRibbonAction"
+                  screentip="About ConsultingCraft"
+                  supertip="Show the version."/>
+          <button id="ccBtnToggleOverlay"
+                  label="On / Off"
+                  size="normal"
+                  showLabel="false"
+                  image="ccIconPower"
+                  onAction="CC_OnRibbonAction"
+                  screentip="Tools On / Off"
+                  supertip="Turn the ConsultingCraft tools on the slide on or off: outlines, handles, and the floating toolbar."/>
+          <menu id="ccMenuTraining"
+                label="Training"
+                size="normal"
+                showLabel="false"
+                image="ccIconTraining"
+                screentip="Training and Diagnostics"
+                supertip="Training material, and tools for checking the plugin itself.">
+            <button id="ccBtnTraining"
+                    label="Training"
+                    enabled="false"
+                    screentip="Training (not ready yet)"
+                    supertip="Exercises with sample slides. Planned for the first release."/>
+            <menuSeparator id="ccSepTraining"/>
+            <button id="ccBtnTabLasso"
+                    label="Drawing Test"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Drawing Test"
+                    supertip="Draw one dashed rectangle: click here, then drag on the slide. It does not select anything."/>
+            <button id="ccBtnRefreshScene"
+                    label="Read Slide Again"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Read Slide Again"
+                    supertip="Read the slide and the selection again now."/>
+            <button id="ccBtnInsertContainer"
+                    label="Insert Test Card"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Insert Test Card"
+                    supertip="Add a sample card and data sheet to test saving."/>
+            <button id="ccBtnVerifyNative"
+                    label="Is It Running?"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Is It Running?"
+                    supertip="See whether the plugin answers."/>
+            <button id="ccBtnHostStatus"
+                    label="Plugin Version"
+                    onAction="CC_OnRibbonAction"
+                    screentip="Plugin Version"
+                    supertip="See which version of the plugin runs. The details go to its log."/>
+          </menu>
+        </group>
+      </tab>
+    </tabs>
+    <contextualTabs>
+      <tabSet idMso="TabSetDrawingTools">
+        <tab idMso="TabDrawingToolsFormat">
+          <group id="ccGrpFormatLayout" label="ConsultingCraft" insertBeforeMso="GroupArrange">
+            <toggleButton id="ccBtnSameWidth"
+                    label="Same Width"
+                    size="normal"
+                    image="ccIconSameWidth"
+                    onAction="CC_OnRibbonToggle"
+                    getPressed="CC_GetPressed"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Same Width as First Selected"
+                    supertip="Give the selected objects the width of the first one you selected and keep it that way: resize one and the others follow. Click again to let them go. Charts and grid boxes get the width once."/>
+            <toggleButton id="ccBtnSameHeight"
+                    label="Same Height"
+                    size="normal"
+                    image="ccIconSameHeight"
+                    onAction="CC_OnRibbonToggle"
+                    getPressed="CC_GetPressed"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Same Height as First Selected"
+                    supertip="Give the selected objects the height of the first one you selected and keep it that way: resize one and the others follow. Click again to let them go. Charts and grid boxes get the height once."/>
+            <toggleButton id="ccBtnSameSize"
+                    label="Same Size"
+                    size="normal"
+                    image="ccIconSameSize"
+                    onAction="CC_OnRibbonToggle"
+                    getPressed="CC_GetPressed"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Same Size as First Selected"
+                    supertip="Give the selected objects the size of the first one you selected and keep it that way: resize one and the others follow. Click again to let them go. Charts and grid boxes get the size once. Pictures keep their proportions."/>
+            <button id="ccBtnSwap"
+                    label="Swap Objects"
+                    size="normal"
+                    image="ccIconSwap"
+                    onAction="CC_OnRibbonAction"
+                    getEnabled="CC_GetEnabled"
+                    screentip="Swap Places of Two Objects"
+                    supertip="Trade the places of the two selected objects."/>
+          </group>
+        </tab>
+      </tabSet>
+    </contextualTabs>
+  </ribbon>
+  <contextMenus>
+    <contextMenu idMso="ContextMenuShape">
+      <menuSeparator id="ccSepShape"/>
+      <button id="ccCtxShapeStyle"
+              label="ConsultingCraft: Apply Brand Navy"
+              image="ccIconColorFill"
+              onAction="CC_OnContextMenuAction"
+              screentip="Apply Brand Navy"
+              supertip="Fill with Navy (#1B365D)."/>
+    </contextMenu>
+    <contextMenu idMso="ContextMenuObjectsGroup">
+      <menuSeparator id="ccSepGroup"/>
+      <button id="ccCtxGroupStyle"
+              label="ConsultingCraft: Apply Brand Navy"
+              image="ccIconColorFill"
+              onAction="CC_OnContextMenuAction"
+              screentip="Apply Brand Navy"
+              supertip="Fill with Navy (#1B365D)."/>
+    </contextMenu>
+  </contextMenus>
+</customUI>

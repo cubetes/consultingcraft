@@ -1,0 +1,11 @@
+{
+  "id": "areas",
+  "name": "Areas with Takeaway",
+  "group": "Numbers",
+  "words": "chart trend volume",
+  "title": "All the growth comes from online",
+  "pieces": [
+    {"piece": "chart", "at": [44, 140, 573.3333333333334, 346], "chart": "area", "heading": "Revenue by channel, $M", "data": [["$M", "FY24", "FY25", "FY26E", "FY27E"], ["Shops", "430", "435", "430", "425"], ["Online", "80", "150", "240", "390"]]},
+    {"piece": "takeaway_column", "at": [641.3333333333334, 140, 274.6666666666667, 346], "text": "4.9×\ronline sales since FY24\rOnline\t+$310M\rShops\t−$5M\rTotal\t+$305M"}
+  ]
+}

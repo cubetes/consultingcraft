@@ -1,0 +1,13 @@
+[package]
+name = "ovba-packager"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Clean-room MS-OVBA + CFB v3 packager emitting executable .ppam/.xlam add-ins."
+
+[[bin]]
+name = "ovba-packager"
+path = "src/main.rs"
+
+[dependencies]
+zip = { workspace = true }

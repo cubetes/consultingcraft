@@ -1,0 +1,14 @@
+{
+  "id": "decision-paper",
+  "name": "Decision Paper",
+  "group": "Decide",
+  "words": "board ask approval request",
+  "title": "We ask for $12M to enter Europe",
+  "pieces": [
+    {"piece": "key_figure", "at": [44, 140, 262, 292], "text": "$12M\rover two years, in three parts"},
+    {"piece": "row", "at": [318, 140, 598, 90], "text": "Why now\rTwo rivals open sites in 2027, and the best partners are still free"},
+    {"piece": "row", "at": [318, 241, 598, 90], "text": "What it brings\r$31M of new revenue a year from 2029, at a margin of 35%"},
+    {"piece": "row", "at": [318, 342, 598, 90], "text": "What can go wrong\rSlow approval could cost six months and $1.5M"},
+    {"piece": "takeaway_box", "at": [44, 444, 872, 42], "text": "We ask the board today to release the first $4M"}
+  ]
+}

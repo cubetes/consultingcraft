@@ -1,0 +1,11 @@
+{
+  "id": "options-with-rating",
+  "name": "Options with Rating",
+  "group": "Decide",
+  "words": "choice criteria score dots evaluation",
+  "title": "Selling online comes out ahead on what matters",
+  "pieces": [
+    {"piece": "table", "at": [44, 140, 872, 312], "columns": [1.6, 1, 1, 1], "texts": ["What matters", "Own shops", "Retailers", "Online", "Reach", "●○○  Local", "●●●  National", "●●○  Wide", "Cost to start", "●○○  $9M", "●●○  $4M", "●●●  $2M", "Control", "●●●  Full", "●○○  Little", "●●●  Full", "Total of 9", "5", "6", "8"]},
+    {"piece": "heading", "at": [44, 462, 872, 24], "text": "●●● good  ·  ●●○ fair  ·  ●○○ weak"}
+  ]
+}

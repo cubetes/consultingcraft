@@ -1,0 +1,9 @@
+[package]
+name = "cc-office-com"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Shared cross-platform COM, coordinate transform, and overlay traits for ConsultingCraft."
+
+[dependencies]
+serde = { workspace = true }
