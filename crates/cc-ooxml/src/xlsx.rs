@@ -214,7 +214,10 @@ pub fn safe_read_zip_entries(bytes: &[u8]) -> Result<BTreeMap<String, Vec<u8>>, 
         if entry.is_dir() {
             continue;
         }
-        let name = entry.name().to_string();
+        let name = entry
+            .name()
+            .map_err(|e| OoxmlError::Zip(e.to_string()))?
+            .into_owned();
         if name.contains("..") || name.starts_with('/') {
             return Err(OoxmlError::SecurityGuard(format!(
                 "unsafe ZIP entry path: {name}"

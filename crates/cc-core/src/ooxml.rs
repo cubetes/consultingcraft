@@ -287,7 +287,7 @@ fn load_with_budget(bytes: &[u8], room: &mut u64) -> Result<Parts, String> {
     let mut parts = Parts::new();
     for i in 0..archive.len() {
         let mut file = archive.by_index(i).map_err(|e| format!("Zip read error: {e}"))?;
-        let name = file.name().to_string();
+        let name = file.name().map_err(|e| format!("Zip read error: {e}"))?.into_owned();
         assert_safe_entry_path(&name)?;
         if file.is_dir() {
             continue;
@@ -981,7 +981,7 @@ mod tests {
                 let mut file = zip.by_index(i).unwrap();
                 let mut text = String::new();
                 file.read_to_string(&mut text).unwrap();
-                (file.name().to_string(), text)
+                (file.name().unwrap().into_owned(), text)
             })
             .collect()
     }

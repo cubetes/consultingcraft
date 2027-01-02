@@ -16,7 +16,9 @@ use std::process::Command;
 const LINKED: &[&str] = &[
     "AppKit", "Combine", "CoreFoundation", "CoreGraphics", "CoreText", "Foundation", "Metal", "PDFKit", "QuartzCore", "SwiftUI", "SwiftUICore",
     "Symbols", // SwiftUI's moving symbols: names of effects, nothing else.
-    "UniformTypeIdentifiers", "libSystem.B.dylib", "libobjc.A.dylib",
+    "UniformTypeIdentifiers", "libSystem.B.dylib",
+    "libiconv.2.dylib", // Character encoding only; linked by Rust's libc crate (via zip 9).
+    "libobjc.A.dylib",
 ];
 /// System calls for sockets, and for running another program, which could go online for us.
 const CALLS: &[&str] = &[

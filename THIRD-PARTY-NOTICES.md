@@ -43,30 +43,31 @@ ConsultingCraft links against the following external Rust crates from `Cargo.loc
 
 ### MIT
 
+- `cfg_aliases` 0.2.2
+- `nix` 0.32.0
 - `simd-adler32` 0.3.10
 - `slab` 0.4.12
-- `zip` 2.6.1
+- `zip` 9.10.1
 - `zmij` 1.0.23
 
 ### MIT OR Apache-2.0
 
 - `android_system_properties` 0.1.6
-- `arbitrary` 1.5.0
 - `autocfg` 1.5.1
+- `bitflags` 2.13.4
 - `bumpalo` 3.20.4
 - `cc` 1.12.0
 - `cfg-if` 1.0.5
-- `chrono` 0.4.45
+- `chrono` 0.4.46
 - `core-foundation-sys` 0.8.7
 - `crc32fast` 1.5.6
-- `crossbeam-utils` 0.8.23
-- `derive_arbitrary` 1.5.0
 - `equivalent` 1.0.3
 - `find-msvc-tools` 0.1.16
 - `flate2` 1.1.11
 - `futures-core` 0.3.34
 - `futures-task` 0.3.34
 - `futures-util` 0.3.34
+- `getrandom` 0.4.4
 - `hashbrown` 0.17.2
 - `iana-time-zone` 0.1.65
 - `iana-time-zone-haiku` 0.1.2
@@ -87,6 +88,7 @@ ConsultingCraft links against the following external Rust crates from `Cargo.loc
 - `shlex` 2.0.1
 - `syn` 2.0.119
 - `syn` 3.0.10
+- `typed-path` 0.13.0
 - `wasm-bindgen` 0.2.130
 - `wasm-bindgen-macro` 0.2.130
 - `wasm-bindgen-macro-support` 0.2.130
@@ -95,8 +97,12 @@ ConsultingCraft links against the following external Rust crates from `Cargo.loc
 - `windows-implement` 0.60.2
 - `windows-interface` 0.59.3
 - `windows-link` 0.2.1
+- `windows-link` 0.101.0
 - `windows-result` 0.4.1
 - `windows-strings` 0.5.1
+- `windows-sys` 0.101.0
+- `zeroize` 1.9.2
+- `zeroize_derive` 1.5.0
 
 ### Apache-2.0
 
@@ -106,14 +112,18 @@ ConsultingCraft links against the following external Rust crates from `Cargo.loc
 
 - `unicode-ident` 1.0.27
 
-### 0BSD OR MIT OR Apache-2.0
+### CC0-1.0 OR MIT-0 OR Apache-2.0
 
-- `adler2` 2.0.1
+- `constant_time_eq` 0.6.2
 
-### MIT OR Zlib OR Apache-2.0
+### MIT OR Apache-2.0 OR LGPL-2.1-or-later
 
-- `miniz_oxide` 0.9.1
+- `r-efi` 7.2.0
 
 ### Unlicense OR MIT
 
 - `memchr` 2.8.4
+
+### Zlib
+
+- `zlib-rs` 0.6.10
