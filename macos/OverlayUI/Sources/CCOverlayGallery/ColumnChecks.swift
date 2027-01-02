@@ -6,14 +6,15 @@ func makeColumn(_ payload: FigureStatePayload, room: CGFloat = 680, hasKeys: Boo
     let model = DiagramModel(onAction: { _ in nil }, onLog: { _ in })
     model.show(payload)
     model.endTyping()
+    model.room = room
+    if !hasKeys { use(model) }
     let panel = DiagramSide(model, area: { _ in (.zero, nil, []) }, isInFront: { _ in true })
     if hasKeys {
         Gallery.front = panel
         panel.becomeKey()
+        panel.move(to: NSRect(origin: .zero, size: panel.size))
+        use(model)
     }
-    panel.move(to: NSRect(origin: .zero, size: panel.size))
-    use(model)
-    model.room = room
     panel.move(to: NSRect(origin: .zero, size: panel.size))
     if hasKeys, !model.isTyping, model.fold != .icons { model.toList() }
     return panel
