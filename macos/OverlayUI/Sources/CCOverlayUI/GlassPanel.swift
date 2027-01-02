@@ -41,8 +41,12 @@ class GlassPanel<Content: View>: FloatingPanel {
         super.move(to: frame.insetBy(dx: -Look.shadowRoom, dy: -Look.shadowRoom))
     }
 
-    override func settingsChanged() {
+    override func settingsChanged() { syncHost() }
+
+    /// Applies pending model changes synchronously before handing an event to a new field.
+    func syncHost() {
         draw()
+        host.needsLayout = true
         host.layoutSubtreeIfNeeded()
     }
 

@@ -476,6 +476,7 @@ final class SheetSide: SidePanel<SheetCard> {
             // Nothing is chosen, and the card itself would beep.
             if model.typed == nil { return true }
             contentView?.layoutSubtreeIfNeeded()
+            if editor == nil { syncHost() }
         }
         return false
     }
