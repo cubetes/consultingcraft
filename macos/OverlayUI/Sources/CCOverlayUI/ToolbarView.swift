@@ -192,7 +192,7 @@ private struct Spot: ViewModifier {
     let name: String
 
     func body(content: Content) -> some View {
-        content.onGeometryChange(for: CGRect.self) { $0.frame(in: .named(RowView.space)) } action: { model.spots[name] = $0 }
+        content.onGeometryChange(for: CGRect.self) { $0.frame(in: .named(RowView.space)) } action: { if !model.isInstead { model.spots[name] = $0 } }
     }
 }
 

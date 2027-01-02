@@ -435,12 +435,15 @@ func checkToolbarUse() {
     desk.place.floor = nil
     desk.show(series)
     desk.press("Layout")
+    // Let the spring transition settle before reading accessibility frames.
+    wait(0.4)
     let low = desk.names(panel)
     check(desk.tray == nil && low.prefix(2) == ["Back from Layout", "40%"] && panel.glassFrame.height == 36, "toolbar: with one line it has \(low) and is \(panel.glassFrame.height) pt high")
     let back = elements(of: panel).first { $0.name == "Back from Layout" }?.frame.minX ?? 0
-    check(abs(back + panel.frame.minX - before[1].minX) <= 1, "toolbar: the word that leads back is not where the open one was")
+    check(abs(back + panel.frame.minX - before[1].minX) <= 1, "toolbar: the word that leads back is not where the open one was (at \(back + panel.frame.minX), wanted \(before[1].minX))")
     desk.press("Back from Layout")
-    check(wordFrames() == before, "toolbar: the word does not lead back")
+    wait(0.4)
+    check(wordFrames() == before, "toolbar: the word does not lead back (got \(wordFrames()), wanted \(before))")
 
     // A narrow window: signs instead of words, and the last settings behind "…".
     desk.place.floor = 28 - 20000

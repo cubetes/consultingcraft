@@ -288,8 +288,9 @@ final class ToolbarPanel: GlassPanel<RowView> {
         defer { isStanding = false }
         let room = spot.free.right - spot.free.left - 2 * Look.toolPadding
         if model.room != room { model.room = room }
+        let wasInstead = model.isInstead
         if model.open == nil { swap(isInstead: false) }
-        if !model.isInstead { full = size }
+        if !model.isInstead && (!wasInstead || full == .zero) { full = size }
         let wanted = model.open == nil ? nil : tray.size
         let percent = model.spots[ToolbarModel.tint]?.midX ?? 0
         let shift = model.strip == nil ? 0 : percent - CGFloat(Row.Strip.steps.count) * Look.tintStep.width - 2 * Look.tintPadding
