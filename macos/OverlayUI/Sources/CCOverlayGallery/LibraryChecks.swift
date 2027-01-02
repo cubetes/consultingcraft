@@ -181,7 +181,8 @@ private func checkLibraryList() {
     check(fits.note == "a title" && fits.slides.map(\.id) == ["team", "phases"], "library list: Fits This Slide has \(fits.slides.map(\.id))")
 
     // 4 across in a window of 1,200 and 5 in one of 1,440, never under 3, each 14 apart.
-    check([LibraryModel.columns(field: 778), LibraryModel.columns(field: 1018), LibraryModel.columns(field: 400)] == [4, 5, 3], "library list: the columns are wrong")
+    let cols: [Int] = [LibraryModel.columns(field: 778), LibraryModel.columns(field: 1018), LibraryModel.columns(field: 400)]
+    check(cols == [4, 5, 3], "library list: the columns are wrong")
     check(abs(LibraryModel.pictureWidth(field: 778) - 184) < 1 && abs(LibraryModel.pictureWidth(field: 1018) - 192.4) < 1, "library list: the pictures are \(LibraryModel.pictureWidth(field: 778)) and \(LibraryModel.pictureWidth(field: 1018)) wide")
 
     // Right of the list of slides, under the ribbon, on the status bar. In a narrow window it lies over the list.
