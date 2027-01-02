@@ -41,7 +41,10 @@ class GlassPanel<Content: View>: FloatingPanel {
         super.move(to: frame.insetBy(dx: -Look.shadowRoom, dy: -Look.shadowRoom))
     }
 
-    override func settingsChanged() { draw() }
+    override func settingsChanged() {
+        draw()
+        host.layoutSubtreeIfNeeded()
+    }
 
     private func draw() { host.rootView = glazed }
 

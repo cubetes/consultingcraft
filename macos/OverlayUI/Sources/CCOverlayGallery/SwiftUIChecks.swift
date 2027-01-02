@@ -545,7 +545,16 @@ func checkGlassParts() {
         panel.settingsChanged()
         return panel
     }])
-    check(changed.first?.dots == pictures.first { $0.mode.name == Mode.strong[0].name }?.dots, "glass parts: an open panel does not follow System Settings")
+    let expected = pictures.first { $0.mode.name == Mode.strong[0].name }
+    let same = changed.first?.dots == expected?.dots
+    let detail: () -> String = {
+        guard let a = changed.first?.dots, let b = expected?.dots else { return "changed=\(changed.first?.dots.count ?? -1) expected=\(expected?.dots.count ?? -1)" }
+        guard a.count == b.count else { return "size \(a.count) != \(b.count)" }
+        var diff = 0, maxDelta = 0
+        for i in a.indices where a[i] != b[i] { diff += 1; maxDelta = max(maxDelta, abs(Int(a[i]) - Int(b[i]))) }
+        return "diffBytes=\(diff)/\(a.count) maxDelta=\(maxDelta)"
+    }
+    check(same, "glass parts: an open panel does not follow System Settings (\(detail()))")
 }
 
 /// The middle of the upper edge of each ring against what is right beside it.
