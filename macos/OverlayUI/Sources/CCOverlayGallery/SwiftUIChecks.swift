@@ -551,7 +551,11 @@ func checkGlassParts() {
         return panel
     }])
     let expected = pictures.first { $0.mode.name == Mode.strong[0].name }
-    let same = changed.first?.dots == expected?.dots
+    // Allow +/-4/255 per channel for CoreAnimation/virtual-display shadow dithering; real style mismatches differ by >40.
+    let same: Bool = {
+        guard let a = changed.first?.dots, let b = expected?.dots, a.count == b.count else { return false }
+        return zip(a, b).allSatisfy { abs(Int($0) - Int($1)) <= 4 }
+    }()
     let detail: () -> String = {
         guard let a = changed.first?.dots, let b = expected?.dots else { return "changed=\(changed.first?.dots.count ?? -1) expected=\(expected?.dots.count ?? -1)" }
         guard a.count == b.count else { return "size \(a.count) != \(b.count)" }

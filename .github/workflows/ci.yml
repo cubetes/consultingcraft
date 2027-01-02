@@ -63,6 +63,7 @@ jobs:
         run: |
           gallery_out="$(mktemp -d)"
           for part in glass questions column kinds sheet card toolbar; do
+            echo "=== CCOverlayGallery: ${part} ==="
             .build/release/CCOverlayGallery "$gallery_out" "$part"
           done
           rm -rf "$gallery_out"
