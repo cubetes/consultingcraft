@@ -19,17 +19,29 @@ jobs:
     runs-on: macos-15
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+
+      - name: Select Xcode 26+ SDK
+        run: |
+          xcode_app="$(ls -d /Applications/Xcode_2*.app 2>/dev/null | sort -V | tail -n 1 || true)"
+          if [[ -z "$xcode_app" ]]; then
+            echo "ERROR: No Xcode 26+ installation found under /Applications." >&2
+            ls -la /Applications >&2
+            exit 1
+          fi
+          sudo xcode-select -s "${xcode_app}/Contents/Developer"
+          xcodebuild -version
+          swift --version
 
       - uses: Swatinem/rust-cache@v2
 
       - name: Cache SwiftPM build
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: macos/OverlayUI/.build
-          key: swiftpm-${{ runner.os }}-${{ hashFiles('macos/OverlayUI/Package.swift') }}
+          key: swiftpm-${{ runner.os }}-xcode26-${{ hashFiles('macos/OverlayUI/Package.swift') }}
           restore-keys: |
-            swiftpm-${{ runner.os }}-
+            swiftpm-${{ runner.os }}-xcode26-
 
       - name: Rust workspace tests
         run: cargo test --workspace --locked

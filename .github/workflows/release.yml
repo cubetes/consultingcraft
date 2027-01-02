@@ -20,7 +20,19 @@ jobs:
     runs-on: macos-15
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+
+      - name: Select Xcode 26+ SDK
+        run: |
+          xcode_app="$(ls -d /Applications/Xcode_2*.app 2>/dev/null | sort -V | tail -n 1 || true)"
+          if [[ -z "$xcode_app" ]]; then
+            echo "ERROR: No Xcode 26+ installation found under /Applications." >&2
+            ls -la /Applications >&2
+            exit 1
+          fi
+          sudo xcode-select -s "${xcode_app}/Contents/Developer"
+          xcodebuild -version
+          swift --version
 
       - uses: Swatinem/rust-cache@v2
 
@@ -156,7 +168,7 @@ jobs:
             "dist/release/SHA256SUMS.txt"
 
       - name: Upload workflow artifacts (dry-run / inspection)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: consultingcraft-${{ steps.meta.outputs.version }}-arm64
           path: dist/release/*
