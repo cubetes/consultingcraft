@@ -342,6 +342,11 @@ func checkSwiftUI(_ place: String, lettered: Set<String> = [], _ make: @escaping
     let whole = NSRect(x: 0, y: 0, width: CGFloat(first.image.width) / first.scale, height: CGFloat(first.image.height) / first.scale).insetBy(dx: Look.shadowRoom, dy: Look.shadowRoom)
     check(first.elements.contains(where: \.isControl), "\(place): VoiceOver finds no control")
     checkLayout(place, first.elements, in: whole)
+    // On 1x displays thin 11–13pt glyph strokes anti-alias below one pixel, making pixel-contrast sampling invalid.
+    guard first.scale >= 2 else {
+        print("\(place): skipping glyph pixel contrast on \(first.scale)x display (requires 2x Retina)")
+        return pictures
+    }
     // A letter of ⌃⌘ stands in place of the sign, which is not drawn then.
     let strokes = first.elements.filter(\.isEnabled).flatMap { Strokes.all(of: $0, in: first) }.filter { one in !lettered.contains { one.name == "the sign of “\($0)”" } }
     check(!strokes.isEmpty, "\(place): no words in the picture")
