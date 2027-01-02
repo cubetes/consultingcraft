@@ -143,6 +143,7 @@ private struct WordButton: View {
     @ObservedObject var model: ToolbarModel
     let word: Row.Word
     let isShort: Bool
+    @Environment(\.surroundings) private var surroundings
 
     var body: some View {
         let isOpen = model.open == word.name, isChosen = word.pick?.isChosen == true
@@ -171,7 +172,7 @@ private struct WordButton: View {
                 .opacity(hasLetter ? 0 : 1)
                 .overlay { if hasLetter { letter } }
             if !isShort { Text(word.setting ?? word.name) }
-            if word.setting != nil { Image(systemName: "chevron.down").font(Look.menuSign).opacity(Look.menuSignStrength) }
+            if word.setting != nil { Image(systemName: "chevron.down").font(Look.menuSign).opacity(surroundings.isHighContrast ? 1 : Look.menuSignStrength) }
         }
     }
 
