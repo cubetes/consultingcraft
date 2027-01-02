@@ -45,7 +45,7 @@ enum PullScene {
             row: up.row, col: up.col, value: up.value, text: up.text, lock: nil, zero: turned(up.zero), perPt: -up.perPt, top: turned(up.top), bottom: turned(up.bottom), ticks: up.ticks, decimals: 0,
             prefix: "", suffix: "", decimalComma: false, isH: true, totalOf: up.totalOf
         )
-        let turnedParts = parts.filter { $0.key != 104 }.mapValues { part in (part.name, CGRect(x: turned(part.frame.maxY), y: part.frame.minX - 270, width: part.frame.height, height: part.frame.width)) }
+        let turnedParts = parts.filter { $0.key != 104 }.mapValues { part in (part.name, CGRect(x: CGFloat(turned(part.frame.maxY)), y: part.frame.minX - CGFloat(270), width: part.frame.height, height: part.frame.width)) }
         return (bar, shapes(turnedParts, paint))
     }()
 

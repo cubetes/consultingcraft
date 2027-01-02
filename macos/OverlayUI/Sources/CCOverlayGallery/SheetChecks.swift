@@ -25,9 +25,13 @@ final class FakeSheet {
     static let house: [Any] = [NSNull(), 0x12263F, 0x0E9C8A, 0x6FB6EE, 0xD3DBE5, NSNull()]
     static let quarters: [[String]] = {
         let names = ["US", "Canada", "Brazil", "Germany", "France", "UK", "Italy", "Spain", "Japan", "Korea", "Australia", "Rest"]
-        let heads = ["Region"] + (0..<11).map { "Q\($0 % 4 + 1) \(24 + $0 / 4)" }
-        let rows = names.enumerated().map { i, name in [name] + (0..<11).map { "\(12 + i * 7 % 60 + $0 * 4)" } }
-        return [heads] + rows + [["Total"] + "BCDEFGHIJKL".map { "=SUM(\($0)2:\($0)13)" }]
+        let heads: [String] = ["Region"] + (0..<11).map { "Q\($0 % 4 + 1) \(24 + $0 / 4)" }
+        let rows: [[String]] = names.enumerated().map { i, name in [name] + (0..<11).map { "\(12 + i * 7 % 60 + $0 * 4)" } }
+        let totals: [String] = ["Total"] + "BCDEFGHIJKL".map { "=SUM(\($0)2:\($0)13)" }
+        var out: [[String]] = [heads]
+        out.append(contentsOf: rows)
+        out.append(totals)
+        return out
     }()
     static let plan = [
         ["Activity", "Owner", "Type", "Start", "End", "Label", "Remark", "Progress", "Done"], ["Diagnose", "Ana", "Bar", "2026-04-01", "2026-06-30", "Baseline", "On track", "4/4", "[x]"],
