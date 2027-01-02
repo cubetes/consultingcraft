@@ -28,7 +28,7 @@ enum MapScene {
     /// The names of the sheet that are on no map, each with the one that is probably meant.
     static func sheet(_ unknown: [(typed: String, meant: String?)], of: String = "countries") -> FakeSheet {
         let known = of == "regions" ? ["Bavaria", "Berlin", "Hesse"] : ["Germany", "France", "Austria", "Norway"]
-        let names = [known[0]] + unknown.map(\.typed) + known.dropFirst()
+        let names = [known[0]] + unknown.map(\.typed) + Array(known.dropFirst())
         let host = FakeSheet([[of == "regions" ? "Region" : "Country", "Share"]] + names.enumerated().map { [$1, "\(62 - $0 * 5)"] })
         let all = ["Albania", "Austria", "Belgium", "Bosnia and Herzegovina", "Bulgaria", "Croatia", "Cyprus", "Czechia", "Denmark", "Estonia", "Finland", "France", "Germany", "Greece", "Hungary", "Iceland", "Italy", "Norway", "Switzerland"]
         host.more["map"] = [

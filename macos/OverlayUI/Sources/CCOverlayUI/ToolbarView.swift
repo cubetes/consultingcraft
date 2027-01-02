@@ -143,6 +143,7 @@ private struct WordButton: View {
     @ObservedObject var model: ToolbarModel
     let word: Row.Word
     let isShort: Bool
+    @Environment(\.surroundings) private var surroundings
 
     var body: some View {
         let isOpen = model.open == word.name, isChosen = word.pick?.isChosen == true
@@ -171,7 +172,7 @@ private struct WordButton: View {
                 .opacity(hasLetter ? 0 : 1)
                 .overlay { if hasLetter { letter } }
             if !isShort { Text(word.setting ?? word.name) }
-            if word.setting != nil { Image(systemName: "chevron.down").font(Look.menuSign).opacity(Look.menuSignStrength) }
+            if word.setting != nil { Image(systemName: "chevron.down").font(Look.menuSign).opacity(surroundings.isHighContrast ? 1 : Look.menuSignStrength) }
         }
     }
 
@@ -191,7 +192,7 @@ private struct Spot: ViewModifier {
     let name: String
 
     func body(content: Content) -> some View {
-        content.onGeometryChange(for: CGRect.self) { $0.frame(in: .named(RowView.space)) } action: { model.spots[name] = $0 }
+        content.onGeometryChange(for: CGRect.self) { $0.frame(in: .named(RowView.space)) } action: { if !model.isInstead { model.spots[name] = $0 } }
     }
 }
 

@@ -9,13 +9,14 @@ func makeCard(_ host: FakeSheet, at cell: SheetModel.Cell? = nil, isTight: Bool 
     model.clipboard = { "1\t2" }
     model.isTight = isTight
     model.show(host.state, at: cell)
+    if !hasKeys { use(model) }
     let panel = SheetSide(model, area: { _ in (.zero, nil, []) }, isInFront: { _ in true })
     if hasKeys {
         Gallery.front = panel
         panel.becomeKey()
+        panel.move(to: NSRect(origin: .zero, size: panel.size))
+        use(model)
     }
-    panel.move(to: NSRect(origin: .zero, size: panel.size))
-    use(model)
     panel.move(to: NSRect(origin: .zero, size: panel.size))
     return panel
 }
@@ -142,9 +143,13 @@ private func checkCardBoxes() {
         $0.update = { updates += 1 }
     }
     let model = panel.model
+    panel.move(to: NSRect(origin: NSPoint(x: -20000, y: -20000), size: panel.size))
+    panel.orderBack(nil)
+    defer { panel.orderOut(nil) }
     func shows(_ words: String, _ button: String?, _ line: String, _ what: String) {
+        panel.settingsChanged()
         wait(0.05)
-        panel.move(to: NSRect(origin: .zero, size: panel.size))
+        panel.move(to: NSRect(origin: NSPoint(x: -20000, y: -20000), size: panel.size))
         let all = elements(of: panel), asks = all.filter { ["Save Now", "OK", "Update"].contains($0.name) && $0.role == .button }.map(\.name)
         check(asks == (button.map { [$0] } ?? []) && (button == nil || all.contains { ($0.name + $0.value).contains(words) }), "card, \(what): asks \(asks), not “\(words)”")
         check(model.line.text == line, "card, \(what): the line says “\(model.line.text)”")

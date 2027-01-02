@@ -45,7 +45,7 @@ enum LightScene {
     static func dot(_ column: Int) -> CGPoint { CGPoint(x: middle(column), y: 370 - 120 - CGFloat(column) * 30) }
 
     static func ends(_ from: Int = 0, _ to: Int = 3) -> [ChartHandlePayload] {
-        [("from", dot(from)), ("to", dot(to))].map { ChartHandlePayload(decoId: 1, handle: $0, boundsPt: RectPt(left: $1.x - 12, top: $1.y - 12, width: 24, height: 24), dotXPt: $1.x, dotYPt: $1.y) }
+        [("from", dot(from)), ("to", dot(to))].map { ChartHandlePayload(decoId: 1, handle: $0, boundsPt: RectPt(left: Double($1.x) - 12, top: Double($1.y) - 12, width: 24, height: 24), dotXPt: Double($1.x), dotYPt: Double($1.y)) }
     }
     static let label = ChartLabelAnchor(
         ccShapeId: "cc_chart_1_ser_0", pptShapeId: 130, role: "chart_series_label", seriesIdx: 0, anchorXPt: 700, anchorYPt: 300, offsetDxPt: 0, offsetDyPt: 0, boundsPt: RectPt(left: 710, top: 290, width: 48, height: 16)

@@ -62,7 +62,9 @@ struct ValuePull: Codable, Equatable {
     /// After a way of the hand on the slide. A round number catches from `catching` points away.
     func value(after way: Double, catching: Double) -> Double {
         let wanted = value + way * perPt
-        let caught = ticks.map(\.value).filter { abs($0 - wanted) <= catching * abs(perPt) }.min { abs($0 - wanted) < abs($1 - wanted) }
+        let limit = catching * abs(perPt)
+        let near = ticks.map(\.value).filter { abs($0 - wanted) <= limit }
+        let caught = near.min { abs($0 - wanted) < abs($1 - wanted) }
         let ends = [top, bottom].map { rounded(($0 - zero) * perPt) }.sorted()
         let new = min(max(caught ?? rounded(wanted), ends[0]), ends[1])
         // One that looks the same keeps the decimals behind it.

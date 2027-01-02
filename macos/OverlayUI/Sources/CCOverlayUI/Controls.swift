@@ -279,6 +279,7 @@ struct Choice: View {
     /// One more opens it.
     var asked = 0
     @State private var place = NSView()
+    @Environment(\.surroundings) private var surroundings
 
     /// Comes back when the menu is closed again. The gallery sets it, as a menu would open on the user's screen.
     static var track: (NSPopUpButtonCell, NSView) -> Void = { $0.performClick(withFrame: $1.bounds, in: $1) }
@@ -302,7 +303,7 @@ struct Choice: View {
     private var label: some View {
         HStack(spacing: Look.gap) {
             Text(choice)
-            Image(systemName: "chevron.up.chevron.down").font(Look.menuSign).opacity(Look.menuSignStrength)
+            Image(systemName: "chevron.up.chevron.down").font(Look.menuSign).opacity(surroundings.isHighContrast ? 1 : Look.menuSignStrength)
         }
         .padding(.trailing, Look.menuEndPadding - Look.quietPadding)
     }
@@ -641,6 +642,7 @@ struct RowMenu: View {
     /// A setting without its name in front.
     var isBare = false
     @State private var place = NSView()
+    @Environment(\.surroundings) private var surroundings
 
     private var word: String { options.indices.contains(chosen) ? options[chosen] : unset }
 
@@ -661,7 +663,7 @@ struct RowMenu: View {
         Button(action: open) {
             HStack(spacing: Look.gap) {
                 Text(isSetting && !isBare ? "\(name): \(word)" : word).font(isSetting ? Look.smallWords : nil).truncationMode(.tail)
-                Image(systemName: "chevron.up.chevron.down").font(Look.menuSign).opacity(Look.menuSignStrength)
+                Image(systemName: "chevron.up.chevron.down").font(Look.menuSign).opacity(surroundings.isHighContrast ? 1 : Look.menuSignStrength)
             }
             .frame(minHeight: isSetting ? Look.targetSize : nil)
             // Its ring stands inside, and would cut off the first letter.

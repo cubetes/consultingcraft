@@ -123,6 +123,7 @@ private struct SpokenCells: View {
                 }
             }
         }
+        .frame(width: model.width, height: Look.gridRow * CGFloat(model.rowsInSight + 1), alignment: .topLeading)
     }
 
     private func seen(_ cell: SheetModel.Cell) -> CGRect {

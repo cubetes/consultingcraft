@@ -44,7 +44,7 @@ private let kinds: [Kind] = {
     ]
     let clouds = [
         Kind(name: "scatter", canAdd: [], options: axes, words: "Labels Axes Trend Text"),
-        Kind(name: "bubble", canAdd: [], options: axes.dropLast() + [option("size_key", ["No size key", "Size key"], 1)], words: "Labels Axes Trend Text"),
+        Kind(name: "bubble", canAdd: [], options: Array(axes.dropLast()) + [option("size_key", ["No size key", "Size key"], 1)], words: "Labels Axes Trend Text"),
     ]
     let months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"].map { "Year from \($0)" }
     let plan = Kind(name: "gantt", hasNumbers: false, canAdd: ["bar", "chevron", "diamond", "triangle", "bracket", "band"].map { "gantt_\($0)" }, options: [
@@ -56,7 +56,18 @@ private let kinds: [Kind] = {
         Kind(name: "kaplan_meier", hasNumbers: false, canAdd: [], words: "Text"),
     ]
     let next = Kind(name: "next_year", canAdd: ["cagr", "unheard_of"], options: [option("unheard_of", ["One", "Two", "Three"], 2), option("scale", ["Hours", "Days"])], words: "Labels Time More Text Add")
-    return bars + lines + [Kind(name: "combo", gap: 65, canReorder: true, words: usual)] + falls + mekkos + pies + clouds + [plan] + clinical + [next]
+    var all: [Kind] = []
+    all.append(contentsOf: bars)
+    all.append(contentsOf: lines)
+    all.append(Kind(name: "combo", gap: 65, canReorder: true, words: usual))
+    all.append(contentsOf: falls)
+    all.append(contentsOf: mekkos)
+    all.append(contentsOf: pies)
+    all.append(contentsOf: clouds)
+    all.append(plan)
+    all.append(contentsOf: clinical)
+    all.append(next)
+    return all
 }()
 
 private let decorations = [
@@ -160,7 +171,10 @@ private func checkMessages(_ row: Row, _ selected: Selected, _ place: String) {
     let words = row.words + (row.part?.words ?? [])
     check(row.part?.colors.isEmpty ?? true == (selected.chart.map { $0.selectedSeriesIdx == nil } ?? !selected.spec.canFill), "toolbar, \(place): has \(row.part?.colors.count ?? 0) colors")
     check(Set(words.map(\.id)).count == words.count, "toolbar, \(place): two words are called the same")
-    let sent = words.flatMap(\.tray).flatMap(\.picks).map(\.op) + [row.bin].compactMap { $0 } + (row.part?.colors.map(\.op) ?? []) + (row.part?.strip?.ops ?? [])
+    var sent: [String] = words.flatMap(\.tray).flatMap(\.picks).map(\.op)
+    if let bin = row.bin { sent.append(bin) }
+    sent.append(contentsOf: row.part?.colors.map(\.op) ?? [])
+    sent.append(contentsOf: row.part?.strip?.ops ?? [])
     let messages = sent.compactMap { try? JSONSerialization.jsonObject(with: Data($0.utf8)) as? [String: Any] }
     check(messages.count == sent.count, "toolbar, \(place): sends something that is no message")
     check(messages.allSatisfy { $0["element_id"] as? String == selected.chart?.elementId }, "toolbar, \(place): a message is for another chart")
@@ -421,12 +435,15 @@ func checkToolbarUse() {
     desk.place.floor = nil
     desk.show(series)
     desk.press("Layout")
+    // Let the spring transition settle before reading accessibility frames.
+    wait(0.4)
     let low = desk.names(panel)
     check(desk.tray == nil && low.prefix(2) == ["Back from Layout", "40%"] && panel.glassFrame.height == 36, "toolbar: with one line it has \(low) and is \(panel.glassFrame.height) pt high")
     let back = elements(of: panel).first { $0.name == "Back from Layout" }?.frame.minX ?? 0
-    check(abs(back + panel.frame.minX - before[1].minX) <= 1, "toolbar: the word that leads back is not where the open one was")
+    check(abs(back + panel.frame.minX - before[1].minX) <= 1, "toolbar: the word that leads back is not where the open one was (at \(back + panel.frame.minX), wanted \(before[1].minX))")
     desk.press("Back from Layout")
-    check(wordFrames() == before, "toolbar: the word does not lead back")
+    wait(0.4)
+    check(wordFrames() == before, "toolbar: the word does not lead back (got \(wordFrames()), wanted \(before))")
 
     // A narrow window: signs instead of words, and the last settings behind "…".
     desk.place.floor = 28 - 20000

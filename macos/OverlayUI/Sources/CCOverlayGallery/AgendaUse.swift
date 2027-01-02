@@ -73,7 +73,7 @@ private func checkLanding() {
         let list = AgendaList(shapeId: 7, lines: levels.map { AgendaList.Line(level: $0, boundsPt: RectPt(left: 0, top: 0, width: 1, height: 1), rowPt: 1) })
         let (block, gap) = (list.block(of: from), list.landing(of: from, in: to))
         let rest = levels.indices.filter { !block.contains($0) }
-        let order = rest.filter { $0 < gap } + block + rest.filter { $0 >= gap }
+        let order = rest.filter { $0 < gap } + Array(block) + rest.filter { $0 >= gap }
         check(list.isMoved(from, to: gap) == (order != Array(levels.indices)), "agenda \(levels): a drop of line \(from) in gap \(to) counts as \(list.isMoved(from, to: gap) ? "a change" : "none")")
         return order
     }
